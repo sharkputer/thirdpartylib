@@ -32,7 +32,7 @@
         <!-- Windows Header Template -->
         <DataTemplate x:Key="WindowHeaderTemplate">
             <Grid VerticalAlignment="Center">
-                <TextBlock Text="지능형 연계 모듈 V1.0 (유동인구, 쓰레기 무단투기) (V1.0 - 202011)" FontSize="16" FontWeight="Heavy" VerticalAlignment="Center"/>
+                <TextBlock Text="지능형 연계 모듈 V1.0 (V1.0.210608)" FontSize="16" FontWeight="Heavy" VerticalAlignment="Center"/>
             </Grid>
 
         </DataTemplate>

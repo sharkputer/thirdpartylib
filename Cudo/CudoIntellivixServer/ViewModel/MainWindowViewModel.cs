@@ -1,5 +1,5 @@
 ﻿using CudoIntellivixServer.Model;
-using IctSkUtils;
+using IctSkCommon;
 using log4net;
 using MySql.Data.MySqlClient;
 using Newtonsoft.Json.Linq;

@@ -1,5 +1,4 @@
 ﻿using CudoIntellivixLib.Web;
-using IctSkUtils;
 using Newtonsoft.Json.Linq;
 using System;
 using System.Collections.Generic;
@@ -9,6 +8,7 @@ using System.Net;
 using System.Text;
 using System.Threading.Tasks;
 using log4net;
+using IctSkCommon;
 
 namespace CudoIntellivixServer.Model
 {
@@ -73,13 +73,12 @@ namespace CudoIntellivixServer.Model
         {
             foreach (DeviceInfo dev in DeviceList)
             {
-                if(dev.DevType == "006")
+                String strUri = $"http://{dev.IP}:{dev.Port}";
+                JObject obj = new JObject();
+
+                if (dev.DevType == "006")
                 {
-                    String strUri = $"http://{dev.IP}:{dev.Port}";                    
-
-                    JObject obj = new JObject();
                     obj["event_code"] = "31";
-
                     try
                     {
                         String strSendData = obj.ToString();
@@ -94,9 +93,107 @@ namespace CudoIntellivixServer.Model
                         return;
                     }
                 }
+                else if(dev.DevType == "025") // 전광판 서버 타입
+                {
+                    strUri = $"http://{GlobalVariable.Instance().LEDServerIP}:{GlobalVariable.Instance().LEDServerPort}";
+                    MakeLedMsg(obj, dev);
+                }
+
+                try
+                {
+                    String strSendData = obj.ToString();
+
+                    log.Debug($"전광판 데이터 전달: {strUri} - {strSendData}");
+
+                    SendWebMessage(strUri, strSendData, null);
+                }
+                catch (Exception ex)
+                {
+                    log.Error(ex.Message);
+                    return;
+                }
             }
         }
 
+        //==============================================================================
+        // 제주 클린하우스건으로 작업 (추후 통합해야 함)
+        //==============================================================================
+        private void MakeLedMsg(JObject obj, DeviceInfo dev)
+        {
+            obj["ip"] = dev.IP;
+            obj["port"] = dev.Port;
+            obj["led"] = "1000";
+            obj["cmd"] = "1000";
+
+            string [] str = LoadWeeklyString();
+            obj["text"] = Convert.ToBase64String(Encoding.Default.GetBytes(str[0]));
+            obj["bg"] = str[1];
+            obj["fg"] = str[2];
+
+            if(AppConfiguration.GetAppConfig("Led_Disp_Time") != "")
+                obj["time"] = AppConfiguration.GetAppConfig("Led_Disp_Time");
+
+            if (AppConfiguration.GetAppConfig("Led_entry") != "")
+                obj["entry"] = AppConfiguration.GetAppConfig("Led_entry");
+
+            if (AppConfiguration.GetAppConfig("Led_exit") != "")
+                obj["exit"] = AppConfiguration.GetAppConfig("Led_exit");
+
+            if (AppConfiguration.GetAppConfig("Led_speed") != "")
+                obj["speed"] = AppConfiguration.GetAppConfig("Led_speed");
+
+        }
+
+        private string[] LoadWeeklyString()
+        {
+            string [] str = new string[3];
+
+            // default text/colors
+            str[0] = "";
+            str[1] = "b";
+            str[2] = "r";
+
+            switch (DateTime.Now.DayOfWeek)
+            {
+                case DayOfWeek.Monday:
+                    str[0] = AppConfiguration.GetAppConfig("Monday_Text");
+                    str[1] = AppConfiguration.GetAppConfig("Monday_Bg");
+                    str[2] = AppConfiguration.GetAppConfig("Monday_Fg");
+                    break;
+                case DayOfWeek.Tuesday:
+                    str[0] = AppConfiguration.GetAppConfig("Tuesday_Text");
+                    str[1] = AppConfiguration.GetAppConfig("Tuesday_Bg");
+                    str[2] = AppConfiguration.GetAppConfig("Tuesday_Fg");
+                    break;
+                case DayOfWeek.Wednesday:
+                    str[0] = AppConfiguration.GetAppConfig("Wednesday_Text");
+                    str[1] = AppConfiguration.GetAppConfig("Wednesday_Bg");
+                    str[2] = AppConfiguration.GetAppConfig("Wednesday_Fg");
+                    break;
+                case DayOfWeek.Thursday:
+                    str[0] = AppConfiguration.GetAppConfig("Thursday_Text");
+                    str[1] = AppConfiguration.GetAppConfig("Thursday_Bg");
+                    str[2] = AppConfiguration.GetAppConfig("Thursday_Fg");
+                    break;
+                case DayOfWeek.Friday:
+                    str[0] = AppConfiguration.GetAppConfig("Friday_Text");
+                    str[1] = AppConfiguration.GetAppConfig("Friday_Bg");
+                    str[2] = AppConfiguration.GetAppConfig("Friday_Fg");
+                    break;
+                case DayOfWeek.Saturday:
+                    str[0] = AppConfiguration.GetAppConfig("Saturday_Text");
+                    str[1] = AppConfiguration.GetAppConfig("Saturday_Bg");
+                    str[2] = AppConfiguration.GetAppConfig("Saturday_Fg");
+                    break;
+                case DayOfWeek.Sunday:
+                    str[0] = AppConfiguration.GetAppConfig("Sunday_Text");
+                    str[1] = AppConfiguration.GetAppConfig("Sunday_Bg");
+                    str[2] = AppConfiguration.GetAppConfig("Sunday_Fg");
+                    break;
+            }
+
+            return str;
+        }
         public async Task<String> SendWebMessage(String strUri, String strSendData,
             Dictionary<string, string> headers, String method = null)
         {

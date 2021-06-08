@@ -65,47 +65,48 @@ namespace CudoIntellivixServer.Model
             Status = DevStatus.DEV_STATUS_NONE;
         }
         
-        public void LoadEventGroupID()
-        {
-            String strQuery = $"SELECT EVENT_GROUP_ID FROM tb_event_group_device WHERE device_id = {DBIdx} AND event_type_id='003'";
+        // 사용안함
+        //public void LoadEventGroupID()
+        //{
+        //    String strQuery = $"SELECT EVENT_GROUP_ID FROM tb_event_group_device WHERE device_id = {DBIdx} AND event_type_id='003'";
 
-            String strCon = GlobalVariable.Instance().DBInfo.GetConnectString();
+        //    String strCon = GlobalVariable.Instance().DBInfo.GetConnectString();
 
-            try
-            {
-                using (MySqlConnection conn = new MySqlConnection(strCon))
-                {
-                    conn.Open();
+        //    try
+        //    {
+        //        using (MySqlConnection conn = new MySqlConnection(strCon))
+        //        {
+        //            conn.Open();
 
-                    if (conn.State == System.Data.ConnectionState.Open)
-                    {
-                        MySqlCommand cmd = new MySqlCommand(strQuery, conn);
-                        MySqlDataReader reader = cmd.ExecuteReader();
+        //            if (conn.State == System.Data.ConnectionState.Open)
+        //            {
+        //                MySqlCommand cmd = new MySqlCommand(strQuery, conn);
+        //                MySqlDataReader reader = cmd.ExecuteReader();
 
-                        if (reader.Read())
-                        {
-                            EventGroupID = reader["event_group_id"].ToInt();
-                        }
+        //                if (reader.Read())
+        //                {
+        //                    EventGroupID = reader["event_group_id"].ToInt();
+        //                }
 
-                        reader.Close();
+        //                reader.Close();
 
-                        conn.Close();
-                    }
-                }
-            }
-            catch (Exception ex)
-            {
-                log.Error($"DB exception ==> {ex.Message}");
-                return;
-            }
-        }
+        //                conn.Close();
+        //            }
+        //        }
+        //    }
+        //    catch (Exception ex)
+        //    {
+        //        log.Error($"DB exception ==> {ex.Message}");
+        //        return;
+        //    }
+        //}
 
         public void CheckStatus()
         {
             if (IP == "")
                 Status = DevStatus.DEV_STATUS_ERROR;
 
-            if (IctSkUtils.Utils.IctSkUtils.SendPing(IP))
+            if (IctSkCommon.Utils.IctSkUtils.SendPing(IP))
             {
                 LastRecvTime = DateTime.Now;
                 Status = DevStatus.DEV_STATUS_CONNECTED;

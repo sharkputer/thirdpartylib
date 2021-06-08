@@ -1,5 +1,4 @@
 ﻿using CudoIntellivixServer.Model;
-using IctSkUtils.Data;
 using MySql.Data.MySqlClient;
 using System;
 using System.Collections.Generic;
@@ -10,6 +9,7 @@ using System.Threading.Tasks;
 using IctSkUtils.Utils;
 using log4net;
 using IctSkUtils;
+using IctSkCommon;
 
 namespace CudoIntellivixServer
 {
@@ -59,9 +59,15 @@ namespace CudoIntellivixServer
             get { return (this._Clients) ?? (this._Clients = new ObservableCollection<ClientInfo>()); }
         }
 
+        public string SiteTypeCode { set; get; }
+
         public int WebServerPort { set; get; }
 
         public int CheckInterval { set; get; }
+
+        public string LEDServerIP { set; get; }
+
+        public string LEDServerPort { set; get; }
 
         #endregion
 
@@ -96,6 +102,11 @@ namespace CudoIntellivixServer
         {
             String tmp = (AppConfiguration.GetAppConfig("CheckInterval") == null ? "5" : AppConfiguration.GetAppConfig("CheckInterval"));
             CheckInterval = Convert.ToInt32(tmp);
+
+            SiteTypeCode = (AppConfiguration.GetAppConfig("SiteTypeCode") == null ? "" : AppConfiguration.GetAppConfig("SiteTypeCode"));
+
+            LEDServerIP = (AppConfiguration.GetAppConfig("LED_Server_IP") == null ? "127.0.0.1" : AppConfiguration.GetAppConfig("LED_Server_IP"));
+            LEDServerPort = (AppConfiguration.GetAppConfig("LED_Server_Port") == null ? "4574" : AppConfiguration.GetAppConfig("LED_Server_Port"));
         }
 
         public void LoadInitWebServerInfo()
@@ -166,8 +177,12 @@ namespace CudoIntellivixServer
 
         public void LoadSiteInfo()
         {
-            String strQuery = $"SELECT * FROM tb_site_info AS s, tb_site_type_cd AS c " +
-                $"WHERE s.SITE_TYPE_CD = c.SITE_TYPE_CD AND (c.site_type_cd='01' OR c.site_type_cd='07')";
+            String strQuery = $"SELECT * FROM tb_site_info AS s, tb_site_type_cd AS c ";
+
+            if(SiteTypeCode == "")
+                strQuery += $"WHERE s.SITE_TYPE_CD = c.SITE_TYPE_CD AND (c.site_type_cd='01' OR c.site_type_cd='07')"; // default
+            else
+                strQuery += $"WHERE s.SITE_TYPE_CD = c.SITE_TYPE_CD AND (c.site_type_cd='{SiteTypeCode}')"; // 특정 사이트 코드 로딩시
 
             String strCon = GlobalVariable.Instance().DBInfo.GetConnectString();
 

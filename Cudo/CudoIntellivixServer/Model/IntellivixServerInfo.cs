@@ -21,7 +21,7 @@ namespace CudoIntellivixServer.Model
         Entrance = 3,       // 진입
         Exit = 4,           // 진출
         Stop = 5,           // 멈춤
-        ThrowAway = 6,        // 버려짐
+        ThrowAway = 6,      // 버려짐
         CrossingLine = 7,   // 경계션 통과
     };
 
@@ -133,16 +133,16 @@ namespace CudoIntellivixServer.Model
                                                 {
                                                     sInfo.SendEventLed();
                                                 }
-                                            }
-                                            else if(eventInfo.EventType == (int)CUDO_EVENT_TYPE.MoveDirection)
-                                            {
-                                                if (devInfo.DevType == "026") //무단 횡단(무단횡단 검지 카메라)
+                                                else
                                                 {
                                                     sInfo.SendEventLed();
                                                 }
                                             }
+                                            else if(eventInfo.EventType == (int)CUDO_EVENT_TYPE.MoveDirection)
+                                            {
+                                                sInfo.SendEventLed();
+                                            }
                                         }
-
                                     }
                                 }                                
                             }
