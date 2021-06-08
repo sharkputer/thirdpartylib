@@ -1,0 +1,72 @@
+﻿<Window x:Class="CudoIntellivixLibTester.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CudoIntellivixLibTester"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="80" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        
+        <GroupBox Margin="10" Grid.ColumnSpan="2">
+            <StackPanel Orientation="Horizontal" Margin="10">
+                <TextBlock Text="IP:" VerticalAlignment="Center"/>
+                <TextBox Name="txtIP" Width="150" Margin="5" VerticalContentAlignment="Center"/>
+                <TextBlock Text="Port:" VerticalAlignment="Center"/>
+                <TextBox Name="txtPort" Text="7681" Width="50" Margin="5" VerticalContentAlignment="Center"/>
+                <TextBlock Text="ID:" VerticalAlignment="Center"/>
+                <TextBox Name="txtID" Text="intellivix" Width="150" Margin="5" VerticalContentAlignment="Center"/>
+                <TextBlock Text="Pwd:" VerticalAlignment="Center" />
+                <PasswordBox Name="txtPwd" Password="********" Width="150" Margin="5" VerticalContentAlignment="Center"/>
+            </StackPanel>
+        </GroupBox>
+
+        <GroupBox Grid.Row="1" Header="통합 테스트" Margin="10">
+
+            <StackPanel Margin="10">
+                <Button Name="btnStart" Content="Cudo Start" Click="BtnStart_Click"/>
+                <Button Name="btnStop" Content="Cudo Stop" Click="BtnStop_Click"/>
+            </StackPanel>
+
+        </GroupBox>
+
+        <GroupBox Grid.Row="1" Grid.Column="1" Header="개별 테스트" Margin="10">
+            <StackPanel Margin="10">
+                <Button Name="btnConnect" Content="Connect" Click="BtnConnect_Click"/>
+
+                <Button Name="btnGetChannelInfo" Content="GetChannelInfo" Click="BtnGetChannelInfo_Click"/>
+
+                <Button Name="btnWebConnect" Content="Web Socket Connect" Click="BtnWebConnect_Click"/>
+
+                <Button Name="btnKeepAlive" Content="Send Keep Alive" Click="BtnKeepAlive_Click"/>
+
+                <Button Name="btnLogout" Content="Logout" Click="BtnLogout_Click"/>
+            </StackPanel>
+        </GroupBox>
+
+        <Grid Grid.Row="2" Grid.ColumnSpan="2">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="40"/>
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <TextBox Name="txtStatus" Margin="10, 5" 
+                     VerticalContentAlignment="Center"
+                     IsReadOnly="True"/>
+
+            <TextBox Name="txtMsg" Background="Gray" Grid.Row="1" Margin="10, 5" 
+                     TextWrapping="WrapWithOverflow" IsReadOnly="True"/>
+            
+        </Grid>
+    </Grid>
+</Window>

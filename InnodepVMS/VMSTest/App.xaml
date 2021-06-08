@@ -1,0 +1,33 @@
+﻿<Application x:Class="VMSTest.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:VMSTest">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="/Telerik.Windows.Themes.Fluent;component/Themes/System.Windows.xaml" />
+                <ResourceDictionary Source="/Telerik.Windows.Themes.Fluent;component/Themes/Telerik.Windows.Controls.xaml" />
+                <ResourceDictionary Source="/Telerik.Windows.Themes.Fluent;component/Themes/Telerik.Windows.Controls.Input.xaml" />
+                <ResourceDictionary Source="/Telerik.Windows.Themes.Fluent;component/Themes/Telerik.Windows.Controls.Navigation.xaml" />
+                <ResourceDictionary Source="/Telerik.Windows.Themes.Fluent;component/Themes/Telerik.Windows.Controls.GridView.xaml" />
+
+                <!-- User Color Brushes
+                <ResourceDictionary Source="pack://application:,,,/VMSTest;component/Styles/MyColors.xaml" />
+                 User Color Brushes -->
+                
+                <!-- Button Style 
+                <ResourceDictionary Source="pack://application:,,,/VMSTest;component/Styles/ButtonStyles.xaml" />
+                 Button Style -->
+                
+                <!-- ListBox Style 
+                <ResourceDictionary Source="pack://application:,,,/VMSTest;component/Styles/ListBoxStyle.xaml" />
+                 ListBox Style -->
+
+            </ResourceDictionary.MergedDictionaries>
+
+            <Style TargetType="{x:Type local:MainWindow}" BasedOn="{StaticResource RadWindowStyle}" />
+
+        </ResourceDictionary>
+
+    </Application.Resources>
+</Application>

@@ -1,0 +1,237 @@
+﻿using CudoIntellivixServer.Model;
+using IctSkUtils;
+using log4net;
+using MySql.Data.MySqlClient;
+using Newtonsoft.Json.Linq;
+using SimpleHttpServer;
+using SimpleHttpServer.Models;
+using System;
+using System.Collections.Generic;
+using System.Collections.ObjectModel;
+using System.Linq;
+using System.Text;
+using System.Threading;
+using System.Threading.Tasks;
+using System.Windows.Threading;
+
+namespace CudoIntellivixServer.ViewModel
+{
+    public class MainWindowViewModel : Notifier, IDisposable
+    {
+        private readonly ILog log = LogManager.GetLogger(typeof(MainWindowViewModel));
+
+        #region [ Field ]
+        HttpServer httpServer = null;
+
+        private ObservableCollection<SiteInfo> _Sites;
+        public ObservableCollection<SiteInfo> Sites
+        {
+            get { return _Sites; }
+            set { _Sites = value; OnPropertyChanged("Sites"); }
+        }
+
+        private SiteInfo _SelectedSite;
+        public SiteInfo SelectedSite
+        {
+            set { _SelectedSite = value; OnPropertyChanged("SelectedSite"); }
+            get { return _SelectedSite; }
+        }
+
+        private ObservableCollection<IntellivixServerInfo> _CudoServers;
+        public ObservableCollection<IntellivixServerInfo> CudoServers
+        {
+            get { return _CudoServers; }
+            set { _CudoServers = value; OnPropertyChanged("CudoServers"); }
+        }
+
+        private IntellivixServerInfo _SelectedServer;
+        public IntellivixServerInfo SelectedServer
+        {
+            set { _SelectedServer = value; OnPropertyChanged("SelectedServer"); }
+            get { return _SelectedServer; }
+        }
+
+        private ObservableCollection<ClientInfo> _Clients;
+        public ObservableCollection<ClientInfo> Clients
+        {
+            get { return _Clients; }
+            set { _Clients = value; OnPropertyChanged("Clients"); }
+        }
+
+        private ClientInfo _SelectedClient;
+        public ClientInfo SelectedClient
+        {
+            set { _SelectedClient = value; OnPropertyChanged("SelectedClient"); }
+            get { return _SelectedClient; }
+        }
+
+        DispatcherTimer CheckTimer = new DispatcherTimer();
+        #endregion
+
+        public MainWindowViewModel()
+        {
+            InitWebServer();
+
+            Sites = GlobalVariable.Instance().Sites;
+            Clients = GlobalVariable.Instance().Clients;
+            CudoServers = GlobalVariable.Instance().IntellivixServers;
+
+            CheckTimer.Interval = TimeSpan.FromMinutes(GlobalVariable.Instance().CheckInterval);
+            CheckTimer.Tick += CheckTimer_Tick;
+            CheckTimer.Start();
+        }
+
+        private void CheckTimer_Tick(object sender, EventArgs e)
+        {
+            foreach(SiteInfo sInfo in Sites)
+            {
+                TimeSpan ts = DateTime.Now - sInfo.LastUpdateTime;
+
+                if(ts.Minutes > GlobalVariable.Instance().CheckInterval)                 
+                {
+                    if (sInfo.ForwardCount > 0)
+                    {
+                        InsertPeopleCountDB(sInfo);
+                        sInfo.ForwardCount = 0;
+                        sInfo.BackwardCount = 0;
+                    }
+                    sInfo.OperMsg = $"Check Time out -> Init Count !!";
+                    sInfo.LastUpdateTime = DateTime.Now;
+                }
+            }
+        }
+
+        public void Dispose()
+        {
+            if(httpServer != null)
+            {
+                httpServer.Stop();
+            }
+
+            GlobalVariable.Instance().DeInit();
+        }
+
+        public void InitWebServer()
+        {
+            var route_config = new List<Route>() {
+                new Route {
+                    Name = "Hello Handler",
+                    UrlRegex = @"^/$",
+                    Method = "GET",
+                    Callable = HomeIndex
+                },
+                new Route {
+                    Name = "SignalChange",
+                    UrlRegex = @"^/signallight/setColor(.*)$",
+                    Method = "POST",
+                    Callable = SignalChangeHandler
+                },
+            };
+
+            httpServer = new HttpServer(
+                GlobalVariable.Instance().WebServerPort,
+                route_config);
+
+            log.Debug($"Start Web Server Port = {GlobalVariable.Instance().WebServerPort}");
+
+            Thread thread = new Thread(new ThreadStart(httpServer.Listen));
+            thread.Start();
+        }
+
+        private HttpResponse HomeIndex(HttpRequest request)
+        {
+            return new HttpResponse()
+            {
+                ContentAsUTF8 = "Hello",
+                ReasonPhrase = "OK",
+                StatusCode = "200"
+            };
+
+        }
+
+        private HttpResponse SignalChangeHandler(HttpRequest request)
+        {
+            // Signal Change (보행신호 변경)
+            String str = request.Content;
+
+            log.Debug($"Get Signal Change => {str}");
+
+            Task.Run(() => {
+                SetSignalChange(str);
+            });
+            
+
+            JObject obj = new JObject();
+            obj["result_code"] = "0";
+            obj["result_desc"] = "success";
+
+            return new HttpResponse()
+            {   
+                ContentAsUTF8 = obj.ToString(),
+                ReasonPhrase = "OK",
+                StatusCode = "200"
+            };
+        }
+
+        private void SetSignalChange(String str)
+        {
+            JObject obj = JObject.Parse(str);
+
+            String strSiteID = obj["site_id"].ToString();
+            String strColor = obj["color"].ToString();
+
+            if(strColor == "0")
+            {
+                // 보행신호가 멈추면 처리 - 빨간색
+                SiteInfo sInfo = GlobalVariable.Instance().GetSiteInfobyID(strSiteID);
+
+                if (sInfo != null)
+                {
+                    if(sInfo.ForwardCount > 0)
+                    {
+                        InsertPeopleCountDB(sInfo);
+                    }
+
+                    sInfo.ForwardCount = 0;
+                    sInfo.BackwardCount = 0;
+                    sInfo.OperMsg = $"Get Signal -> Init Count !!";
+                    sInfo.LastUpdateTime = DateTime.Now;
+                }
+            }            
+        }
+
+        private void InsertPeopleCountDB(SiteInfo sInfo)
+        {
+            String strQuery = $"INSERT INTO tb_people_cnt_info" +
+                $"(site_id, date_time, company_cd, signal_color, forward_count, backward_count) " +
+                $"VALUES " +
+                $"('{sInfo.SiteID}', " +
+                $"'{DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss")}', " +
+                $"'005', 0, " +
+                $"{sInfo.ForwardCount}, " +
+                $"{sInfo.BackwardCount}); ";
+
+            String strCon = GlobalVariable.Instance().DBInfo.GetConnectString();
+
+            int ret = 0;
+            try
+            {
+                using (MySqlConnection conn = new MySqlConnection(strCon))
+                {
+                    conn.Open();
+                    MySqlCommand cmd = new MySqlCommand(@strQuery, conn);
+                    ret = cmd.ExecuteNonQuery();
+                }
+            
+                log.Debug($"Insert DB => {sInfo.SiteID}, Count={sInfo.ForwardCount}");
+            }
+            catch (Exception ex)
+            {
+                log.Error($"query ===> {strQuery} : {ex.Message}");
+                return;
+            }
+
+            return;
+        }
+    }
+}

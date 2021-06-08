@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28307.1209
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CudoIntellivixLib", "CudoIntellivixLib\CudoIntellivixLib.csproj", "{239104F4-1EBE-4AD1-B422-283CF41EBA8B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CudoIntellivixLibTester", "CudoIntellivixLibTester\CudoIntellivixLibTester.csproj", "{BCC14323-2E75-481B-9CF9-886B54EB3295}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{239104F4-1EBE-4AD1-B422-283CF41EBA8B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{239104F4-1EBE-4AD1-B422-283CF41EBA8B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{239104F4-1EBE-4AD1-B422-283CF41EBA8B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{239104F4-1EBE-4AD1-B422-283CF41EBA8B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BCC14323-2E75-481B-9CF9-886B54EB3295}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BCC14323-2E75-481B-9CF9-886B54EB3295}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BCC14323-2E75-481B-9CF9-886B54EB3295}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BCC14323-2E75-481B-9CF9-886B54EB3295}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {647375F0-398A-4B59-BA9D-25DAF50549E8}
+	EndGlobalSection
+EndGlobal
