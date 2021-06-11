@@ -87,10 +87,14 @@ namespace CudoIntellivixLib
         {
             String strRet = "";
 
+            log.Debug($"Uri = {strUri}");
+            log.Debug($"Send Data = {strSendData}");
+
             try
             {
                 using (MyWebClient client = new MyWebClient())
                 {
+                    client.TimeOut = 2000;
                     client.Headers[HttpRequestHeader.ContentType] = "application/json; charset=utf-8";
 
                     if(headers != null)

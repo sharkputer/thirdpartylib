@@ -46,6 +46,8 @@ namespace CudoIntellivixServer.Model
             ProcThread = new Thread(() => DoProc());
             ProcThread.Start();
 
+            log.Debug($"Intellivix IP = {IP}, Port ={Port}");
+
             CudoConnector = new CudoIntellivixConnector(IP, Port);
             CudoConnector.Error += CudoConnector_Error;
             CudoConnector.Opened += CudoConnector_Opened;
