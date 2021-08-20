@@ -7,7 +7,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VMSTest", "VMSTest\VMSTest.
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InnodepVMSLib", "InnodepVMSLib\InnodepVMSLib.csproj", "{6FAB70D6-39D8-405F-8B51-405CC2E96DFC}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IctSkCommon", "..\ictskcommon\IctSkCommon\IctSkCommon.csproj", "{5590FF79-4B5B-4805-BD3C-5FA1CF784EFB}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IctSkCommon", "..\..\ictskcommon\IctSkCommon\IctSkCommon.csproj", "{5590FF79-4B5B-4805-BD3C-5FA1CF784EFB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

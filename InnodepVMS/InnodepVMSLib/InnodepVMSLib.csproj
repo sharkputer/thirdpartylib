@@ -59,7 +59,7 @@
     <None Include="packages.config" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\..\ictskcommon\IctSkCommon\IctSkCommon.csproj">
+    <ProjectReference Include="..\..\..\ictskcommon\IctSkCommon\IctSkCommon.csproj">
       <Project>{5590ff79-4b5b-4805-bd3c-5fa1cf784efb}</Project>
       <Name>IctSkCommon</Name>
     </ProjectReference>

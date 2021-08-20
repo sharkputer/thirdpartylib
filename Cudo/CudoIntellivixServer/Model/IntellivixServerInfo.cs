@@ -137,10 +137,15 @@ namespace CudoIntellivixServer.Model
                                                 }
                                                 else
                                                 {
+                                                    sInfo.ForwardCount++;
                                                     sInfo.SendEventLed();
                                                 }
                                             }
                                             else if(eventInfo.EventType == (int)CUDO_EVENT_TYPE.MoveDirection)
+                                            {
+                                                sInfo.SendEventLed();
+                                            }
+                                            else if(eventInfo.EventType == (int)CUDO_EVENT_TYPE.ThrowAway) // 배회
                                             {
                                                 sInfo.SendEventLed();
                                             }

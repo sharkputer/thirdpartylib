@@ -79,25 +79,14 @@ namespace CudoIntellivixServer.Model
                 if (dev.DevType == "006")
                 {
                     obj["event_code"] = "31";
-                    try
-                    {
-                        String strSendData = obj.ToString();
-
-                        log.Debug($"전광판 데이터 전달: {strUri} - {strSendData}");
-
-                        SendWebMessage(strUri, strSendData, null);
-                    }
-                    catch(Exception ex)
-                    {
-                        log.Error(ex.Message);
-                        return;
-                    }
                 }
-                else if(dev.DevType == "025") // 전광판 서버 타입
+                else if (dev.DevType == "025") // 전광판 서버 타입
                 {
                     strUri = $"http://{GlobalVariable.Instance().LEDServerIP}:{GlobalVariable.Instance().LEDServerPort}";
                     MakeLedMsg(obj, dev);
                 }
+                else
+                    continue;
 
                 try
                 {
@@ -235,6 +224,8 @@ namespace CudoIntellivixServer.Model
                 log.Error($"[Exception] - {ex.Message}");
                 return null;
             }
+
+            log.Debug($"전광판 전송 완료 = {strUri}");
 
             return strRet;
         }

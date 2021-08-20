@@ -3,11 +3,14 @@ using log4net;
 using log4net.Config;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
+using RestSharp;
 using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Net;
+using System.Net.Http;
+using System.Net.Sockets;
 using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
@@ -51,6 +54,7 @@ namespace CudoIntellivixLib
 
         public async Task<bool> Login(String strID, String strPwd)
         {
+            /*
             String strUri = $"http://{IP}:{WebPort}/users/login";
             bool bRet = false;
 
@@ -58,11 +62,11 @@ namespace CudoIntellivixLib
             obj["id"] = strID;
             obj["pw"] = strPwd;
 
-            String strSendData = obj.ToString();
-
+            String strSendData = obj.ToString(Formatting.Indented);
+            
             String strRet = await SendWebMessage(strUri, strSendData, null);
 
-            if(strRet != null)
+            if (strRet != null)
             {
                 JObject objRet = JObject.Parse(strRet);
 
@@ -78,8 +82,72 @@ namespace CudoIntellivixLib
                 KeepAliveTimer.Interval = TimeSpan.FromSeconds(60 * 5); // 5분에 한번씩 keepalive 전송
                 KeepAliveTimer.Start();                
             }
+            */
 
-            return bRet;
+            /************************************************************************/
+            /* C# Web Client 사용시 Packet Segment로 인한 처리를 Cudo에서 못해줄때가 있음 
+            /* Tcp Socket으로 Http 형태로 전송해서 해당 문제 해결
+            /************************************************************************/
+            bool bRet = false;
+
+            JObject obj = new JObject();
+            obj["id"] = strID;
+            obj["pw"] = strPwd;
+
+            String body = obj.ToString(Formatting.Indented);
+
+            string strSendData = "POST /users/login HTTP/1.1\r\n";
+            strSendData += "Content-Type: application/json\r\n";
+            strSendData += $"Content-Length: {body.Length}\r\n";
+            strSendData += "\r\n";
+            strSendData += body;
+
+            try
+            {
+
+                TcpClient tc = new TcpClient(IP, WebPort);
+
+                byte[] buff = Encoding.ASCII.GetBytes(strSendData);
+
+                NetworkStream stream = tc.GetStream();
+                stream.Write(buff, 0, buff.Length);
+
+                byte[] outbuf = new byte[4096];
+                int nbytes = stream.Read(outbuf, 0, outbuf.Length);
+                string header = Encoding.ASCII.GetString(outbuf, 0, nbytes);
+
+                if (header.Contains("HTTP/1.1 200 OK"))
+                {
+                    nbytes = stream.Read(outbuf, 0, outbuf.Length);
+                    string strRet = Encoding.Default.GetString(outbuf, 0, nbytes);
+
+                    JObject objRet = JObject.Parse(strRet);
+
+                    APIKey = objRet["api-key"].ToString();
+
+                    bRet = true;
+
+                    if (KeepAliveTimer == null)
+                    {
+                        KeepAliveTimer = new DispatcherTimer();
+                        KeepAliveTimer.Tick += KeepAliveTimer_Tick;
+                    }
+
+                    KeepAliveTimer.Interval = TimeSpan.FromSeconds(60 * 5); // 5분에 한번씩 keepalive 전송
+                    KeepAliveTimer.Start();
+                }
+
+                stream.Close();
+                tc.Close();
+
+                return bRet;
+            }
+            catch(Exception ex)
+            {
+                log.Error(ex.Message);
+                return false;
+            }
+
         }
 
         public async Task<String> SendWebMessage(String strUri, String strSendData, 
@@ -89,15 +157,15 @@ namespace CudoIntellivixLib
 
             log.Debug($"Uri = {strUri}");
             log.Debug($"Send Data = {strSendData}");
-
+                        
             try
             {
                 using (MyWebClient client = new MyWebClient())
                 {
-                    client.TimeOut = 2000;
-                    client.Headers[HttpRequestHeader.ContentType] = "application/json; charset=utf-8";
-
-                    if(headers != null)
+                    
+                    client.Headers[HttpRequestHeader.ContentType] = "application/json";
+                    client.Encoding = UTF8Encoding.UTF8;
+                    if (headers != null)
                     {
                         foreach (var h in headers)
                         {
@@ -109,7 +177,11 @@ namespace CudoIntellivixLib
 
                     if (method == null)
                     {
-                        strRet = await client.UploadStringTaskAsync(new Uri(strUri), strSendData);
+                        Uri u = new Uri(strUri);
+                        var servicePoint = ServicePointManager.FindServicePoint(u);
+                        servicePoint.Expect100Continue = false;
+
+                        strRet = await client.UploadStringTaskAsync(u, strSendData);
                     }
                     else if (method == "GET")
                     {
@@ -127,7 +199,6 @@ namespace CudoIntellivixLib
                 log.Error($"[Exception] - {ex.Message}");
                 return null;
             }
-
             return strRet;
         }
 
@@ -288,14 +359,14 @@ namespace CudoIntellivixLib
 
             if (ret == false)
                 return false;
-
+            
             await GetChannelInfo();
 
             if (VAChInfo == null)
                 return false;
 
             ret = ConnectWebSocket();
-
+            
             return ret;
         }
 

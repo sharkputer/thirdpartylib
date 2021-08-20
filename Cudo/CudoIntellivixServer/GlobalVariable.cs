@@ -180,7 +180,7 @@ namespace CudoIntellivixServer
             String strQuery = $"SELECT * FROM tb_site_info AS s, tb_site_type_cd AS c ";
 
             if(SiteTypeCode == "")
-                strQuery += $"WHERE s.SITE_TYPE_CD = c.SITE_TYPE_CD AND (c.site_type_cd='01' OR c.site_type_cd='07')"; // default
+                strQuery += $"WHERE s.SITE_TYPE_CD = c.SITE_TYPE_CD AND (c.site_type_cd='01' OR c.site_type_cd='07' OR c.site_type_cd='03')"; // default
             else
                 strQuery += $"WHERE s.SITE_TYPE_CD = c.SITE_TYPE_CD AND (c.site_type_cd='{SiteTypeCode}')"; // 특정 사이트 코드 로딩시
 
