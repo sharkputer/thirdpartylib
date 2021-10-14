@@ -22,14 +22,18 @@ namespace CudoIntellivixServer
     /// </summary>
     public partial class MainWindow : RadWindow
     {
-        private MainWindowViewModel Model = new MainWindowViewModel();
+        private MainWindowViewModel Model = null;
 
         public MainWindow()
         {
+            StyleManager.ApplicationTheme = new GreenTheme();
+
             InitPalette();
             InitFont();
 
             InitializeComponent();
+
+            Model = new MainWindowViewModel(this);
 
             this.DataContext = Model;
 

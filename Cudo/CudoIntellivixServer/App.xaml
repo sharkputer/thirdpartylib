@@ -17,7 +17,9 @@
                 <!-- ListBox Style -->
                 <ResourceDictionary Source="pack://application:,,,/CudoIntellivixServer;component/Styles/ListBoxStyle.xaml" />
             </ResourceDictionary.MergedDictionaries>
-            <Style TargetType="local:MainWindow" BasedOn="{StaticResource RadWindowStyle}" />
+            
+            <Style TargetType="{x:Type local:MainWindow}" BasedOn="{StaticResource RadWindowStyle}" />
+            
         </ResourceDictionary>
     </Application.Resources>
 </Application>

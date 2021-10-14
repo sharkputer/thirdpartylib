@@ -1,4 +1,5 @@
 ﻿using CudoIntellivixLib;
+using CudoIntellivixServer.Converter;
 using CudoIntellivixServer.Web;
 using log4net;
 using Newtonsoft.Json;
@@ -13,16 +14,35 @@ using System.Threading.Tasks;
 
 namespace CudoIntellivixServer.Model
 {
-    public enum CUDO_EVENT_TYPE
+    public enum CudoEventType
     {
         Loitering = 0,      // 배회
-        PassPath = 1,       // 경로 통과
+        PassThrough = 1,    // 경로 통과
         MoveDirection =2,   // 방향성 이동
         Entrance = 3,       // 진입
         Exit = 4,           // 진출
         Stop = 5,           // 멈춤
         ThrowAway = 6,      // 버려짐
         CrossingLine = 7,   // 경계션 통과
+
+        Smoke = 8,          //연기
+        Fire = 9,           //불꽃
+        FallDown = 10,      //쓰러짐
+        Grouping = 11,      //군집
+        Violence = 12,      //폭력
+        Multi_Through = 13, //멀티 경계선 통과
+        VehicleAccidet = 14,//차량 사고
+        VehicleStop = 15,   //차량 멈춤
+        TrafficJam = 16,    //교통 정체
+        ChangeColor = 17,   //색상 변화
+        VehicleParking = 18,//차량 주차
+        Remove = 19,        //제거됨
+        DangerLevel = 20,   //위험수위
+        RegionColor = 21,   //영역색상
+        Visit = 22,         //체류
+        OutOfPeople = 23,   //체류-초과인원
+        OutOfTime = 24,     //체류-시간초과
+        Visit_OnePeople=25, //체류-단독인원체류
     };
 
     public class IntellivixServerInfo : ServerInfo
@@ -123,9 +143,15 @@ namespace CudoIntellivixServer.Model
                                         if (devInfo != null)
                                         {
                                             sInfo.LastDetectTime = DateTime.Now;
-                                            sInfo.OperMsg = $"이벤트 메시지 수신 중...[{eventInfo.EventType}]";
+                                            CudoEventTypeConverter conv = new CudoEventTypeConverter();
+                                            string strCodeType = (string)conv.Convert(eventInfo.EventType, null, null, null);
 
-                                            if (eventInfo.EventType == (int)CUDO_EVENT_TYPE.CrossingLine)
+                                            sInfo.OperMsg = $"이벤트 메시지 수신 중...[{strCodeType}]";
+
+                                            CudoEventType cudoEvent = (CudoEventType)eventInfo.EventType;
+                                            devInfo.DoRuleRun(cudoEvent);
+                                            /*
+                                            if (eventInfo.EventType == (int)CudoEventType.CrossingLine)
                                             {
                                                 if (devInfo.DevType == "023") // 유동인구(횡단보도 감지카메라)
                                                 {
@@ -141,14 +167,16 @@ namespace CudoIntellivixServer.Model
                                                     sInfo.SendEventLed();
                                                 }
                                             }
-                                            else if(eventInfo.EventType == (int)CUDO_EVENT_TYPE.MoveDirection)
+                                            else if(eventInfo.EventType == (int)CudoEventType.MoveDirection)
                                             {
                                                 sInfo.SendEventLed();
                                             }
-                                            else if(eventInfo.EventType == (int)CUDO_EVENT_TYPE.ThrowAway) // 배회
+                                            else if(eventInfo.EventType == (int)CudoEventType.ThrowAway) // 배회
                                             {
                                                 sInfo.SendEventLed();
                                             }
+                                            */
+
                                         }
                                     }
                                 }                                

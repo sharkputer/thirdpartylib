@@ -53,9 +53,9 @@ namespace CudoIntellivixServer.Model
             get { return _OperMsg; }
         }
 
-        public SiteInfo(String siteId)
+        public SiteInfo()
         {
-            SiteID = siteId;
+            SiteID = "";
 
             LastDetectTime = DateTime.Now;
             LastUpdateTime = DateTime.Now;
@@ -67,6 +67,12 @@ namespace CudoIntellivixServer.Model
             OperMsg = "준비중입니다.";
 
             DeviceList = new ObservableCollection<DeviceInfo>();
+        }
+
+        public SiteInfo(String siteId)
+            : this()
+        {
+            SiteID = siteId;
         }
 
         public void SendEventLed()
@@ -104,6 +110,7 @@ namespace CudoIntellivixServer.Model
             }
         }
 
+        #region [ 제주 클린하우스 건만 사용 ]
         //==============================================================================
         // 제주 클린하우스건으로 작업 (추후 통합해야 함)
         //==============================================================================
@@ -183,6 +190,10 @@ namespace CudoIntellivixServer.Model
 
             return str;
         }
+        #endregion
+
+
+
         public async Task<String> SendWebMessage(String strUri, String strSendData,
             Dictionary<string, string> headers, String method = null)
         {
@@ -240,5 +251,27 @@ namespace CudoIntellivixServer.Model
 
             return null;
         }
+
+        public void AddPeopleCount()
+        {
+            ForwardCount++;
+        }
+
+
+        public void SendEmergencyBell(string extInfo)
+        {
+            string serverIP = GlobalVariable.Instance().EmergencyBellServerIP;
+            string serverPort = GlobalVariable.Instance().EmergencyBellServerPort;
+
+            string strUrl = $"http://{serverIP}:{serverPort}/c2c.php?phone=*004{extInfo}exten=00";
+
+            var httpWebRequest = (HttpWebRequest)WebRequest.Create(strUrl);
+            httpWebRequest.Method = "GET";
+
+            var httpResponse = (HttpWebResponse)httpWebRequest.GetResponse();
+            httpResponse.Close();
+            httpResponse.Dispose();
+        }
+
     }
 }

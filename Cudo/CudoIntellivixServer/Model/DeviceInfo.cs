@@ -1,8 +1,12 @@
-﻿using IctSkUtils.Utils;
+﻿using IctSkCommon;
+using IctSkUtils.Utils;
 using log4net;
 using MySql.Data.MySqlClient;
+using Newtonsoft.Json;
 using System;
 using System.Collections.Generic;
+using System.Collections.ObjectModel;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -18,7 +22,6 @@ namespace CudoIntellivixServer.Model
             DEV_STATUS_CONNECTING = 2,
             DEV_STATUS_CONNECTED = 3,
         };
-
 
         private readonly ILog log = LogManager.GetLogger(typeof(DeviceInfo));
 
@@ -64,42 +67,58 @@ namespace CudoIntellivixServer.Model
             LastRecvTime = DateTime.Now;
             Status = DevStatus.DEV_STATUS_NONE;
         }
-        
-        // 사용안함
-        //public void LoadEventGroupID()
-        //{
-        //    String strQuery = $"SELECT EVENT_GROUP_ID FROM tb_event_group_device WHERE device_id = {DBIdx} AND event_type_id='003'";
 
-        //    String strCon = GlobalVariable.Instance().DBInfo.GetConnectString();
+        #region [ Rule Info ]
+        public ObservableCollection<RuleInfo> Rules = new ObservableCollection<RuleInfo>();
 
-        //    try
-        //    {
-        //        using (MySqlConnection conn = new MySqlConnection(strCon))
-        //        {
-        //            conn.Open();
+        public void LoadRuleInfo()
+        {
+            string ruleFile = GlobalVariable.Instance().RuleSettingDir + $"{IP}_rule.json";
 
-        //            if (conn.State == System.Data.ConnectionState.Open)
-        //            {
-        //                MySqlCommand cmd = new MySqlCommand(strQuery, conn);
-        //                MySqlDataReader reader = cmd.ExecuteReader();
+            if (File.Exists(ruleFile) == false) return;
 
-        //                if (reader.Read())
-        //                {
-        //                    EventGroupID = reader["event_group_id"].ToInt();
-        //                }
+            string jsonData = File.ReadAllText(ruleFile);
 
-        //                reader.Close();
+            Rules = JsonConvert.DeserializeObject<ObservableCollection<RuleInfo>>(jsonData);
+        }
 
-        //                conn.Close();
-        //            }
-        //        }
-        //    }
-        //    catch (Exception ex)
-        //    {
-        //        log.Error($"DB exception ==> {ex.Message}");
-        //        return;
-        //    }
-        //}
+        public void SaveRuleInfo()
+        {
+            string ruleFile = GlobalVariable.Instance().RuleSettingDir + $"{IP}_rule.json";
+
+            string jsonData = JsonConvert.SerializeObject(Rules, Formatting.Indented);
+
+            File.WriteAllText(ruleFile, jsonData);
+        }
+
+        public void DoRuleRun(CudoEventType cudoEvent)
+        {
+            var ret = Rules.Where(x => x.CudoEvent == cudoEvent);
+
+            if (ret == null) return;
+
+            foreach(RuleInfo r in ret)
+            {
+                if(r.RuleAction == EventAction.InsertDB)
+                {
+                    Site.AddPeopleCount();
+                }
+                else if(r.RuleAction == EventAction.SendLed_Local)
+                {
+                    Site.SendEventLed();
+                }
+                else if (r.RuleAction == EventAction.SendLed_Server)
+                {
+                    Site.SendEventLed();
+                }
+                else if (r.RuleAction == EventAction.SendEmergencyBell)
+                {
+                    Site.SendEmergencyBell(r.ExtInfo);
+                }
+            }
+        }
+        #endregion
+
 
         public void CheckStatus()
         {

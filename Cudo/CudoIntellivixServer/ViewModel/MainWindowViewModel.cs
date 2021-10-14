@@ -1,4 +1,5 @@
 ﻿using CudoIntellivixServer.Model;
+using CudoIntellivixServer.SubWindow;
 using IctSkCommon;
 using log4net;
 using MySql.Data.MySqlClient;
@@ -12,6 +13,7 @@ using System.Linq;
 using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
+using System.Windows.Input;
 using System.Windows.Threading;
 
 namespace CudoIntellivixServer.ViewModel
@@ -21,6 +23,7 @@ namespace CudoIntellivixServer.ViewModel
         private readonly ILog log = LogManager.GetLogger(typeof(MainWindowViewModel));
 
         #region [ Field ]
+        MainWindow MainWin = null;
         HttpServer httpServer = null;
 
         private ObservableCollection<SiteInfo> _Sites;
@@ -66,12 +69,38 @@ namespace CudoIntellivixServer.ViewModel
         }
 
         DispatcherTimer CheckTimer = new DispatcherTimer();
+
+        private string _WinTitle;
+        public string WinTitle
+        {
+            set { _WinTitle = value; OnPropertyChanged("WinTitle"); }
+            get { return _WinTitle; }
+        }
+
         #endregion
 
-        public MainWindowViewModel()
+        #region [ Event Handler ] 
+        private ICommand _SettingCommand;
+        public ICommand SettingCommand
+        {
+            get { return _SettingCommand ?? (_SettingCommand = new RelayCommand(OnSetting)); }
+        }
+
+        public void OnSetting()
+        {
+            SettingWin win = new SettingWin();
+            win.Owner = MainWin;
+            win.ShowDialog();
+        }
+        #endregion
+
+        public MainWindowViewModel(MainWindow _main)
         {
             InitWebServer();
 
+            MainWin = _main;
+
+            WinTitle = "지능형 연계 모듈 (Ver 1.0." + IctSkCommon.Utils.IctSkUtils.Get_BuildDateTime(System.Reflection.Assembly.GetExecutingAssembly().GetName().Version).ToString("yyMMdd") + ")";
             Sites = GlobalVariable.Instance().Sites;
             Clients = GlobalVariable.Instance().Clients;
             CudoServers = GlobalVariable.Instance().IntellivixServers;

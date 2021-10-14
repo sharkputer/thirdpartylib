@@ -1,0 +1,288 @@
+﻿<telerik:RadWindow x:Class="CudoIntellivixServer.SubWindow.SettingWin"
+                   xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                   xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                   xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                   xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                   xmlns:local="clr-namespace:CudoIntellivixServer.SubWindow"
+                   xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+                   xmlns:iconPacks="http://metro.mahapps.com/winfx/xaml/iconpacks"
+                   xmlns:conv="clr-namespace:CudoIntellivixServer.Converter"
+                   mc:Ignorable="d"
+                   Header="[ 설정 ]" Height="900" Width="800"
+                   BorderThickness="1" BorderBrush="{StaticResource WindowBorderBrush}"    
+                   WindowStartupLocation="CenterScreen">
+    <telerik:RadWindow.Resources>
+        <Style TargetType="TextBlock">
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+    </telerik:RadWindow.Resources>
+    
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto" />
+            <RowDefinition Height="auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!-- DB INFO -->
+        <Border Grid.Row="0" Background="{StaticResource AccentLowColor}"
+            BorderBrush="Gray" BorderThickness="1"
+            CornerRadius="5, 5, 0, 0"
+            Margin="10">
+            <Grid Margin="0, 3, 0, 0">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="25" />
+                    <RowDefinition Height="35" />
+                </Grid.RowDefinitions>
+
+                <StackPanel Grid.Row="0" Orientation="Horizontal" Background="{StaticResource AccentLowColor}">
+                    <iconPacks:PackIconRemixIcon Kind="Database2Fill" Width="15" Height="15" Margin="5"/>
+                    <TextBlock Text="Database 정보" FontSize="12" Margin="5"/>
+                </StackPanel>
+
+                <StackPanel Grid.Row="0" Orientation="Horizontal" Background="{StaticResource AccentLowColor}" HorizontalAlignment="Right">
+                    <telerik:RadButton Content="연결 테스트" Margin="5, 2" Width="100"
+                                    Command="{Binding DBConnectTestCommand}"/>
+                </StackPanel>
+
+                <StackPanel Grid.Row="1" Orientation="Horizontal" Background="{StaticResource DefaultBackColor}">
+                    <TextBlock Text="IP: " Margin="10, 5"/>
+                    <TextBox Text="{Binding DBInfo.DBIP}"  Width="100" Margin="0, 5"/>
+                    <TextBlock Text="Port: " Margin="10, 5"/>
+                    <TextBox Text="{Binding DBInfo.DBPort}"  Width="60" Margin="0, 5"/>
+                    <TextBlock Text="Name: " Margin="10, 5"/>
+                    <TextBox Text="{Binding DBInfo.DBName}"  Width="100" Margin="0, 5"/>
+                    <TextBlock Text="ID: " Margin="10, 5"/>
+                    <TextBox Text="{Binding DBInfo.DBUser}" Width="60" Margin="0, 5"/>
+                    <TextBlock Text="Pwd: " Margin="10, 5"/>
+                    <telerik:RadPasswordBox x:Name="DBPwdBox" Width="110" Margin="0, 5"/>
+                </StackPanel>
+
+                <telerik:RadButton Grid.Row="1" HorizontalAlignment="Right" Content="변경하기" Margin="10, 5" Width="80"
+                                Command="{Binding DBChangeCommand}"/>
+
+            </Grid>
+        </Border>
+
+
+        <!-- 운영 관련 설정 -->
+        <Border Grid.Row="1" Background="{StaticResource AccentLowColor}"
+            BorderBrush="Gray" BorderThickness="1"
+            CornerRadius="5, 5, 0, 0"
+            Margin="10">
+            <Grid Margin="0, 3, 0, 0">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="25" />
+                    <RowDefinition Height="auto" />
+                </Grid.RowDefinitions>
+
+                <StackPanel Grid.Row="0" Orientation="Horizontal" Background="{StaticResource AccentLowColor}">
+                    <iconPacks:PackIconRemixIcon Kind="Settings6Line" Width="15" Height="15" Margin="5"/>
+                    <TextBlock Text="운영 정보" FontSize="12" Margin="5"/>
+                </StackPanel>
+
+                <Grid Grid.Row="1" Background="{StaticResource DefaultBackColor}">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="35"/>
+                        <RowDefinition Height="35"/>
+                        <RowDefinition Height="35"/>
+                    </Grid.RowDefinitions>
+
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="120" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="120" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="120" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="100" />
+                    </Grid.ColumnDefinitions>
+
+                    <!-- 1st row -->
+                    <TextBlock Text="Web 포트:" Grid.Column="0" Margin="5" HorizontalAlignment="Right"/>
+                    <TextBox Text="{Binding WebServerPort}" Grid.Column="1" Margin="5"/>
+
+                    <TextBlock Text="서버코드번호:" Grid.Column="2" Margin="5" HorizontalAlignment="Right"/>
+                    <TextBox Text="{Binding ServerTypeCode}" Grid.Column="3" Margin="5"/>
+
+                    <TextBlock Text="사이트코드번호:" Grid.Column="4" Margin="5" HorizontalAlignment="Right"/>
+                    <TextBox Text="{Binding SiteTypeCode}" Grid.Column="5" Margin="5"/>
+
+                    <!-- 2nd row -->
+                    <TextBlock Text="LED 서버 주소:" Grid.Row="1" Grid.Column="0" Margin="5" HorizontalAlignment="Right"/>
+                    <TextBox Text="{Binding LedServerIP}" Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="2" Margin="5"/>
+
+                    <TextBlock Text="LED 서버 포트:" Grid.Row="1" Grid.Column="3" Margin="5" HorizontalAlignment="Right"/>
+                    <TextBox Text="{Binding LedServerPort}" Grid.Row="1" Grid.Column="4" Grid.ColumnSpan="2" Margin="5"/>
+
+                    <!-- 3nd row -->
+                    <TextBlock Text="비상벨 서버 주소:" Grid.Row="2" Grid.Column="0" Margin="5" HorizontalAlignment="Right"/>
+                    <TextBox Text="{Binding EmergencyBellIP}" Grid.Row="2" Grid.Column="1" Margin="5"/>
+
+                    <TextBlock Text="비상벨 서버 포트:" Grid.Row="2" Grid.Column="2" Margin="5" HorizontalAlignment="Right"/>
+                    <TextBox Text="{Binding EmergencyBellPort}" Grid.Row="2" Grid.Column="3" Margin="5"/>
+
+                    <TextBlock Text="비상벨 코드:" Grid.Row="2" Grid.Column="4" Margin="5" HorizontalAlignment="Right"/>
+                    <TextBox Text="{Binding EmergencyBellCode}" Grid.Row="2" Grid.Column="5" Margin="5"/>
+
+
+                    <telerik:RadButton Grid.Column="6" HorizontalAlignment="Right" Content="변경하기" Margin="10, 5" Width="80"
+                                Command="{Binding OperSettingCommand}"/>
+                </Grid>
+            </Grid>
+        </Border>
+        <!-- 운영 관련 설정 End -->
+
+        <!-- Site List -->
+        <Border Grid.Row="2" Background="{StaticResource AccentLowColor}"
+            BorderBrush="Gray" BorderThickness="1"
+            CornerRadius="5, 5, 0, 0"
+            Margin="10">
+            <Grid Margin="0, 3, 0, 0" Background="{StaticResource DefaultBackColor}">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="25" />
+                    <RowDefinition Height="*" />
+                </Grid.RowDefinitions>
+
+                <StackPanel Grid.Row="0" Orientation="Horizontal" Background="{StaticResource AccentLowColor}">
+                    <iconPacks:PackIconRemixIcon Kind="AirplayFill" Width="15" Height="15" Margin="5"/>
+                    <TextBlock Text="사이트 정보" FontSize="12" Margin="5"/>
+                </StackPanel>
+
+                <Grid Grid.Row="1" >
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="40" />
+                        <RowDefinition Height="2*" />
+                        <RowDefinition Height="30" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Bottom" Margin="5" HorizontalAlignment="Left">
+                        <iconPacks:PackIconRemixIcon Kind="SearchEyeFill" Width="20" Height="20" Margin="10, 5" />
+                        <TextBox Text="{Binding SearchSiteName, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Width="200" FontSize="13" Height="30"/>
+                    </StackPanel>
+
+                    <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="5">
+                        <telerik:RadButton Margin="5, 1" Command="{Binding AddSiteInfoCommand}" >
+                            <iconPacks:PackIconRemixIcon Kind="AddCircleLine" Width="25" Height="20" />
+                        </telerik:RadButton>
+                        <telerik:RadButton Margin="5, 1" Command="{Binding DeleteSiteInfoCommand}">
+                            <iconPacks:PackIconRemixIcon Kind="IndeterminateCircleLine" Width="25" Height="20" />
+                        </telerik:RadButton>
+                    </StackPanel>
+
+                    <telerik:RadGridView Grid.Row="1" Grid.ColumnSpan="2" Margin="5"
+                                    RowIndicatorVisibility="Collapsed"
+                                    x:Name="siteGridView"
+                                    ShowGroupPanel="False"
+                                    SelectionMode="Extended"
+                                    IsSynchronizedWithCurrentItem="True"
+                                    IsFilteringAllowed="False"
+                                    AutoGenerateColumns="False" 
+                                    IsReadOnly="True"
+                                    ItemsSource="{Binding AllSiteLists}"
+                                    SelectedItem="{Binding SelectedSite}" >
+
+                        <telerik:RadGridView.Columns>
+
+                            <telerik:GridViewDataColumn Header="사이트 아이디"  
+                                        DataMemberBinding="{Binding SiteID}" 
+                                        HeaderTextAlignment="Center"
+                                        IsReadOnly="True"
+                                        Width="150"/>
+
+                            <telerik:GridViewDataColumn Header="사이트명"  
+                                        DataMemberBinding="{Binding SiteName}" 
+                                        HeaderTextAlignment="Center"
+                                        IsReadOnly="True"
+                                        Width="230"/>
+
+                            <telerik:GridViewDataColumn Header="서비스 구분"  
+                                        DataMemberBinding="{Binding SiteType}" 
+                                        HeaderTextAlignment="Center"
+                                        IsReadOnly="True"
+                                        Width="180"/>
+
+                            <telerik:GridViewDataColumn Header="구분 코드"  
+                                        DataMemberBinding="{Binding SiteTypeCode}" 
+                                        HeaderTextAlignment="Center"
+                                        IsReadOnly="True"
+                                        Width="180"/>
+                        </telerik:RadGridView.Columns>
+
+                    </telerik:RadGridView>
+
+                    <StackPanel Grid.Row="2" Grid.ColumnSpan="2" Orientation="Horizontal" Background="{StaticResource AccentLowColor}">
+                        <iconPacks:PackIconRemixIcon Kind="Vidicon2Line" Width="15" Height="15" Margin="5"/>
+                        <TextBlock Text="카메라 정보" FontSize="12" Margin="5"/>
+                    </StackPanel>
+
+
+                    <StackPanel Grid.Row="2" Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="2" >
+                        <telerik:RadButton Margin="5, 1" Command="{Binding AddCamInfoCommand}">
+                            <iconPacks:PackIconRemixIcon Kind="AddCircleLine" Width="20" Height="16" />
+                        </telerik:RadButton>
+                        <telerik:RadButton Margin="5, 1" Command="{Binding DeleteCamInfoCommand}">
+                            <iconPacks:PackIconRemixIcon Kind="IndeterminateCircleLine" Width="20" Height="16" />
+                        </telerik:RadButton>
+                        <telerik:RadButton Margin="5, 1" Command="{Binding RuleInfoCommand}">
+                            <iconPacks:PackIconRemixIcon Kind="StackFill" Width="20" Height="16" />
+                        </telerik:RadButton>
+                        <telerik:RadButton Content="Ping" Margin="5, 1" Width="80"
+                                    Command="{Binding PingCommand}"/>
+                    </StackPanel>
+
+                    <telerik:RadGridView Grid.Row="3" Grid.ColumnSpan="2" Margin="5"
+                                    RowIndicatorVisibility="Collapsed"
+                                    x:Name="camGridView"
+                                    ShowGroupPanel="False"
+                                    SelectionMode="Extended"
+                                    IsSynchronizedWithCurrentItem="True"
+                                    IsFilteringAllowed="False"
+                                    AutoGenerateColumns="False" 
+                                    IsReadOnly="True"
+                                    ItemsSource="{Binding AllCameraLists}"
+                                    SelectedItem="{Binding SelectedCamera}" >
+
+                        <telerik:RadGridView.Columns>
+
+                            <telerik:GridViewDataColumn Header="이름"  
+                                        DataMemberBinding="{Binding DevName}" 
+                                        HeaderTextAlignment="Center"
+                                        IsReadOnly="True"
+                                        Width="200"/>
+
+                            <telerik:GridViewDataColumn Header="아이피 주소"  
+                                        DataMemberBinding="{Binding IP}" 
+                                        HeaderTextAlignment="Center"
+                                        IsReadOnly="True"
+                                        Width="180"/>
+
+                            <telerik:GridViewDataColumn Header="제조사"  
+                                        DataMemberBinding="{Binding Maker}" 
+                                        HeaderTextAlignment="Center"
+                                        IsReadOnly="True"
+                                        Width="180"/>
+
+                            <telerik:GridViewDataColumn Header="모델명"  
+                                        DataMemberBinding="{Binding Model}" 
+                                        HeaderTextAlignment="Center"
+                                        IsReadOnly="True"
+                                        Width="180"/>
+                        </telerik:RadGridView.Columns>
+
+                    </telerik:RadGridView>
+
+                </Grid>
+
+            </Grid>
+
+        </Border>
+        <!-- Camera List END -->
+    </Grid>
+</telerik:RadWindow>

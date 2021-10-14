@@ -10,6 +10,7 @@ using IctSkUtils.Utils;
 using log4net;
 using IctSkUtils;
 using IctSkCommon;
+using System.IO;
 
 namespace CudoIntellivixServer
 {
@@ -35,12 +36,8 @@ namespace CudoIntellivixServer
         #endregion
 
         #region [ Field ]
-        private DatabaseInfo _DBInfo;
-        public DatabaseInfo DBInfo
-        {
-            get { return (this._DBInfo) ?? (this._DBInfo = new DatabaseInfo()); }
-        }
-
+        public DatabaseInfo DBInfo { set; get; }
+        
         private ObservableCollection<IntellivixServerInfo> _IntellivixServers;
         public ObservableCollection<IntellivixServerInfo> IntellivixServers
         {
@@ -60,6 +57,7 @@ namespace CudoIntellivixServer
         }
 
         public string SiteTypeCode { set; get; }
+        public string ServerTypeCode { set; get; }
 
         public int WebServerPort { set; get; }
 
@@ -69,6 +67,22 @@ namespace CudoIntellivixServer
 
         public string LEDServerPort { set; get; }
 
+        // 쿠도-비상벨 연계
+        public string EmergencyBellServerIP { set; get; }
+        public string EmergencyBellServerPort { set; get; }
+        public string EmergencyBellServerCode { set; get; }
+
+        // 사이트 타입 코드
+        public Dictionary<string, string> SiteTypeCodes = new Dictionary<string, string>();
+
+        // 장비 제조사 타입 코드
+        public Dictionary<string, string> DevMakers = new Dictionary<string, string>();
+
+        // 장치 타입 코드
+        public Dictionary<string, string> DevTypeCodes = new Dictionary<string, string>();
+        
+        // Rule 정보 저장 폴더
+        public string RuleSettingDir { set; get; }
         #endregion
 
         public GlobalVariable()
@@ -78,8 +92,9 @@ namespace CudoIntellivixServer
 
         public void Init()
         {
-            log.Debug("CudoIntellivix Server 프로그램을 시작합니다.");
+            log.Debug("지능형연계모듈(CudoIntellivix Server) 프로그램을 시작합니다.");
 
+            DBInfo = new DatabaseInfo();
             DBInfo.LoadDBInfo();
 
             LoadSettingValue();
@@ -87,6 +102,10 @@ namespace CudoIntellivixServer
             LoadIntellivixServerInfo();
 
             LoadSiteInfo();
+
+            LoadSiteTypeCode();
+            LoadDevMakers();
+            LoadDevTypeCode();
 
             LoadInitWebServerInfo();
 
@@ -100,13 +119,39 @@ namespace CudoIntellivixServer
 
         public void LoadSettingValue()
         {
+            RuleSettingDir = AppDomain.CurrentDomain.BaseDirectory + @"rules\";
+
+            if (Directory.Exists(RuleSettingDir) == false)
+                Directory.CreateDirectory(RuleSettingDir);
+
             String tmp = (AppConfiguration.GetAppConfig("CheckInterval") == null ? "5" : AppConfiguration.GetAppConfig("CheckInterval"));
             CheckInterval = Convert.ToInt32(tmp);
 
-            SiteTypeCode = (AppConfiguration.GetAppConfig("SiteTypeCode") == null ? "" : AppConfiguration.GetAppConfig("SiteTypeCode"));
-
+            SiteTypeCode = (AppConfiguration.GetAppConfig("SiteTypeCode") == null ? "01,03,07" : AppConfiguration.GetAppConfig("SiteTypeCode"));
+            ServerTypeCode = (AppConfiguration.GetAppConfig("ServerTypeCode") == null ? "012" : AppConfiguration.GetAppConfig("ServerTypeCode"));
+            
             LEDServerIP = (AppConfiguration.GetAppConfig("LED_Server_IP") == null ? "127.0.0.1" : AppConfiguration.GetAppConfig("LED_Server_IP"));
             LEDServerPort = (AppConfiguration.GetAppConfig("LED_Server_Port") == null ? "4574" : AppConfiguration.GetAppConfig("LED_Server_Port"));
+
+            EmergencyBellServerIP = (AppConfiguration.GetAppConfig("EmergencyBell_Server_IP") == null ? "127.0.0.1" : AppConfiguration.GetAppConfig("EmergencyBell_Server_IP"));
+            EmergencyBellServerPort = (AppConfiguration.GetAppConfig("EmergencyBell_Server_Port") == null ? "4574" : AppConfiguration.GetAppConfig("EmergencyBell_Server_Port"));
+            EmergencyBellServerCode = (AppConfiguration.GetAppConfig("EmergencyBell_Server_Code") == null ? "04" : AppConfiguration.GetAppConfig("EmergencyBell_Server_Code"));
+
+        }
+
+        public void SaveSettingValue()
+        {
+            AppConfiguration.SetAppConfig("CheckInterval", CheckInterval.ToString());
+
+            AppConfiguration.SetAppConfig("SiteTypeCode", SiteTypeCode);
+            AppConfiguration.SetAppConfig("ServerTypeCode", ServerTypeCode);
+
+            AppConfiguration.SetAppConfig("LED_Server_IP", LEDServerIP);
+            AppConfiguration.SetAppConfig("LED_Server_Port", LEDServerPort);
+
+            AppConfiguration.SetAppConfig("EmergencyBell_Server_IP", EmergencyBellServerIP);
+            AppConfiguration.SetAppConfig("EmergencyBell_Server_Port", EmergencyBellServerPort);
+            AppConfiguration.SetAppConfig("EmergencyBell_Server_Code", EmergencyBellServerCode);
         }
 
         public void LoadInitWebServerInfo()
@@ -134,7 +179,7 @@ namespace CudoIntellivixServer
 
         public void LoadIntellivixServerInfo()
         {
-            String strQuery = $"SELECT * FROM tb_server_info WHERE server_type_cd='012' ";
+            String strQuery = $"SELECT * FROM tb_server_info WHERE server_type_cd='{ServerTypeCode}' ";
 
             String strCon = GlobalVariable.Instance().DBInfo.GetConnectString();
 
@@ -177,12 +222,28 @@ namespace CudoIntellivixServer
 
         public void LoadSiteInfo()
         {
-            String strQuery = $"SELECT * FROM tb_site_info AS s, tb_site_type_cd AS c ";
+            String strQuery = $"SELECT * FROM tb_site_info AS s, tb_site_type_cd AS c WHERE s.SITE_TYPE_CD = c.SITE_TYPE_CD ";
 
-            if(SiteTypeCode == "")
-                strQuery += $"WHERE s.SITE_TYPE_CD = c.SITE_TYPE_CD AND (c.site_type_cd='01' OR c.site_type_cd='07' OR c.site_type_cd='03')"; // default
+            if (SiteTypeCode == "")
+                strQuery += $"AND (c.site_type_cd='01' OR c.site_type_cd='07' OR c.site_type_cd='03')"; // default
             else
-                strQuery += $"WHERE s.SITE_TYPE_CD = c.SITE_TYPE_CD AND (c.site_type_cd='{SiteTypeCode}')"; // 특정 사이트 코드 로딩시
+            {
+                string[] codes = SiteTypeCode.Split(new char[] { ',' });
+
+                string strWhere = "";
+                int i = 0;
+
+                foreach(string c in codes)
+                {
+                    if (i > 0)
+                        strWhere += " OR ";
+                    strWhere += $"c.site_type_cd='{c.Trim()}'";
+                    i++;
+                }
+
+                if (strWhere != "")
+                    strQuery += $"AND ({strWhere})"; // 특정 사이트 코드 로딩시
+            }
 
             String strCon = GlobalVariable.Instance().DBInfo.GetConnectString();
 
@@ -212,6 +273,141 @@ namespace CudoIntellivixServer
                             LoadDeviceInfo(site);
 
                             Sites.Add(site);
+                        }
+
+                        reader.Close();
+
+                        conn.Close();
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                log.Error($"DB exception ==> {ex.Message}");
+                return;
+            }
+        }
+
+        public void LoadSiteTypeCode()
+        {
+            String strQuery = $"SELECT * FROM tb_site_type_cd WHERE ";
+
+            if (SiteTypeCode == "")
+                strQuery += $"(site_type_cd='01' OR site_type_cd='07' OR site_type_cd='03')"; // default
+            else
+            {
+                string[] codes = SiteTypeCode.Split(new char[] { ',' });
+
+                string strWhere = "";
+                int i = 0;
+
+                foreach (string c in codes)
+                {
+                    if (i > 0)
+                        strWhere += " OR ";
+                    strWhere += $"site_type_cd='{c.Trim()}'";
+                    i++;
+                }
+
+                if (strWhere != "")
+                    strQuery += $"({strWhere})"; // 특정 사이트 코드 로딩시
+            }
+
+            String strCon = GlobalVariable.Instance().DBInfo.GetConnectString();
+
+            try
+            {
+                using (MySqlConnection conn = new MySqlConnection(strCon))
+                {
+                    conn.Open();
+
+                    if (conn.State == System.Data.ConnectionState.Open)
+                    {
+                        MySqlCommand cmd = new MySqlCommand(strQuery, conn);
+                        MySqlDataReader reader = cmd.ExecuteReader();
+
+                        while (reader.Read())
+                        {
+                            string siteTypeCD = reader["site_type_cd"].ToString();
+                            string siteTypeName = reader["site_type_name"].ToString();
+
+                            SiteTypeCodes.Add(siteTypeCD, siteTypeName);
+                        }
+
+                        reader.Close();
+
+                        conn.Close();
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                log.Error($"DB exception ==> {ex.Message}");
+                return;
+            }
+        }
+
+        public void LoadDevMakers()
+        {
+            String strQuery = $"SELECT * FROM tb_company_cd";
+
+            String strCon = GlobalVariable.Instance().DBInfo.GetConnectString();
+
+            try
+            {
+                using (MySqlConnection conn = new MySqlConnection(strCon))
+                {
+                    conn.Open();
+
+                    if (conn.State == System.Data.ConnectionState.Open)
+                    {
+                        MySqlCommand cmd = new MySqlCommand(strQuery, conn);
+                        MySqlDataReader reader = cmd.ExecuteReader();
+
+                        while (reader.Read())
+                        {
+                            string TypeCD = reader["company_cd"].ToString();
+                            string TypeName = reader["company_name"].ToString();
+
+                            DevMakers.Add(TypeCD, TypeName);
+                        }
+
+                        reader.Close();
+
+                        conn.Close();
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                log.Error($"DB exception ==> {ex.Message}");
+                return;
+            }
+        }
+
+        public void LoadDevTypeCode()
+        {
+            String strQuery = $"SELECT * FROM tb_device_type_cd";
+
+            String strCon = GlobalVariable.Instance().DBInfo.GetConnectString();
+
+            try
+            {
+                using (MySqlConnection conn = new MySqlConnection(strCon))
+                {
+                    conn.Open();
+
+                    if (conn.State == System.Data.ConnectionState.Open)
+                    {
+                        MySqlCommand cmd = new MySqlCommand(strQuery, conn);
+                        MySqlDataReader reader = cmd.ExecuteReader();
+
+                        while (reader.Read())
+                        {
+                            string TypeCD = reader["device_type_cd"].ToString();
+                            string TypeName = reader["device_type_desc"].ToString();
+
+                            DevTypeCodes.Add(TypeCD, TypeName);
                         }
 
                         reader.Close();
@@ -264,6 +460,8 @@ namespace CudoIntellivixServer
                             dev.DevType = strDevType;
                             dev.Site = site;
 
+                            dev.LoadRuleInfo();
+
                             site.DeviceList.Add(dev);
                         }
 
@@ -282,11 +480,48 @@ namespace CudoIntellivixServer
 
         #endregion
 
+        #region [ Site ]
+
+        public void AddSiteInfo(SiteInfo s)
+        {
+            // DB에 사이트 정보 Insert 
+            InsertSiteToDB(s);
+
+            Sites.Add(s);
+        }
+
+        public void DeleteSiteInfo(SiteInfo s)
+        {
+            DeleteSiteToDB(s);
+
+            Sites.Remove(s);
+        }
+
+        public bool InsertSiteToDB(SiteInfo s)
+        {
+            string strQuery = $"INSERT INTO tb_site_info (site_id, site_name, reg_user_id, reg_date_time, site_type_cd) " +
+                $"VALUES ('{s.SiteID}', '{s.SiteName}', 'SYSTEM', '{DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss")}', '{s.SiteTypeCode}');";
+
+            return (ExecuteQuery(strQuery) > 0);
+        }
+
+        public bool DeleteSiteToDB(SiteInfo s)
+        {
+            foreach (DeviceInfo dev in s.DeviceList)
+            {
+                DeleteDevToDB(dev);
+            }
+
+            string strQuery = $"DELETE FROM tb_site_info WHERE site_id='{s.SiteID}'";
+
+            return (ExecuteQuery(strQuery) > 0);
+        }
+
         public SiteInfo GetSiteInfoByDeviceIP(String strIP)
         {
-            foreach(SiteInfo s in Sites)
+            foreach (SiteInfo s in Sites)
             {
-                foreach(DeviceInfo d in s.DeviceList)
+                foreach (DeviceInfo d in s.DeviceList)
                 {
                     if (d.IP == strIP)
                         return s;
@@ -294,6 +529,63 @@ namespace CudoIntellivixServer
             }
 
             return null;
+        }
+        
+        public SiteInfo GetSiteInfobyID(String strID)
+        {
+            return Sites.FirstOrDefault(x => x.SiteID == strID);
+        }
+        #endregion
+
+        #region [ Device ]
+        public void AddDevInfo(SiteInfo s, DeviceInfo dev)
+        {
+            InsertDevsToDB(dev);
+            s.DeviceList.Add(dev);
+        }
+
+        public void DelDevInfo(SiteInfo s, DeviceInfo dev)
+        {
+            DeleteDevToDB(dev);
+            s.DeviceList.Remove(dev);
+        }
+
+        public bool InsertDevsToDB(DeviceInfo dev)
+        {
+            string strQuery = $"INSERT INTO tb_device_info (site_id, device_type_cd, device_ip, device_port, device_name, " +
+                $"device_con_id, device_con_pwd, company_cd, model_name, reg_user_id, reg_date_time, enf_type_cd) " +
+                $"VALUES ('{dev.SiteID}', '{dev.DevType}', '{dev.IP}', {dev.Port}, '{dev.DevName}'," +
+                $"'{dev.UserID}','{dev.UserPwd}', '{dev.Maker}', '{dev.Model}', 'SYSTEM', '{DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss")}', '003');";
+
+            strQuery += "SELECT max(device_id) FROM tb_device_info";
+            bool bRet = false;
+
+            try
+            {
+                string connStr = DBInfo.GetConnectString();
+
+                using (MySqlConnection conn = new MySqlConnection(connStr))
+                {
+                    conn.Open();
+                    MySqlCommand cmd = new MySqlCommand(@strQuery, conn);
+                    int idx = (int)cmd.ExecuteScalar();
+                    dev.DBIdx = idx;
+                    bRet = true;
+                }
+            }
+            catch (Exception ex)
+            {
+                log.Error($"query ===> {strQuery} : {ex.Message}");
+                return false;
+            }
+            return bRet;
+        }
+
+        public bool DeleteDevToDB(DeviceInfo dev)
+        {
+            string strQuery = $"DELETE FROM tb_device_info WHERE device_id={dev.DBIdx}";
+
+            return (ExecuteQuery(strQuery) > 0);
         }
 
         public DeviceInfo GetDeviceInfoByIP(String strIP)
@@ -309,10 +601,33 @@ namespace CudoIntellivixServer
 
             return null;
         }
+        #endregion
 
-        public SiteInfo GetSiteInfobyID(String strID)
+
+        #region [ Utils ]
+
+        public int ExecuteQuery(String strQuery)
         {
-            return Sites.FirstOrDefault(x => x.SiteID == strID);
+            int ret = 0;
+            try
+            {
+                string connStr = DBInfo.GetConnectString();
+
+                using (MySqlConnection conn = new MySqlConnection(connStr))
+                {
+                    conn.Open();
+                    MySqlCommand cmd = new MySqlCommand(@strQuery, conn);
+                    ret = cmd.ExecuteNonQuery();
+                }
+            }
+            catch (Exception ex)
+            {
+                log.Error($"query ===> {strQuery} : {ex.Message}");
+                return 0;
+            }
+
+            return ret;
         }
+        #endregion
     }
 }
