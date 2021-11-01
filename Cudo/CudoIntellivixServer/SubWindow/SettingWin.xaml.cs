@@ -98,12 +98,6 @@ namespace CudoIntellivixServer.SubWindow
             get { return GlobalVariable.Instance().EmergencyBellServerPort; }
         }
 
-        public string EmergencyBellCode
-        {
-            set { GlobalVariable.Instance().EmergencyBellServerCode = value; OnPropertyChanged("EmergencyBellCode"); }
-            get { return GlobalVariable.Instance().EmergencyBellServerCode; }
-        }
-
 
         public ObservableCollection<SiteInfo> AllSiteLists
         {

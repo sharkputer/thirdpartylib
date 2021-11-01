@@ -135,7 +135,7 @@ namespace CudoIntellivixServer
 
             EmergencyBellServerIP = (AppConfiguration.GetAppConfig("EmergencyBell_Server_IP") == null ? "127.0.0.1" : AppConfiguration.GetAppConfig("EmergencyBell_Server_IP"));
             EmergencyBellServerPort = (AppConfiguration.GetAppConfig("EmergencyBell_Server_Port") == null ? "4574" : AppConfiguration.GetAppConfig("EmergencyBell_Server_Port"));
-            EmergencyBellServerCode = (AppConfiguration.GetAppConfig("EmergencyBell_Server_Code") == null ? "04" : AppConfiguration.GetAppConfig("EmergencyBell_Server_Code"));
+            
 
         }
 
@@ -151,7 +151,7 @@ namespace CudoIntellivixServer
 
             AppConfiguration.SetAppConfig("EmergencyBell_Server_IP", EmergencyBellServerIP);
             AppConfiguration.SetAppConfig("EmergencyBell_Server_Port", EmergencyBellServerPort);
-            AppConfiguration.SetAppConfig("EmergencyBell_Server_Code", EmergencyBellServerCode);
+            
         }
 
         public void LoadInitWebServerInfo()
