@@ -10,6 +10,7 @@ using Newtonsoft.Json.Linq;
 using System.Net;
 using System.IO;
 using System.Threading;
+using IctSkCommon.Utils;
 
 namespace InnodepVMSLib
 {
@@ -54,9 +55,15 @@ namespace InnodepVMSLib
                 KeepAlive();
         }
 
-        public bool Connect()
+        public bool Connect(bool forcelogin = false)
         {
             string targetURL = $"http://{_VMSInfo.IP}:{_VMSInfo.Port}/api/login";
+
+            if (forcelogin)
+            {
+                targetURL = $"{targetURL}?force-login=true";
+            }
+
             string responseFromServer;
 
             try
@@ -69,7 +76,7 @@ namespace InnodepVMSLib
                 request.Headers["x-account-id"] = _VMSInfo.UserID;
                 request.Headers["x-account-pass"] = _VMSInfo.UserPwd;
                 request.Headers["x-account-group"] = "group1";
-                request.Headers["x-license"] = "licNormalClient";
+                request.Headers["x-license"] = _VMSInfo.License;
 
                 using (WebResponse response = request.GetResponse())
                 using (Stream dataStream = response.GetResponseStream())
@@ -353,6 +360,57 @@ namespace InnodepVMSLib
                 recvTask = null;
             }
         }
+
+        public void SendLPR(string jsonstr)
+        {
+            string targetURL = $"http://{_VMSInfo.IP}:{_VMSInfo.Port}/api/event/send-lpr";
+            string responseFromServer;
+
+            try
+            {
+                WebRequest request = WebRequest.Create(targetURL);
+                request.Timeout = 1000;
+                request.Method = "POST";
+                request.ContentType = "application/json";
+                request.Headers["x-auth-token"] = AuthToken;
+                request.Headers["x-api-serial"] = GetApiSerial();
+
+                using (StreamWriter writer = new StreamWriter(request.GetRequestStream()))
+                {
+                    writer.Write(jsonstr);
+                    writer.Flush();
+                }
+
+                using (WebResponse response = request.GetResponse())
+                using (Stream dataStream = response.GetResponseStream())
+                using (StreamReader reader = new StreamReader(dataStream))
+                {
+                    responseFromServer = reader.ReadToEnd();
+
+                    //log.Debug(responseFromServer);
+
+                    JObject Resp = JObject.Parse(responseFromServer);
+
+                    if (Resp != null)
+                    {
+                        if (Resp["message"].ToString() == "Success")
+                        {
+                            LogFile.WriteLog($"번호인식결과 전송 : 성공\nResp\n{Resp.ToString()}", "Innodep");
+                        }
+                        else
+                        {
+                            LogFile.WriteLog($"번호인식결과 전송 : 실패\nResp\n{Resp.ToString()}", "Innodep");
+                        }
+                    }
+                }
+            }
+            catch (Exception e)
+            {
+                //log.Error($"{e.Message}");
+                LogFile.WriteLog($"SendLPR Error => {e.Message}\n(StackTrace)\n{e.StackTrace}", "Innodep");
+                return;
+            }
+        }
     }
 
     [JsonObject(MemberSerialization.OptIn)]
@@ -451,6 +509,16 @@ namespace InnodepVMSLib
 
         [JsonProperty("stat_name")]
         public string StatName { set; get; }
+
+        /// LPR 장비를 위한 데이터
+        [JsonProperty("dev_ch")]
+        public string DevCh { set; get; }
+
+        [JsonProperty("dch_name")]
+        public string DchName { set; get; }
+
+        [JsonProperty("site_code")]
+        public string SiteCode { set; get; }
 
         public override string ToString()
         {

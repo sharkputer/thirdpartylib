@@ -12,13 +12,15 @@ namespace InnodepVMSLib
         public string Port { set; get; }
         public string UserID { set; get; }
         public string UserPwd { set; get; }
+        public string License { get; set; }
 
         public NConnectInfo()
         {
-            IP = "127.0.0.1";
-            Port = "16113";
-            UserID = "root";
+            IP = "192.168.219.46";
+            Port = "9999";
+            UserID = "api_test1";
             UserPwd = "********";
+            License = "licNormalClient";
         }
     };
 

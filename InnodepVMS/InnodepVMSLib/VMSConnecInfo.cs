@@ -25,7 +25,7 @@ namespace InnodepVMSLib
             : base()
         {
             VMSType = _vms_type;
-        }
+        } 
 
         #region [ Field ]
 
