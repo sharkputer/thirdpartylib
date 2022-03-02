@@ -11,7 +11,7 @@ namespace CudoIntellivixServer.Model
         InsertDB = 0,           // 유동인구(DB Insert)
         SendLed_Local = 1,      // 전광판 전송(로컬타입)
         SendLed_Server = 2,     // 전광판 전송(서버타입)
-        SendEmergencyBell = 3,  // 비상셀 서버로 전송
+        SendEmergencyBell = 3,  // 비상벨 서버로 전송
     };
 
     public class RuleInfo

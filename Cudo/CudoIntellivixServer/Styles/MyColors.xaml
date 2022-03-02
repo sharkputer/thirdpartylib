@@ -7,7 +7,8 @@
     <SolidColorBrush x:Key="VideoViewerBGColor" Color="#2b2c2e" />
 
     <SolidColorBrush x:Key="AccentHighColor" Color="#FF4371A9" />
-    <SolidColorBrush x:Key="AccentLowColor" Color="#5E5E5E" />
+    <!--<SolidColorBrush x:Key="AccentLowColor" Color="#5E5E5E" />-->
+    <SolidColorBrush x:Key="AccentLowColor" Color="#00759E" />
     <SolidColorBrush x:Key="SemiAccentLowColor" Color="#FF3F7ECC" />
     <SolidColorBrush x:Key="MouseOverColor" Color="#FF1E79E7" />
     <SolidColorBrush x:Key="DefaultBackColor" Color="#FF333333" />

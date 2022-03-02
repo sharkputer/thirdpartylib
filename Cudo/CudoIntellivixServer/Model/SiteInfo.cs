@@ -263,7 +263,7 @@ namespace CudoIntellivixServer.Model
             string serverIP = GlobalVariable.Instance().EmergencyBellServerIP;
             string serverPort = GlobalVariable.Instance().EmergencyBellServerPort;
 
-            string strUrl = $"http://{serverIP}:{serverPort}/c2c.php?phone=*004{extInfo}exten=00";
+            string strUrl = $"http://{serverIP}:{serverPort}/c2c.php?phone={extInfo}&exten=00";
 
             var httpWebRequest = (HttpWebRequest)WebRequest.Create(strUrl);
             httpWebRequest.Method = "GET";
