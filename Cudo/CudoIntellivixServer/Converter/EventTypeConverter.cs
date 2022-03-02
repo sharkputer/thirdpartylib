@@ -22,7 +22,7 @@ namespace CudoIntellivixServer.Converter
                 case EventAction.SendLed_Server:
                     return "전광판 전송(서버타입)";
                 case EventAction.SendEmergencyBell:
-                    return "비상셀 서버로 전송";
+                    return "비상벨 서버로 전송";
                 default:
                     return "정의되지않은동작";
             }
