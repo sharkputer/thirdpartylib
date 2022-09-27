@@ -37,7 +37,7 @@ namespace CudoIntellivixServer
 
         #region [ Field ]
         public DatabaseInfo DBInfo { set; get; }
-        
+
         private ObservableCollection<IntellivixServerInfo> _IntellivixServers;
         public ObservableCollection<IntellivixServerInfo> IntellivixServers
         {
@@ -80,14 +80,18 @@ namespace CudoIntellivixServer
 
         // 장치 타입 코드
         public Dictionary<string, string> DevTypeCodes = new Dictionary<string, string>();
-        
+
         // Rule 정보 저장 폴더
         public string RuleSettingDir { set; get; }
+
+        // Program Type Code 
+        public string ProgramTypeCode { set; get; }
+
         #endregion
 
         public GlobalVariable()
         {
-            
+
         }
 
         public void Init()
@@ -98,14 +102,20 @@ namespace CudoIntellivixServer
             DBInfo.LoadDBInfo();
 
             LoadSettingValue();
-            
+
             LoadIntellivixServerInfo();
-
-            LoadSiteInfo();
-
-            LoadSiteTypeCode();
-            LoadDevMakers();
-            LoadDevTypeCode();
+                                   
+            if (ProgramTypeCode == "EPSS")
+            {
+                LoadShelterInfo();
+            }
+            else
+            {
+                LoadSiteInfo();
+                LoadSiteTypeCode();
+                LoadDevMakers();
+                LoadDevTypeCode();
+            }
 
             LoadInitWebServerInfo();
 
@@ -119,6 +129,8 @@ namespace CudoIntellivixServer
 
         public void LoadSettingValue()
         {
+            ProgramTypeCode = (AppConfiguration.GetAppConfig("ProgramTypeCode") == null ? "Normal" : AppConfiguration.GetAppConfig("ProgramTypeCode"));
+
             RuleSettingDir = AppDomain.CurrentDomain.BaseDirectory + @"rules\";
 
             if (Directory.Exists(RuleSettingDir) == false)
@@ -128,14 +140,13 @@ namespace CudoIntellivixServer
             CheckInterval = Convert.ToInt32(tmp);
 
             SiteTypeCode = (AppConfiguration.GetAppConfig("SiteTypeCode") == null ? "01,03,07" : AppConfiguration.GetAppConfig("SiteTypeCode"));
-            ServerTypeCode = (AppConfiguration.GetAppConfig("ServerTypeCode") == null ? "012" : AppConfiguration.GetAppConfig("ServerTypeCode"));
-            
+            ServerTypeCode = (AppConfiguration.GetAppConfig("ServerTypeCode") == null ? "" : AppConfiguration.GetAppConfig("ServerTypeCode"));
+
             LEDServerIP = (AppConfiguration.GetAppConfig("LED_Server_IP") == null ? "127.0.0.1" : AppConfiguration.GetAppConfig("LED_Server_IP"));
             LEDServerPort = (AppConfiguration.GetAppConfig("LED_Server_Port") == null ? "4574" : AppConfiguration.GetAppConfig("LED_Server_Port"));
 
             EmergencyBellServerIP = (AppConfiguration.GetAppConfig("EmergencyBell_Server_IP") == null ? "127.0.0.1" : AppConfiguration.GetAppConfig("EmergencyBell_Server_IP"));
             EmergencyBellServerPort = (AppConfiguration.GetAppConfig("EmergencyBell_Server_Port") == null ? "4574" : AppConfiguration.GetAppConfig("EmergencyBell_Server_Port"));
-            
 
         }
 
@@ -151,7 +162,7 @@ namespace CudoIntellivixServer
 
             AppConfiguration.SetAppConfig("EmergencyBell_Server_IP", EmergencyBellServerIP);
             AppConfiguration.SetAppConfig("EmergencyBell_Server_Port", EmergencyBellServerPort);
-            
+
         }
 
         public void LoadInitWebServerInfo()
@@ -161,7 +172,7 @@ namespace CudoIntellivixServer
 
         public void ConnectAllIntellivixServer()
         {
-            foreach(IntellivixServerInfo i in IntellivixServers)
+            foreach (IntellivixServerInfo i in IntellivixServers)
             {
                 i.ConnectServer();
             }
@@ -179,6 +190,36 @@ namespace CudoIntellivixServer
 
         public void LoadIntellivixServerInfo()
         {
+            //=======================================================================
+            // [2022-09-27, By Pointor] - 은평구청 (스마트 쉼터 연계로 인한 수정)
+            // ServerTypeCode == "" 이면 설정파일에서 읽어 옴
+            //=======================================================================
+            if (string.IsNullOrEmpty(ServerTypeCode))
+            {
+                LoadIntellivixServerInfoFromSettingFile();
+            }
+            else
+            {
+                LoadIntellivixServerInfoFromDB();
+            }
+        }
+
+        public void LoadIntellivixServerInfoFromSettingFile()
+        {
+            IntellivixServerInfo server = new IntellivixServerInfo();
+            server.IP = (AppConfiguration.GetAppConfig("Intellivix_IP") == null ? "127.0.0.1" : AppConfiguration.GetAppConfig("Intellivix_IP"));
+            server.Port = (AppConfiguration.GetAppConfig("Intellivix_Port") == null ? 7681 : AppConfiguration.GetAppConfig("Intellivix_Port").ToInt());
+            server.UserID = (AppConfiguration.GetAppConfig("Intellivix_Id") == null ? "intellivix" : AppConfiguration.GetAppConfig("Intellivix_Id"));
+            server.UserPwd = (AppConfiguration.GetAppConfig("Intellivix_pwd") == null ? "********" : AppConfiguration.GetAppConfig("Intellivix_pwd"));
+            server.Name = "지능형 영상 분석 서버";
+            server.CompanyCD = "INTELLIVIX";
+
+            IntellivixServers.Add(server);
+        }
+
+        public void LoadIntellivixServerInfoFromDB()
+        {
+
             String strQuery = $"SELECT * FROM tb_server_info WHERE server_type_cd='{ServerTypeCode}' ";
 
             String strCon = GlobalVariable.Instance().DBInfo.GetConnectString();
@@ -205,6 +246,64 @@ namespace CudoIntellivixServer
                             server.CompanyCD = reader["company_cd"].ToString();
 
                             IntellivixServers.Add(server);
+                        }
+
+                        reader.Close();
+
+                        conn.Close();
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                log.Error($"DB exception ==> {ex.Message}");
+                return;
+            }
+        }
+
+        //=======================================================================
+        // [2022-09-27, By Pointor] - 은평 스마트 쉘터 관련 loading
+        //=======================================================================
+        public void LoadShelterInfo()
+        {
+            String strQuery = $"SELECT * FROM sst_shelter_info"; 
+            String strCon = GlobalVariable.Instance().DBInfo.GetConnectString();
+
+            try
+            {
+                using (MySqlConnection conn = new MySqlConnection(strCon))
+                {
+                    conn.Open();
+
+                    if (conn.State == System.Data.ConnectionState.Open)
+                    {
+                        MySqlCommand cmd = new MySqlCommand(strQuery, conn);
+                        MySqlDataReader reader = cmd.ExecuteReader();
+
+                        while (reader.Read())
+                        {
+                            String siteID = reader["SHELTER_CD"].ToString();
+
+                            SiteInfo site = new SiteInfo(siteID);
+
+                            site.SiteName = reader["shelter_name"].ToString();
+                            site.Title = "[" + site.SiteID + "] " + site.SiteName;
+
+                            string camIP = reader["cam1_ip"] == null ? "" : reader["cam1_ip"].ToString();
+                            string camID = reader["cam1_id"] == null ? "" : reader["cam1_id"].ToString();
+                            string camPwd = reader["cam1_pw"] == null ? "" : reader["cam1_pw"].ToString();
+
+                            DeviceInfo devInfo = new DeviceInfo();
+                            devInfo.IP = camIP;
+                            devInfo.UserID = camID;
+                            devInfo.UserPwd = camPwd;
+
+                            devInfo.Site = site;
+                            devInfo.LoadRuleInfo();
+
+                            site.DeviceList.Add(devInfo);
+
+                            Sites.Add(site);
                         }
 
                         reader.Close();

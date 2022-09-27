@@ -192,11 +192,14 @@
                                             HeaderTextAlignment="Center"
                                             IsReadOnly="True"
                                             Width="200"/>
+                        <!-- 은평 스마트 쉘터에서는 필요 없는 부분 -->
+                        <!--
                         <telerik:GridViewDataColumn Header="사이트 검지 종류"  
                                             DataMemberBinding="{Binding SiteType}" 
                                             HeaderTextAlignment="Center"
                                             IsReadOnly="True"
-                                            Width="120"/>
+                                            Width="120"/> -->
+                        
                         <telerik:GridViewDataColumn Header="마지막 검지 시간"  
                                             DataMemberBinding="{Binding LastDetectTime, Converter={StaticResource ResourceKey=DateConverter}}" 
                                             HeaderTextAlignment="Center"

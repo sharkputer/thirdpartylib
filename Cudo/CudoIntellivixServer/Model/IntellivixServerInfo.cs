@@ -6,6 +6,7 @@ using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
 using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Net;
 using System.Text;
@@ -92,6 +93,24 @@ namespace CudoIntellivixServer.Model
             }
         }
 
+        public void SaveEvtInfo(string strData)
+        {
+            try
+            {
+                string path = AppDomain.CurrentDomain.BaseDirectory + "evt";
+                Directory.CreateDirectory(path);
+
+                string filename = path + $"//{DateTime.Now.ToString("yyyy-MM-dd-HH-mm-ss-fff")}.evt";
+
+                File.WriteAllText(filename, strData);
+            }
+            catch(Exception ex)
+            {
+                log.Error(ex.Message);
+                return;
+            }
+        }
+
         private void DoProc()
         {
             while(ProcContinue)
@@ -114,6 +133,10 @@ namespace CudoIntellivixServer.Model
 
                         if (recvData == "")
                             continue;
+
+                        // 2022-09-27, By Pointor - Debug
+                        // 이벤트 정보 저장
+                        SaveEvtInfo(recvData);
 
                         JObject obj = JObject.Parse(recvData);
 
