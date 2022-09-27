@@ -13,6 +13,7 @@ using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Input;
 using System.Windows.Threading;
+using WatsonWebserver;
 
 namespace CudoIntellivixServer.ViewModel
 {
@@ -22,7 +23,7 @@ namespace CudoIntellivixServer.ViewModel
 
         #region [ Field ]
         MainWindow MainWin = null;
-        HttpServer httpServer = null;
+        Server httpServer = null;
 
         private ObservableCollection<SiteInfo> _Sites;
         public ObservableCollection<SiteInfo> Sites
@@ -140,6 +141,7 @@ namespace CudoIntellivixServer.ViewModel
 
         public void InitWebServer()
         {
+            /*
             var route_config = new List<Route>() {
                 new Route {
                     Name = "Hello Handler",
@@ -154,78 +156,77 @@ namespace CudoIntellivixServer.ViewModel
                     Callable = SignalChangeHandler
                 },
             };
+            */
 
-            httpServer = new HttpServer(
+            httpServer = new Server(
+                IctSkCommon.Utils.IctSkUtils.GetMyIP(),
                 GlobalVariable.Instance().WebServerPort,
-                route_config);
+                false, DefaultRoute);
+
+            httpServer.Routes.Content.Add("/Images/", true);
 
             log.Debug($"Start Web Server Port = {GlobalVariable.Instance().WebServerPort}");
 
-            Thread thread = new Thread(new ThreadStart(httpServer.Listen));
-            thread.Start();
+            //Thread thread = new Thread(new ThreadStart(httpServer.Listen));
+            //thread.Start();
+            httpServer.Start();
         }
 
-        private HttpResponse HomeIndex(HttpRequest request)
+        public static async Task DefaultRoute(HttpContext ctx)
         {
-            return new HttpResponse()
-            {
-                ContentAsUTF8 = "Hello",
-                ReasonPhrase = "OK",
-                StatusCode = "200"
-            };
-
+            await ctx.Response.Send("Hello, this is a http server !");
         }
 
-        private HttpResponse SignalChangeHandler(HttpRequest request)
-        {
-            // Signal Change (보행신호 변경)
-            String str = request.Content;
+        //private HttpResponse SignalChangeHandler(HttpRequest request)
+        //{
+        //    // Signal Change (보행신호 변경)
+        //    String str = request.Content;
 
-            log.Debug($"Get Signal Change => {str}");
+        //    log.Debug($"Get Signal Change => {str}");
 
-            Task.Run(() => {
-                SetSignalChange(str);
-            });
+        //    Task.Run(() => {
+        //        SetSignalChange(str);
+        //    });
             
 
-            JObject obj = new JObject();
-            obj["result_code"] = "0";
-            obj["result_desc"] = "success";
+        //    JObject obj = new JObject();
+        //    obj["result_code"] = "0";
+        //    obj["result_desc"] = "success";
 
-            return new HttpResponse()
-            {   
-                ContentAsUTF8 = obj.ToString(),
-                ReasonPhrase = "OK",
-                StatusCode = "200"
-            };
-        }
+        //    return new HttpResponse()
+        //    {   
+        //        ContentAsUTF8 = obj.ToString(),
+        //        ReasonPhrase = "OK",
+        //        StatusCode = "200"
+        //    };
+        //}
 
-        private void SetSignalChange(String str)
-        {
-            JObject obj = JObject.Parse(str);
+        //private void SetSignalChange(String str)
+        //{
+        //    JObject obj = JObject.Parse(str);
 
-            String strSiteID = obj["site_id"].ToString();
-            String strColor = obj["color"].ToString();
+        //    String strSiteID = obj["site_id"].ToString();
+        //    String strColor = obj["color"].ToString();
 
-            if(strColor == "0")
-            {
-                // 보행신호가 멈추면 처리 - 빨간색
-                SiteInfo sInfo = GlobalVariable.Instance().GetSiteInfobyID(strSiteID);
+        //    if(strColor == "0")
+        //    {
+        //        // 보행신호가 멈추면 처리 - 빨간색
+        //        SiteInfo sInfo = GlobalVariable.Instance().GetSiteInfobyID(strSiteID);
 
-                if (sInfo != null)
-                {
-                    if(sInfo.ForwardCount > 0)
-                    {
-                        InsertPeopleCountDB(sInfo);
-                    }
+        //        if (sInfo != null)
+        //        {
+        //            if(sInfo.ForwardCount > 0)
+        //            {
+        //                InsertPeopleCountDB(sInfo);
+        //            }
 
-                    sInfo.ForwardCount = 0;
-                    sInfo.BackwardCount = 0;
-                    sInfo.OperMsg = $"Get Signal -> Init Count !!";
-                    sInfo.LastUpdateTime = DateTime.Now;
-                }
-            }            
-        }
+        //            sInfo.ForwardCount = 0;
+        //            sInfo.BackwardCount = 0;
+        //            sInfo.OperMsg = $"Get Signal -> Init Count !!";
+        //            sInfo.LastUpdateTime = DateTime.Now;
+        //        }
+        //    }            
+        //}
 
         private void InsertPeopleCountDB(SiteInfo sInfo)
         {
