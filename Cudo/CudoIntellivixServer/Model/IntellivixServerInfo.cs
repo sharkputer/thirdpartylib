@@ -44,6 +44,7 @@ namespace CudoIntellivixServer.Model
         OutOfPeople = 23,   //체류-초과인원
         OutOfTime = 24,     //체류-시간초과
         Visit_OnePeople=25, //체류-단독인원체류
+        NonMask = 37,
     };
 
     public class IntellivixServerInfo : ServerInfo
@@ -173,6 +174,11 @@ namespace CudoIntellivixServer.Model
 
                                             CudoEventType cudoEvent = (CudoEventType)eventInfo.EventType;
                                             devInfo.DoRuleRun(cudoEvent);
+
+
+                                            sInfo.SendEvent(devInfo, eventInfo);
+
+
                                             /*
                                             if (eventInfo.EventType == (int)CudoEventType.CrossingLine)
                                             {
