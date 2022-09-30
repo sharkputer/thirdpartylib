@@ -11,6 +11,9 @@ using log4net;
 using IctSkUtils;
 using IctSkCommon;
 using System.IO;
+using CudoIntellivixLib.Web;
+using System.Net;
+using IctSkCommon.Utils;
 
 namespace CudoIntellivixServer
 {
@@ -726,6 +729,98 @@ namespace CudoIntellivixServer
             }
 
             return ret;
+        }
+
+        #region [ Get Capture Image ]
+        public async Task<bool> GetCaptureImage(DeviceInfo dev, string savepath)
+        {
+            bool bRet = false;
+
+
+            // Default
+            String strUri = $"http://{dev.IP}/capture/ch1.jpg";
+
+
+            //if (camInfo.Maker == "008" || camInfo.Maker == "009")
+            //    strUri = $"http://{camInfo.IP}/snapshot/1/snapshot.jpg";
+
+
+
+            //_RecvImageTime = DateTime.Now;
+            //CamOrgName = TempDir + _RecvImageTime.ToString("yyyy_MM_dd_HH_mm_ss") + ".jpg";
+
+            try
+            {
+                using (MyWebClient client = new MyWebClient())
+                {
+                    client.Credentials = new NetworkCredential(dev.UserID, dev.UserPwd);
+                    client.Headers[HttpRequestHeader.ContentType] = "image/jpeg";
+                    client.TimeOut = 3000;
+
+
+
+                    //Byte[] data = await client.DownloadDataTaskAsync(strUri);
+                    //File.WriteAllBytes(CamOrgName, data);
+
+                    //if (IsSaveTemp)
+                    //{
+                    //    await client.DownloadFileTaskAsync(strUri, CamOrgName);
+                    //}
+
+                    LogFile.WriteLog($"{dev.SiteID} LOG URI {strUri}, NAME {savepath}");
+
+
+                    await client.DownloadFileTaskAsync(strUri, savepath);
+
+                    LogFile.WriteLog($"{dev.SiteID} LOG CAP END");
+
+
+                    bRet = true;
+                }
+            }
+            catch (Exception ex)
+            {
+                LogFile.WriteLog($" Exception => uri={strUri} => {ex.Message}");
+                return false;
+            }
+
+
+            return bRet;
+        }
+        #endregion
+
+        public string CUDOEvtType2WebEvtType(CudoEventType evt)
+        {
+            string result = "00";
+
+            switch(evt)
+            {
+                case CudoEventType.FallDown:
+                    {
+                        result = "01";
+                        break;
+                    }
+
+                case CudoEventType.NonMask:
+                    {
+                        result = "02";
+                        break;
+                    }
+
+                case CudoEventType.Violence:
+                    {
+                        result = "03";
+                        break;
+                    }
+
+                case CudoEventType.OutOfTime:
+                    {
+                        result = "04";
+                        break;
+                    }
+            }
+
+            return result;
         }
         #endregion
     }

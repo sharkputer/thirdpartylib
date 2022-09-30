@@ -9,6 +9,10 @@ using System.Text;
 using System.Threading.Tasks;
 using log4net;
 using IctSkCommon;
+using static IctSkCommon.Client.WebClientRequest;
+using CudoIntellivixLib;
+using IctSkCommon.Utils;
+using System.IO;
 
 namespace CudoIntellivixServer.Model
 {
@@ -273,5 +277,92 @@ namespace CudoIntellivixServer.Model
             httpResponse.Dispose();
         }
 
+        public async Task SendEvent(DeviceInfo dev, VAEvt eventdata)
+        {
+            string eventtype = GlobalVariable.Instance().CUDOEvtType2WebEvtType((CudoEventType)eventdata.EventType);
+            if (eventtype == "00")
+                return;
+
+            DateTime NowTime = DateTime.Now;
+            string imagefolder = $@"EventImage\{SiteID}\";
+            string imagepath = $@"{imagefolder}{NowTime.ToString("yyyyMMddHHmmssfff")}";
+
+            if (!Directory.Exists(imagefolder))
+                Directory.CreateDirectory(imagefolder);
+
+            await GlobalVariable.Instance().GetCaptureImage(dev, imagepath);
+
+            ReqUploadCUDOEventData(eventdata, imagepath);
+        }
+
+        public void ReqUploadCUDOEventData(VAEvt eventdata, string imagepath)
+        {
+            bool Result = false;
+
+            string URL = "";
+
+            RequestMultipart multipart = new RequestMultipart(URL);
+
+
+            DateTime eventtime = DateTime.ParseExact(eventdata.DetectTime, "yyyyMMddTHHmmss.fff", null);
+            // event_date_time
+            multipart.AddParam("event_date_time", new FormText() { Text = eventtime.ToString("yyyyMMddHHmmssf") });
+
+            // shelter_cd
+            multipart.AddParam("shelter_cd", new FormText() { Text = SiteID });
+
+            string eventtype = GlobalVariable.Instance().CUDOEvtType2WebEvtType((CudoEventType)eventdata.EventType);
+            // event_type
+            multipart.AddParam("event_type", new FormText() { Text = eventtype });
+
+            // LPR Image
+            multipart.AddParam($"image_1", new FormFile()
+            {
+                ContentType = ContentTypes.JPEG,
+                FilePath = imagepath
+            });
+
+            ResponseData ResData = multipart.Send();
+
+            if (ResData.IsSuccess)
+            {
+                try
+                {
+                    JObject ResJson = JObject.Parse(ResData.Response);
+                    if (ResJson.ContainsKey("result_code"))
+                    {
+                        if (int.Parse(ResJson["result_code"].ToString()) == 0)
+                        {
+                            Result = true;
+                        }
+                        else
+                            Result = false;
+
+                    }
+                    else
+                        Result = false;
+
+                }
+                catch
+                {
+                    Result = false;
+
+                }
+            }
+            else
+            {
+                LogFile.WriteLog($"ReqUploadImageData Request Error\n(Exception)\n{ResData.Ex.Message}");
+                Result = false;
+            }
+
+            if (Result)
+            {
+                LogFile.WriteLog($"[{SiteID}] {eventtype} 이벤트 데이터 전송 성공");
+            }
+            else
+            {
+                LogFile.WriteLog($"[{SiteID}] {eventtype} 이벤트 데이터 전송 실패");
+            }
+        }
     }
 }
