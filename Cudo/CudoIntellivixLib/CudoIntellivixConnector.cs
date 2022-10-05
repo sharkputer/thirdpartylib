@@ -25,6 +25,7 @@ namespace CudoIntellivixLib
 
         public event EventHandler<Exception> Error;
         public event EventHandler<String> MessageReceived;
+        public event EventHandler<byte[]> DataReceived;
         public event EventHandler Closed;
         public event EventHandler Opened;
 
@@ -288,6 +289,7 @@ namespace CudoIntellivixLib
             WebSock.Error += WebSock_Error;
             WebSock.Closed += WebSock_Closed;
             WebSock.MessageReceived += WebSock_MessageReceived;
+            WebSock.DataReceived += WebSock_DataReceived;
 
             try
             {
@@ -301,6 +303,8 @@ namespace CudoIntellivixLib
 
             return true;
         }
+
+        
 
         public void DisconnectWebSocket()
         {
@@ -324,6 +328,14 @@ namespace CudoIntellivixLib
 
             if (MessageReceived != null)
                 MessageReceived(this, msg);
+        }
+        
+        private void WebSock_DataReceived(object sender, DataReceivedEventArgs e)
+        {
+            log.Debug($"Binary data length : {e.Data.Length}");
+
+            if (DataReceived != null)
+                DataReceived(this, e.Data);
         }
 
         private void WebSock_Closed(object sender, EventArgs e)
