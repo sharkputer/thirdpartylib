@@ -277,7 +277,7 @@ namespace CudoIntellivixServer.Model
             httpResponse.Dispose();
         }
 
-        public async Task SendEvent(DeviceInfo dev, VAEvt eventdata)
+        public async Task SendEvent(DeviceInfo dev, VAEvt eventdata, byte[] imagedata)
         {
             string eventtype = GlobalVariable.Instance().CUDOEvtType2WebEvtType((CudoEventType)eventdata.EventType);
             if (eventtype == "00")
@@ -285,13 +285,14 @@ namespace CudoIntellivixServer.Model
 
             DateTime NowTime = DateTime.Now;
             string imagefolder = $@"EventImage\{SiteID}\";
-            string imagepath = $@"{imagefolder}{NowTime.ToString("yyyyMMddHHmmssfff")}";
+            string imagepath = $@"{imagefolder}{NowTime.ToString("yyyyMMddHHmmssfff")}.png";
 
             if (!Directory.Exists(imagefolder))
                 Directory.CreateDirectory(imagefolder);
 
-            await GlobalVariable.Instance().GetCaptureImage(dev, imagepath);
+            //await GlobalVariable.Instance().GetCaptureImage(dev, imagepath);
 
+            File.WriteAllBytes(imagepath, imagedata);
             ReqUploadCUDOEventData(eventdata, imagepath);
         }
 
@@ -299,7 +300,7 @@ namespace CudoIntellivixServer.Model
         {
             bool Result = false;
 
-            string URL = "";
+            string URL = "http://192.168.219.50:8080/api/saveCudoEventInfo.req";
 
             RequestMultipart multipart = new RequestMultipart(URL);
 

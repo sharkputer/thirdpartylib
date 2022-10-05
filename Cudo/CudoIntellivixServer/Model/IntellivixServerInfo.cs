@@ -55,7 +55,9 @@ namespace CudoIntellivixServer.Model
         public bool Connected { set; get; }
 
         private List<string> RecvDataList = new List<String>();
+        private List<byte[]> RecvBytesList = new List<byte[]>();
         private object Lockobj = new object();
+        private object Lockobj2 = new object();
         private Thread ProcThread = null;
         private bool ProcContinue = false;
 
@@ -75,10 +77,12 @@ namespace CudoIntellivixServer.Model
             CudoConnector.Opened += CudoConnector_Opened;
             CudoConnector.Closed += CudoConnector_Closed;
             CudoConnector.MessageReceived += CudoConnector_MessageReceived;
+            CudoConnector.DataReceived += CudoConnector_DataReceived;
 
             Connected = await CudoConnector.Start(UserID, UserPwd);
         }
 
+        
 
         public void DisconnectServer()
         {
@@ -125,15 +129,34 @@ namespace CudoIntellivixServer.Model
                     while(RecvDataList.Count > 0)
                     {
                         String recvData = "";
+                        byte[] recvbytes = null;
 
                         lock(Lockobj)
                         {
                             recvData = RecvDataList[0];
-                            RecvDataList.RemoveAt(0);
+                            //RecvDataList.RemoveAt(0);
                         }
 
                         if (recvData == "")
                             continue;
+
+                        lock(Lockobj2)
+                        {
+                            recvbytes = RecvBytesList[0]; 
+                        }
+
+                        if (recvbytes == null)
+                            continue;
+
+                        lock (Lockobj) 
+                        {
+                            RecvDataList.RemoveAt(0);
+                        }
+
+                        lock (Lockobj2)
+                        {
+                            RecvBytesList.RemoveAt(0);
+                        }
 
                         // 2022-09-27, By Pointor - Debug
                         // 이벤트 정보 저장
@@ -176,7 +199,7 @@ namespace CudoIntellivixServer.Model
                                             devInfo.DoRuleRun(cudoEvent);
 
 
-                                            sInfo.SendEvent(devInfo, eventInfo);
+                                            sInfo.SendEvent(devInfo, eventInfo, recvbytes);
 
 
                                             /*
@@ -231,6 +254,16 @@ namespace CudoIntellivixServer.Model
             lock (Lockobj)
             {
                 RecvDataList.Add(e);
+            }
+        }
+
+        private void CudoConnector_DataReceived(object sender, byte[] e)
+        {
+            OperMsg = $"[{DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss")}] - Recv Binary Msg !!";
+
+            lock (Lockobj2)
+            {
+                RecvBytesList.Add(e);
             }
         }
 
