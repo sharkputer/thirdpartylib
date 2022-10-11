@@ -282,7 +282,7 @@ namespace CudoIntellivixLib
             if (WebSock != null)
                 DisconnectWebSocket();
 
-            String strAddr = $"ws://{IP}:{WebPort}/vaMetadata?evtMeta=begun,evtImg&api-key={APIKey}";
+            String strAddr = $"ws://{IP}:{WebPort}/vaMetadata?evtMeta=begun,ended,evtImg&api-key={APIKey}";
 
             WebSock = new WebSocket(strAddr, "va-metadata");
             WebSock.Opened += WebSock_Opened;
