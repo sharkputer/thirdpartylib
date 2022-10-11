@@ -66,6 +66,8 @@ namespace CudoIntellivixServer.Converter
                     return "체류-시간초과";
                 case CudoEventType.Visit_OnePeople:
                     return "체류-단독인원체류";
+                case CudoEventType.NonMask:
+                    return "마스크 미착용";
                 default:
                     return "정의되지않은이벤트";
             }
