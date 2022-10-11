@@ -300,7 +300,7 @@ namespace CudoIntellivixServer.Model
         {
             bool Result = false;
 
-            string URL = "http://192.168.219.50:8080/api/saveCudoEventInfo.req";
+            string URL = GlobalVariable.Instance().EPImageServerURL;
 
             RequestMultipart multipart = new RequestMultipart(URL);
 

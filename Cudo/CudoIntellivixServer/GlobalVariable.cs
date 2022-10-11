@@ -90,6 +90,9 @@ namespace CudoIntellivixServer
         // Program Type Code 
         public string ProgramTypeCode { set; get; }
 
+        // 은평 쿠도 연계 이미지 서버
+        public string EPImageServerURL { get; set; }
+
         #endregion
 
         public GlobalVariable()
@@ -110,6 +113,7 @@ namespace CudoIntellivixServer
                                    
             if (ProgramTypeCode == "EPSS")
             {
+                LoadShelterSystemInfo();
                 LoadShelterInfo();
             }
             else
@@ -128,6 +132,14 @@ namespace CudoIntellivixServer
         public void DeInit()
         {
             DisconnectAllIntellivixServer();
+        }
+
+        public void LoadShelterSystemInfo()
+        {
+            EPImageServerURL = (AppConfiguration.GetAppConfig("EPImageServerURL") == null ? "" : AppConfiguration.GetAppConfig("EPImageServerURL"));
+
+            String tmp = (AppConfiguration.GetAppConfig("CheckInterval") == null ? "5" : AppConfiguration.GetAppConfig("CheckInterval"));
+            CheckInterval = Convert.ToInt32(tmp);
         }
 
         public void LoadSettingValue()
