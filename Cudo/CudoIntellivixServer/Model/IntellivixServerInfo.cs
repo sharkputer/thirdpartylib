@@ -44,7 +44,7 @@ namespace CudoIntellivixServer.Model
         OutOfPeople = 23,   //체류-초과인원
         OutOfTime = 24,     //체류-시간초과
         Visit_OnePeople=25, //체류-단독인원체류
-        NonMask = 37,
+        NonMask = 37,       //마스크 미착용
     };
 
     public class IntellivixServerInfo : ServerInfo
@@ -125,8 +125,9 @@ namespace CudoIntellivixServer.Model
                 int nCount = RecvDataList.Count;
 
                 if(nCount > 0)
-                { 
-                    while(RecvDataList.Count > 0)
+                {
+                    while (RecvDataList.Count > 0 &&
+                        RecvBytesList.Count > 0)
                     {
                         String recvData = "";
                         byte[] recvbytes = null;
