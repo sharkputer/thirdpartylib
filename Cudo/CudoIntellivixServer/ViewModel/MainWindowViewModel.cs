@@ -7,6 +7,7 @@ using Newtonsoft.Json.Linq;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading;
@@ -95,6 +96,8 @@ namespace CudoIntellivixServer.ViewModel
 
         public MainWindowViewModel(MainWindow _main)
         {
+            ClearTempFolder();
+
             InitWebServer();
 
             MainWin = _main;
@@ -107,6 +110,15 @@ namespace CudoIntellivixServer.ViewModel
             CheckTimer.Interval = TimeSpan.FromMinutes(GlobalVariable.Instance().CheckInterval);
             CheckTimer.Tick += CheckTimer_Tick;
             CheckTimer.Start();
+        }
+
+        private void ClearTempFolder()
+        {
+            if (Directory.Exists($@"EventImage")) 
+                Directory.Delete($@"EventImage", true);
+
+            if (Directory.Exists($@"evt"))
+                Directory.Delete($@"evt", true);
         }
 
         private void CheckTimer_Tick(object sender, EventArgs e)
@@ -230,14 +242,20 @@ namespace CudoIntellivixServer.ViewModel
 
         private void InsertPeopleCountDB(SiteInfo sInfo)
         {
-            String strQuery = $"INSERT INTO tb_people_cnt_info" +
-                $"(site_id, date_time, company_cd, signal_color, forward_count, backward_count) " +
+            //String strQuery = $"INSERT INTO tb_people_cnt_info" +
+            //    $"(site_id, date_time, company_cd, signal_color, forward_count, backward_count) " +
+            //    $"VALUES " +
+            //    $"('{sInfo.SiteID}', " +
+            //    $"'{DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss")}', " +
+            //    $"'005', 0, " +
+            //    $"{sInfo.ForwardCount}, " +
+            //    $"{sInfo.BackwardCount}); ";
+
+            DateTime NowT = DateTime.Now;
+            string strQuery = $"INSERT INTO sst_people_cnt " +
+                $"(PEOPLE_CD, SHELTER_CD, FORWARD_CNT, BACKWARD_CNT, REG_DATE) " +
                 $"VALUES " +
-                $"('{sInfo.SiteID}', " +
-                $"'{DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss")}', " +
-                $"'005', 0, " +
-                $"{sInfo.ForwardCount}, " +
-                $"{sInfo.BackwardCount}); ";
+                $"('{NowT.ToString("yyyyMMddHHmmssf")}_{sInfo.SiteID}', '{sInfo.SiteID}', '{sInfo.ForwardCount}', '{sInfo.BackwardCount}', '{NowT.ToString("yyyy-MM-dd HH:mm:ss")}');";
 
             String strCon = GlobalVariable.Instance().DBInfo.GetConnectString();
 
