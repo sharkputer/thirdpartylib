@@ -127,12 +127,28 @@ namespace CudoIntellivixServer.SubWindow
                 return;
             }
 
-            Rules.Add(new RuleInfo()
+            RuleInfo Rinfo = new RuleInfo()
             {
                 CudoEvent = SelectedEvent.Value,
                 RuleAction = SelectedAction.Value,
                 ExtInfo = this.ExtInfo
-            });
+            };
+
+            if (SelectedAction == EventAction.SendEmergencyBellSchedule)
+            {
+                ScheduleWin win = new ScheduleWin(Rinfo);
+                win.WindowStartupLocation = WindowStartupLocation.CenterOwner;
+                win.ShowDialog();
+
+                if (win.DialogResult == true)
+                {
+                    Rinfo.Schedule = win.VM.ScheduleIntervalTime;
+                }
+                else
+                    return;
+            }
+
+            Rules.Add(Rinfo);
 
             CamInfo.SaveRuleInfo();
         }
@@ -167,6 +183,20 @@ namespace CudoIntellivixServer.SubWindow
         public void OnUpdateRule()
         {
             if (SelectedRule == null) return;
+
+            if (SelectedRule.RuleAction == EventAction.SendEmergencyBellSchedule)
+            {
+                ScheduleWin win = new ScheduleWin(SelectedRule);
+                win.WindowStartupLocation = WindowStartupLocation.CenterOwner;
+                win.ShowDialog();
+
+                if (win.DialogResult == true)
+                {
+                    SelectedRule.Schedule = win.VM.ScheduleIntervalTime;
+                }
+                else
+                    return;
+            }
 
             SelectedRule.CudoEvent = SelectedEvent.Value;
             SelectedRule.RuleAction = SelectedAction.Value;
