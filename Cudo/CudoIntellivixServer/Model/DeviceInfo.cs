@@ -49,7 +49,7 @@ namespace CudoIntellivixServer.Model
 
         public DateTime LastRecvTime { set; get; }
         public DevStatus Status { set; get; }
-        
+
         public DeviceInfo()
         {
             DBIdx = 0;
@@ -80,6 +80,7 @@ namespace CudoIntellivixServer.Model
             string jsonData = File.ReadAllText(ruleFile);
 
             Rules = JsonConvert.DeserializeObject<ObservableCollection<RuleInfo>>(jsonData);
+            DoRuleRunSchedule();
         }
 
         public void SaveRuleInfo()
@@ -89,6 +90,7 @@ namespace CudoIntellivixServer.Model
             string jsonData = JsonConvert.SerializeObject(Rules, Formatting.Indented);
 
             File.WriteAllText(ruleFile, jsonData);
+            DoRuleRunSchedule();
         }
 
         public void DoRuleRun(CudoEventType cudoEvent)
@@ -97,13 +99,13 @@ namespace CudoIntellivixServer.Model
 
             if (ret == null) return;
 
-            foreach(RuleInfo r in ret)
+            foreach (RuleInfo r in ret)
             {
-                if(r.RuleAction == EventAction.InsertDB)
+                if (r.RuleAction == EventAction.InsertDB)
                 {
                     Site.AddPeopleCount();
                 }
-                else if(r.RuleAction == EventAction.SendLed_Local)
+                else if (r.RuleAction == EventAction.SendLed_Local)
                 {
                     Site.SendEventLed();
                 }
@@ -117,6 +119,18 @@ namespace CudoIntellivixServer.Model
                 }
             }
         }
+
+        public void DoRuleRunSchedule()
+        {
+            foreach (RuleInfo r in Rules)
+            {
+                if (r.RuleAction == EventAction.SendEmergencyBellSchedule)
+                {
+                    r.RestartRuleRunLoop(Site);
+                }
+            }
+        }
+        
         #endregion
 
 

@@ -78,7 +78,10 @@
       <HintPath>..\packages\log4net.2.0.12\lib\net45\log4net.dll</HintPath>
     </Reference>
     <Reference Include="MahApps.Metro.IconPacks.Core, Version=4.0.0.0, Culture=neutral, PublicKeyToken=0c0d510f9915137a, processorArchitecture=MSIL">
-      <HintPath>..\packages\MahApps.Metro.IconPacks.RemixIcon.4.9.0\lib\net46\MahApps.Metro.IconPacks.Core.dll</HintPath>
+      <HintPath>..\packages\MahApps.Metro.IconPacks.MaterialDesign.4.11.0\lib\net47\MahApps.Metro.IconPacks.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="MahApps.Metro.IconPacks.MaterialDesign, Version=4.0.0.0, Culture=neutral, PublicKeyToken=0c0d510f9915137a, processorArchitecture=MSIL">
+      <HintPath>..\packages\MahApps.Metro.IconPacks.MaterialDesign.4.11.0\lib\net47\MahApps.Metro.IconPacks.MaterialDesign.dll</HintPath>
     </Reference>
     <Reference Include="MahApps.Metro.IconPacks.RemixIcon, Version=4.0.0.0, Culture=neutral, PublicKeyToken=0c0d510f9915137a, processorArchitecture=MSIL">
       <HintPath>..\packages\MahApps.Metro.IconPacks.RemixIcon.4.9.0\lib\net46\MahApps.Metro.IconPacks.RemixIcon.dll</HintPath>
@@ -210,6 +213,9 @@
     <Compile Include="SubWindow\RuleInfoWin.xaml.cs">
       <DependentUpon>RuleInfoWin.xaml</DependentUpon>
     </Compile>
+    <Compile Include="SubWindow\ScheduleWin.xaml.cs">
+      <DependentUpon>ScheduleWin.xaml</DependentUpon>
+    </Compile>
     <Compile Include="SubWindow\SettingWin.xaml.cs">
       <DependentUpon>SettingWin.xaml</DependentUpon>
     </Compile>
@@ -251,6 +257,10 @@
       <SubType>Designer</SubType>
     </Page>
     <Page Include="SubWindow\RuleInfoWin.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="SubWindow\ScheduleWin.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
