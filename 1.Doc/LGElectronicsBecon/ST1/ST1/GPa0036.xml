@@ -1,0 +1,1197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gp xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="GPa0036" nm="지도맵" ty="Graphic Page" gpty="m" gpw="100" gph="100" mnidx="1/0/0" pth="/ST1/GPa0036">
+  <bg clr="Transparent" tspr="0" ty="Color" />
+  <gos>
+    <go id="15563" nm="Label52" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="480" y="994" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="4" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15562" nm="Label51" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="460" y="994" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="3" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15561" nm="Label50" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="440" y="994" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="2" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15560" nm="Label49" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="420" y="994" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="1" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15559" nm="Label48" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="624" y="876" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="4" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15558" nm="Label47" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="604" y="876" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="3" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15557" nm="Label46" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="584" y="876" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="2" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15556" nm="Label45" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="564" y="876" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="1" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15555" nm="Label44" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="542" y="830" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="4" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15554" nm="Label43" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="522" y="830" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="3" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15553" nm="Label42" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="502" y="830" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="2" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15552" nm="Label41" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="482" y="830" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="1" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15551" nm="Label40" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="722" y="817" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="4" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15550" nm="Label39" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="702" y="817" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="3" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15549" nm="Label38" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="682" y="817" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="2" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15548" nm="Label37" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="662" y="817" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="1" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15547" nm="Label36" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="636" y="734" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="4" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15546" nm="Label35" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="616" y="734" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="3" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15545" nm="Label34" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="596" y="734" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="2" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15544" nm="Label33" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="576" y="734" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="1" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15543" nm="Label32" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="541" y="672" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="4" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15542" nm="Label31" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="521" y="672" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="3" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15541" nm="Label30" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="501" y="672" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="2" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15540" nm="Label29" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="481" y="672" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="1" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15539" nm="Label28" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="730" y="674" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="4" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15538" nm="Label27" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="710" y="674" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="3" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15537" nm="Label26" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="690" y="674" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="2" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15536" nm="Label25" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="670" y="674" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="1" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15535" nm="Label24" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="610" y="598" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="4" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15534" nm="Label23" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="590" y="598" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="3" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15533" nm="Label22" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="570" y="598" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="2" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15532" nm="Label21" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="550" y="598" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="1" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15531" nm="Label20" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="466" y="608" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="4" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15530" nm="Label19" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="446" y="608" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="3" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15529" nm="Label18" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="426" y="608" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="2" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15528" nm="Label17" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="406" y="608" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="1" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15503" nm="Picture36" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="595" y="807" h="45" w="32" hylt="Graphic Pages\팝업\서부병원" hyl="/ST1/GFa0001/GPa0042" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/파랑2.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15527" nm="Line5" desc="" ty="LINE" stId="0" vsb="true" lk="false" x="609" y="847" h="5" w="30" dcw="p" opa="1" mnlvl="0">
+      <cont aln="MiddleCenter" nf="F1" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <line clr="Blue" w="5" sty="2" len="30" dir="0" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb aiv="false" ddcaiv="true" ldiv="false" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15526" nm="Line4" desc="" ty="LINE" stId="0" vsb="true" lk="false" x="629" y="767" h="75" w="5" dcw="p" opa="1" mnlvl="0">
+      <cont aln="MiddleCenter" nf="F1" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <line clr="Blue" w="5" sty="2" len="75" dir="1" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb aiv="false" ddcaiv="true" ldiv="false" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15497" nm="Picture31" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="693" y="748" h="45" w="32" hylt="Graphic Pages\팝업\은평세무서" hyl="/ST1/GFa0001/GPa0041" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/파랑2.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15524" nm="Line2" desc="" ty="LINE" stId="0" vsb="true" lk="false" x="664" y="758" h="40" w="5" dcw="p" opa="1" mnlvl="0">
+      <cont aln="MiddleCenter" nf="F1" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <line clr="Blue" w="5" sty="2" len="40" dir="1" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb aiv="false" ddcaiv="true" ldiv="false" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15523" nm="Line1" desc="" ty="LINE" stId="0" vsb="true" lk="false" x="664" y="787" h="5" w="50" dcw="p" opa="1" mnlvl="0">
+      <cont aln="MiddleCenter" nf="F1" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <line clr="Blue" w="5" sty="2" len="50" dir="0" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb aiv="false" ddcaiv="true" ldiv="false" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15522" nm="Picture51" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="451" y="925" h="45" w="32" hylt="Graphic Pages\팝업\증산역" hyl="/ST1/GFa0001/GPa0045" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/파랑2.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15521" nm="Label16" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="419" y="975" h="18" w="100" hylt="Graphic Pages\팝업\증산역" hyl="/ST1/GFa0001/GPa0045" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="증산역" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15520" nm="Picture50" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="478" y="993" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa9/LPa24119350684007" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15519" nm="Picture49" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="458" y="993" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa9/LPa24119350684003" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15518" nm="Picture48" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="438" y="993" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa9/LPa24119350684001" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15517" nm="Picture47" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="418" y="993" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa9/LPa24119350684018" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15516" nm="Picture46" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="437" y="539" h="45" w="32" hylt="Graphic Pages\팝업\수국사입구" hyl="/ST1/GFa0001/GPa0044" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/파랑2.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15515" nm="Label15" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="405" y="589" h="18" w="100" hylt="Graphic Pages\팝업\수국사입구" hyl="/ST1/GFa0001/GPa0044" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="수국사입구" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15514" nm="Picture45" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="464" y="607" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa8/LPa24119350532811" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15513" nm="Picture44" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="444" y="607" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa8/LPa24119350532807" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15512" nm="Picture43" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="424" y="607" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa8/LPa24119350532805" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15511" nm="Picture42" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="404" y="607" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa8/LPa24119350532822" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15510" nm="Label14" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="481" y="809" h="18" w="100" hylt="Graphic Pages\팝업\응암역 신사오거리" hyl="/ST1/GFa0001/GPa0043" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="신사오거리" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15509" nm="Picture41" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="513" y="741" h="45" w="32" hylt="Graphic Pages\팝업\응암역 신사오거리" hyl="/ST1/GFa0001/GPa0043" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/파랑2.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15508" nm="Label13" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="481" y="791" h="18" w="100" hylt="Graphic Pages\팝업\응암역 신사오거리" hyl="/ST1/GFa0001/GPa0043" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="응암역" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15507" nm="Picture40" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="540" y="829" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401462" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15506" nm="Picture39" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="520" y="829" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401458" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15505" nm="Picture38" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="500" y="829" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401456" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15504" nm="Picture37" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="480" y="829" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401473" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15502" nm="Label12" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="563" y="857" h="18" w="100" hylt="Graphic Pages\팝업\서부병원" hyl="/ST1/GFa0001/GPa0042" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="서부병원" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15501" nm="Picture35" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="622" y="875" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa6/LPa24119350269398" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15500" nm="Picture34" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="602" y="875" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa6/LPa24119350269394" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15499" nm="Picture33" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="582" y="875" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa6/LPa24119350269392" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15498" nm="Picture32" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="562" y="875" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa6/LPa24119350269409" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15496" nm="Label11" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="661" y="798" h="18" w="100" hylt="Graphic Pages\팝업\은평세무서" hyl="/ST1/GFa0001/GPa0041" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="은평세무서" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15495" nm="Picture30" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="720" y="816" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa5/LPa24119350140043" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15494" nm="Picture29" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="700" y="816" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa5/LPa24119350140039" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15493" nm="Picture28" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="680" y="816" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa5/LPa24119350140037" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15492" nm="Picture27" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="660" y="816" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa5/LPa24119350140054" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15491" nm="Label10" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="575" y="713" h="18" w="100" hylt="Graphic Pages\팝업\역촌역 역촌오거리" hyl="/ST1/GFa0001/GPa0040" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="역촌오거리" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15490" nm="Picture26" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="607" y="645" h="45" w="32" hylt="Graphic Pages\팝업\역촌역 역촌오거리" hyl="/ST1/GFa0001/GPa0040" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/파랑2.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15489" nm="Label9" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="575" y="695" h="18" w="100" hylt="Graphic Pages\팝업\역촌역 역촌오거리" hyl="/ST1/GFa0001/GPa0040" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="역촌역" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15488" nm="Picture25" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="634" y="733" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa10/LPa24119350819846" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15487" nm="Picture24" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="614" y="733" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa10/LPa24119350819842" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15486" nm="Picture23" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="594" y="733" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa10/LPa24119350819840" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15485" nm="Picture22" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="574" y="733" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa10/LPa24119350819857" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15484" nm="Label8" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="549" y="577" h="18" w="100" hylt="Graphic Pages\팝업\연신내역 로데오거리" hyl="/ST1/GFa0001/GPa0039" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="로데오거리" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15483" nm="Picture21" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="581" y="509" h="45" w="32" hylt="Graphic Pages\팝업\연신내역 로데오거리" hyl="/ST1/GFa0001/GPa0039" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/파랑2.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15482" nm="Label7" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="549" y="559" h="18" w="100" hylt="Graphic Pages\팝업\연신내역 로데오거리" hyl="/ST1/GFa0001/GPa0039" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="연신내역" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15481" nm="Picture20" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="608" y="597" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa4/LPa24119350015747" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15480" nm="Picture19" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="588" y="597" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa4/LPa24119350015743" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15479" nm="Picture18" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="568" y="597" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa4/LPa24119350015741" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15478" nm="Picture17" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="548" y="597" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa4/LPa24119350015758" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15477" nm="Label6" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="480" y="651" h="18" w="100" hylt="Graphic Pages\팝업\구산역 역촌중앙시장" hyl="/ST1/GFa0001/GPa0038" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="역촌중앙시장" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15476" nm="Picture16" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="512" y="583" h="45" w="32" hylt="Graphic Pages\팝업\구산역 역촌중앙시장" hyl="/ST1/GFa0001/GPa0038" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/파랑2.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15475" nm="Label5" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="480" y="633" h="18" w="100" hylt="Graphic Pages\팝업\구산역 역촌중앙시장" hyl="/ST1/GFa0001/GPa0038" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="구산역" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15474" nm="Picture15" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="539" y="671" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa3/LPa24119349893186" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15473" nm="Picture14" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="519" y="671" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa3/LPa24119349893182" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15472" nm="Picture13" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="499" y="671" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa3/LPa24119349893180" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15471" nm="Picture12" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="479" y="671" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa3/LPa24119349893197" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15470" nm="Label4" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="669" y="653" h="18" w="100" hylt="Graphic Pages\팝업\불광역 불광초등학교" hyl="/ST1/GFa0001/GPa0007" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="불광초등학교" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15469" nm="Picture11" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="701" y="585" h="45" w="32" hylt="Graphic Pages\팝업\불광역 불광초등학교" hyl="/ST1/GFa0001/GPa0007" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/파랑2.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15466" nm="Label2" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="669" y="635" h="18" w="100" hylt="Graphic Pages\팝업\불광역 불광초등학교" hyl="/ST1/GFa0001/GPa0007" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="불광역" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15465" nm="Picture10" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="728" y="673" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa2/LPa24119349749359" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15464" nm="Picture9" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="708" y="673" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa2/LPa24119349749355" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15463" nm="Picture8" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="688" y="673" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa2/LPa24119349749353" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15462" nm="Picture7" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="668" y="673" h="20" w="20" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa2/LPa24119349749370" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15387" nm="Label3" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="37" y="3" h="50" w="1110" hylt="Graphic Pages\은평구쉼터메인" hyl="/ST1/GPa0037" dcw="p" opa="0.3" mnlvl="0">
+      <cont tx="은평구 스마트쉼터" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Malgun Gothic" sz="24" bdc="true" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15403" nm="Picture6" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="37" y="65" h="1005" w="1110" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="#FFA0A0A0" imgPth="Custom/은평구_2.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+  </gos>
+  <grps />
+</gp>

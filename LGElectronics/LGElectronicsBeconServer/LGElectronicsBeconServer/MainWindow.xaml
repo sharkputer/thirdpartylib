@@ -1,0 +1,14 @@
+﻿<telerik:RadWindow  x:Class="LGElectronicsBeconServer.MainWindow"
+                    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                    xmlns:local="clr-namespace:LGElectronicsBeconServer"
+                    xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+                    xmlns:navigation="clr-namespace:Telerik.Windows.Controls.Navigation;assembly=Telerik.Windows.Controls.Navigation"
+                    mc:Ignorable="d"
+                    Header="MainWindow" Height="450" Width="800">        
+    <Grid>
+        
+    </Grid>
+</telerik:RadWindow>

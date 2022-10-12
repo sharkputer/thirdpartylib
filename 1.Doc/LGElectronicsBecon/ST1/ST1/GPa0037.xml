@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gp xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="GPa0037" nm="은평구쉼터메인" ty="Graphic Page" gpty="n" gpw="100" gph="100" mnidx="1/0/0" pth="/ST1/GPa0037">
+  <bg clr="Transparent" tspr="0" ty="Color" />
+  <gos>
+    <go id="15413" nm="GraphicPageViewer1" desc="" ty="GRAPHIC_PAGE_VIEWER" stId="0" vsb="true" lk="false" x="0" y="0" h="1070" w="1094" dcw="p" opa="1" mnlvl="0" gpPth="/ST1/GPa0036">
+      <cont tx="GraphicPageViewer1" txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="#FFA0A0A0" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+  </gos>
+  <grps />
+</gp>

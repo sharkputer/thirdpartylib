@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<logicalfolder fdid="OFa5" fdpth="/ST1/OFa5">
+  <logicalpoints>
+    <lpt id="LPa24119350140037" nm="내부조명" ty="33" pth="/ST1/OFa5/LPa24119350140037" ref="/DDC_은평세무서/내부조명" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350140038" nm="외부간접등" ty="33" pth="/ST1/OFa5/LPa24119350140038" ref="/DDC_은평세무서/외부간접등" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350140039" nm="공기정화기" ty="33" pth="/ST1/OFa5/LPa24119350140039" ref="/DDC_은평세무서/공기정화기" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350140040" nm="사이니지" ty="33" pth="/ST1/OFa5/LPa24119350140040" ref="/DDC_은평세무서/사이니지" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350140041" nm="열화상카메라" ty="33" pth="/ST1/OFa5/LPa24119350140041" ref="/DDC_은평세무서/열화상카메라" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350140042" nm="자동문" ty="33" pth="/ST1/OFa5/LPa24119350140042" ref="/DDC_은평세무서/자동문" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350140043" nm="출입문외부버튼" ty="33" pth="/ST1/OFa5/LPa24119350140043" ref="/DDC_은평세무서/출입문외부버튼" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350140044" nm="IDU_실내온도" ty="2" pth="/ST1/OFa5/LPa24119350140044" ref="/DDC_은평세무서/IDU_실내온도" pms="RO" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350140045" nm="IDU_에러코드" ty="2" pth="/ST1/OFa5/LPa24119350140045" ref="/DDC_은평세무서/IDU_에러코드" pms="RO" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350140046" nm="IDU_배관입구온도" ty="2" pth="/ST1/OFa5/LPa24119350140046" ref="/DDC_은평세무서/IDU_배관입구온도" pms="RO" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350140047" nm="IDU_배관출구온도" ty="2" pth="/ST1/OFa5/LPa24119350140047" ref="/DDC_은평세무서/IDU_배관출구온도" pms="RO" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350140048" nm="IDU_제품타입" ty="2" pth="/ST1/OFa5/LPa24119350140048" ref="/DDC_은평세무서/IDU_제품타입" pms="RO" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350140049" nm="IDU_운전모드_에어컨" ty="2" pth="/ST1/OFa5/LPa24119350140049" ref="/DDC_은평세무서/IDU_운전모드_에어컨" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350140050" nm="IDU_설정온도" ty="2" pth="/ST1/OFa5/LPa24119350140050" ref="/DDC_은평세무서/IDU_설정온도" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350140051" nm="IDU_바람세기" ty="2" pth="/ST1/OFa5/LPa24119350140051" ref="/DDC_은평세무서/IDU_바람세기" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350140052" nm="IDU_외부제어기실내온도" ty="2" pth="/ST1/OFa5/LPa24119350140052" ref="/DDC_은평세무서/IDU_외부제어기실내온도" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350140053" nm="IDU_실외기상태" ty="33" pth="/ST1/OFa5/LPa24119350140053" ref="/DDC_은평세무서/IDU_실외기상태" pms="RO" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350140054" nm="IDU_기동정지" ty="33" pth="/ST1/OFa5/LPa24119350140054" ref="/DDC_은평세무서/IDU_기동정지" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350140055" nm="IDU_잠금" ty="33" pth="/ST1/OFa5/LPa24119350140055" ref="/DDC_은평세무서/IDU_잠금" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24447794448900" nm="한전_수전 적산 유효전력량" ty="2" pth="/ST1/OFa5/LPa24447794448900" ref="/DDC_은평세무서/한전_수전 적산 유효전력량" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24447794448901" nm="한전_송전 적산 유효전력량" ty="2" pth="/ST1/OFa5/LPa24447794448901" ref="/DDC_은평세무서/한전_송전 적산 유효전력량" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24447794448902" nm="한전_수전 유효전력" ty="2" pth="/ST1/OFa5/LPa24447794448902" ref="/DDC_은평세무서/한전_수전 유효전력" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24447794448903" nm="한전_송전 유효전력" ty="2" pth="/ST1/OFa5/LPa24447794448903" ref="/DDC_은평세무서/한전_송전 유효전력" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24447794448904" nm="미세먼지_현재 CO2" ty="2" pth="/ST1/OFa5/LPa24447794448904" ref="/DDC_은평세무서/미세먼지_현재 CO2" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24447794448905" nm="미세먼지_현재 VOC" ty="2" pth="/ST1/OFa5/LPa24447794448905" ref="/DDC_은평세무서/미세먼지_현재 VOC" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24447794448906" nm="미세먼지_현재 VOC2" ty="2" pth="/ST1/OFa5/LPa24447794448906" ref="/DDC_은평세무서/미세먼지_현재 VOC2" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24447794448907" nm="미세먼지_현재 습도" ty="2" pth="/ST1/OFa5/LPa24447794448907" ref="/DDC_은평세무서/미세먼지_현재 습도" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24447794448908" nm="미세먼지_현재 온도" ty="2" pth="/ST1/OFa5/LPa24447794448908" ref="/DDC_은평세무서/미세먼지_현재 온도" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24447794448909" nm="미세먼지_현재 PM1.0" ty="2" pth="/ST1/OFa5/LPa24447794448909" ref="/DDC_은평세무서/미세먼지_현재 PM1.0" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24447794448910" nm="미세먼지_현재 PM2.5" ty="2" pth="/ST1/OFa5/LPa24447794448910" ref="/DDC_은평세무서/미세먼지_현재 PM2.5" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24447794448911" nm="미세먼지_현재 PM10" ty="2" pth="/ST1/OFa5/LPa24447794448911" ref="/DDC_은평세무서/미세먼지_현재 PM10" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24447794448912" nm="미세먼지_전체상태" ty="2" pth="/ST1/OFa5/LPa24447794448912" ref="/DDC_은평세무서/미세먼지_전체상태" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24447794448913" nm="미세먼지_VOC상태" ty="2" pth="/ST1/OFa5/LPa24447794448913" ref="/DDC_은평세무서/미세먼지_VOC상태" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24447794448914" nm="미세먼지_PM1.0상태" ty="2" pth="/ST1/OFa5/LPa24447794448914" ref="/DDC_은평세무서/미세먼지_PM1.0상태" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24447794448915" nm="미세먼지_PM2.5상태" ty="2" pth="/ST1/OFa5/LPa24447794448915" ref="/DDC_은평세무서/미세먼지_PM2.5상태" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24447794448916" nm="미세먼지_PM10상태" ty="2" pth="/ST1/OFa5/LPa24447794448916" ref="/DDC_은평세무서/미세먼지_PM10상태" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+  </logicalpoints>
+  <groups/>
+  <zones/>
+  <devices/>
+</logicalfolder>
