@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<station id="ST1" nm="버스쉼터 자동제어">
+  <logicalobjectfolders>
+    <fd id="OFa1" nm="Default Folder" pth="/ST1/OFa1" seq="0"/>
+    <fd id="OFa2" nm="DDC_불광역_불광초등학교" pth="/ST1/OFa2" seq="0"/>
+    <fd id="OFa3" nm="DDC_구산역_역촌중앙시장" pth="/ST1/OFa3" seq="0"/>
+    <fd id="OFa4" nm="DDC_연신내역_로데오거리" pth="/ST1/OFa4" seq="0"/>
+    <fd id="OFa5" nm="DDC_은평세무서" pth="/ST1/OFa5" seq="0"/>
+    <fd id="OFa6" nm="DDC_서부병원" pth="/ST1/OFa6" seq="0"/>
+    <fd id="OFa7" nm="DDC_응암역_신사오거리" pth="/ST1/OFa7" seq="0"/>
+    <fd id="OFa8" nm="DDC_수국사입구" pth="/ST1/OFa8" seq="0"/>
+    <fd id="OFa9" nm="DDC_증산역" pth="/ST1/OFa9" seq="0"/>
+    <fd id="OFa10" nm="DDC_역촌역_역촌오거리" pth="/ST1/OFa10" seq="0"/>
+  </logicalobjectfolders>
+  <logicpages>
+    <folders/>
+    <files/>
+  </logicpages>
+  <graphicpages>
+    <folders>
+      <fd id="GFa0001" nm="팝업" pth="/ST1/GFa0001" seq="2"/>
+    </folders>
+    <files>
+      <file id="GPa0007" nm="불광역 불광초등학교" pth="/ST1/GFa0001/GPa0007" seq="0"/>
+      <file id="GPa0036" nm="지도맵" pth="/ST1/GPa0036" seq="1" gpty="m"/>
+      <file id="GPa0037" nm="은평구쉼터메인" pth="/ST1/GPa0037" seq="0" gpty="n"/>
+      <file id="GPa0038" nm="구산역 역촌중앙시장" pth="/ST1/GFa0001/GPa0038" seq="1"/>
+      <file id="GPa0039" nm="연신내역 로데오거리" pth="/ST1/GFa0001/GPa0039" seq="2"/>
+      <file id="GPa0040" nm="역촌역 역촌오거리" pth="/ST1/GFa0001/GPa0040" seq="3"/>
+      <file id="GPa0041" nm="은평세무서" pth="/ST1/GFa0001/GPa0041" seq="4"/>
+      <file id="GPa0042" nm="서부병원" pth="/ST1/GFa0001/GPa0042" seq="5"/>
+      <file id="GPa0043" nm="응암역 신사오거리" pth="/ST1/GFa0001/GPa0043" seq="6"/>
+      <file id="GPa0044" nm="수국사입구" pth="/ST1/GFa0001/GPa0044" seq="7"/>
+      <file id="GPa0045" nm="증산역" pth="/ST1/GFa0001/GPa0045" seq="8"/>
+    </files>
+  </graphicpages>
+</station>

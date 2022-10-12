@@ -1,0 +1,1050 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gp xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="GPa0043" nm="응암역 신사오거리" ty="그래픽 페이지" gpw="100" gph="100" pth="/ST1/GFa0001/GPa0043">
+  <bg clr="Transparent" tspr="0" ty="Color" />
+  <gos>
+    <go id="16414" nm="Label61" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1662" y="510" h="20" w="150" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="4 : 출입문 외부버튼" txClr="White" aln="MiddleLeft" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16413" nm="Label60" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1662" y="493" h="20" w="150" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="3 : 공기정화기" txClr="White" aln="MiddleLeft" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16400" nm="NumericBox12" desc="" ty="NUMERICBOX" stId="0" vsb="true" lk="false" x="1588" y="1000" h="40" w="300" dcw="p" opa="1" mnlvl="0">
+      <cont tx="0000.0" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24448849751356" aiv="false" ddcaiv="true" ldiv="false" vt="Numeric" dtyid="0" dmbidx="0" ut="Wh" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16399" nm="NumericBox11" desc="" ty="NUMERICBOX" stId="0" vsb="true" lk="false" x="1247" y="1000" h="40" w="200" dcw="p" opa="1" mnlvl="0">
+      <cont tx="0000.0" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24448849751358" aiv="false" ddcaiv="true" ldiv="false" vt="Numeric" dtyid="0" dmbidx="0" ut="W" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16398" nm="NumericBox10" desc="" ty="NUMERICBOX" stId="0" vsb="true" lk="false" x="1764" y="860" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="0000.0" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24448849751363" aiv="false" ddcaiv="true" ldiv="false" vt="Numeric" dtyid="0" dmbidx="0" ut="%" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16397" nm="NumericBox9" desc="" ty="NUMERICBOX" stId="0" vsb="true" lk="false" x="1504" y="860" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="0000.0" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24448849751360" aiv="false" ddcaiv="true" ldiv="false" vt="Numeric" dtyid="0" dmbidx="0" ut="ppm" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16396" nm="NumericBox8" desc="" ty="NUMERICBOX" stId="0" vsb="true" lk="false" x="1244" y="860" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="0000.0" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24448849751364" aiv="false" ddcaiv="true" ldiv="false" vt="Numeric" dtyid="0" dmbidx="0" ut="℃" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16395" nm="NumericBox7" desc="" ty="NUMERICBOX" stId="0" vsb="true" lk="false" x="1764" y="801" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="0000.0" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24448849751367" aiv="false" ddcaiv="true" ldiv="false" vt="Numeric" dtyid="0" dmbidx="0" ut="ug/㎥" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16394" nm="NumericBox6" desc="" ty="NUMERICBOX" stId="0" vsb="true" lk="false" x="1504" y="801" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="0000.0" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24448849751366" aiv="false" ddcaiv="true" ldiv="false" vt="Numeric" dtyid="0" dmbidx="0" ut="ug/㎥" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16393" nm="NumericBox5" desc="" ty="NUMERICBOX" stId="0" vsb="true" lk="false" x="1244" y="801" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="0000.0" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24448849751361" aiv="false" ddcaiv="true" ldiv="false" vt="Numeric" dtyid="0" dmbidx="0" ut="ppb" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16359" nm="Label57" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1119" y="950" h="45" w="210" dcw="p" opa="1" mnlvl="0">
+      <cont tx="전력소비량" txClr="#FFE0E0E0" aln="MiddleLeft" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16326" nm="Label56" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1662" y="578" h="20" w="150" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="8 : 출입문 강제개방" txClr="White" aln="MiddleLeft" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16325" nm="Label55" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1662" y="561" h="20" w="150" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="7 : 열화상카메라" txClr="White" aln="MiddleLeft" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16324" nm="Label54" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1662" y="544" h="20" w="150" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="6 : 사이니지" txClr="White" aln="MiddleLeft" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16323" nm="Label53" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1662" y="527" h="20" w="150" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="5 : 외부간접등" txClr="White" aln="MiddleLeft" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16320" nm="Label50" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1662" y="476" h="20" w="150" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="2 : 조 명" txClr="White" aln="MiddleLeft" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16319" nm="Label48" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1662" y="459" h="20" w="150" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="1 : 냉난방기" txClr="White" aln="MiddleLeft" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16318" nm="Label47" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1645" y="456" h="150" w="190" dcw="p" opa="1" mnlvl="0">
+      <cont tx="" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16317" nm="Label46" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1843" y="568" h="25" w="50" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="OFF" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16316" nm="Label45" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1843" y="496" h="25" w="50" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="O N" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16315" nm="Picture16" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="1855" y="543" h="25" w="25" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16314" nm="Picture15" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="1855" y="472" h="25" w="25" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/1_blue.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16313" nm="Label44" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1871" y="428" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="8" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16312" nm="Label43" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1841" y="428" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="7" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16311" nm="Picture14" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="1866" y="425" h="25" w="25" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401461" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16310" nm="Label42" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1810" y="428" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="6" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16309" nm="Label41" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1780" y="428" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="5" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16308" nm="Label40" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1660" y="428" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="1" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16307" nm="Label39" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1690" y="428" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="2" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16306" nm="Label38" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1720" y="428" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="3" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16305" nm="Label37" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1750" y="428" h="15" w="15" dcw="p" opa="0.5" mnlvl="0">
+      <cont tx="4" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="10" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16304" nm="Picture13" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="1836" y="425" h="25" w="25" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401460" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16303" nm="Picture11" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="1806" y="425" h="25" w="25" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401459" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16302" nm="Picture10" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="1776" y="425" h="25" w="25" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401457" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16301" nm="Picture9" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="1746" y="425" h="25" w="25" dcw="p" opa="1" mnlvl="0">
+      <cont tx="" txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401462" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16300" nm="Picture8" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="1716" y="425" h="25" w="25" dcw="p" opa="1" mnlvl="0">
+      <cont tx="" txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401458" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16299" nm="Picture7" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="1686" y="425" h="25" w="25" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401456" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16298" nm="Picture6" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="1656" y="425" h="25" w="25" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Transparent" imgPth="Custom/버스쉼터지도/black.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401473" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="imageenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="On" img="Custom/1_blue.png" bv="false" />
+          <tv v="Off" img="Custom/black.png" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16297" nm="Label36" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1834" y="456" h="150" w="66" dcw="p" opa="1" mnlvl="0">
+      <cont tx="" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16296" nm="Label35" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1645" y="417" h="40" w="255" dcw="p" opa="1" mnlvl="0">
+      <cont tx="" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16100" nm="Label59" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1459" y="1000" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="누적 전력" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="16098" nm="Label58" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1118" y="1000" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="현재 전력" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15928" nm="Picture5" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="1118" y="713" h="40" w="770" dcw="p" opa="1" mnlvl="0">
+      <cont tx="" txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="#FFA0A0A0" imgPth="Custom/770x40_NONE.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24448849751368" aiv="false" ddcaiv="true" ldiv="false" vt="Numeric" vbt="range" ovbt="imagenumeric" dtyid="0" dmbidx="0" row="0" col="0">
+        <rvs>
+          <rv img="Custom/770x40_좋음.png" srt="&lt;=" sv="0" ert="&lt;" ev="1" />
+          <rv img="Custom/770x40_보통.png" srt="&lt;=" sv="1" ert="&lt;" ev="2" />
+          <rv img="Custom/770x40_나쁨.png" srt="&lt;=" sv="2" ert="&lt;" ev="3" />
+          <rv img="Custom/770x40_매우나쁨.png" srt="&lt;=" sv="3" ert="&lt;" ev="4" />
+        </rvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15922" nm="Label33" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1638" y="860" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="현재 습도" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15920" nm="Label32" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1378" y="860" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="현재 CO2" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15918" nm="Label31" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1118" y="860" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="현재 온도" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15917" nm="Picture4" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="1638" y="801" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="" txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="#FFA0A0A0" imgPth="Custom/125x40_NONE.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24448849751372" aiv="false" ddcaiv="true" ldiv="false" vt="Numeric" vbt="range" ovbt="imagenumeric" dtyid="0" dmbidx="0" row="0" col="0">
+        <rvs>
+          <rv img="Custom/125x40_좋음.png" srt="&lt;=" sv="0" ert="&lt;" ev="1" />
+          <rv img="Custom/125x40_보통.png" srt="&lt;=" sv="1" ert="&lt;" ev="2" />
+          <rv img="Custom/125x40_나쁨.png" srt="&lt;=" sv="2" ert="&lt;" ev="3" />
+          <rv img="Custom/125x40_매우나쁨.png" srt="&lt;=" sv="3" ert="&lt;" ev="4" />
+        </rvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15916" nm="Label30" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1638" y="760" h="40" w="251" dcw="p" opa="1" mnlvl="0">
+      <cont tx="PM10" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15914" nm="Picture3" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="1378" y="801" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="" txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="#FFA0A0A0" imgPth="Custom/125x40_NONE.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24448849751371" aiv="false" ddcaiv="true" ldiv="false" vt="Numeric" vbt="range" ovbt="imagenumeric" dtyid="0" dmbidx="0" row="0" col="0">
+        <rvs>
+          <rv img="Custom/125x40_좋음.png" srt="&lt;=" sv="0" ert="&lt;" ev="1" />
+          <rv img="Custom/125x40_보통.png" srt="&lt;=" sv="1" ert="&lt;" ev="2" />
+          <rv img="Custom/125x40_나쁨.png" srt="&lt;=" sv="2" ert="&lt;" ev="3" />
+          <rv img="Custom/125x40_매우나쁨.png" srt="&lt;=" sv="3" ert="&lt;" ev="4" />
+        </rvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15913" nm="Label29" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1378" y="760" h="40" w="251" dcw="p" opa="1" mnlvl="0">
+      <cont tx="PM2.5" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15911" nm="Picture2" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="1118" y="801" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="" txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="#FFA0A0A0" imgPth="Custom/125x40_NONE.png" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24448849751369" aiv="false" ddcaiv="true" ldiv="false" vt="Numeric" vbt="range" ovbt="imagenumeric" dtyid="0" dmbidx="0" row="0" col="0">
+        <rvs>
+          <rv img="Custom/125x40_좋음.png" srt="&lt;=" sv="0" ert="&lt;" ev="1" />
+          <rv img="Custom/125x40_보통.png" srt="&lt;=" sv="1" ert="&lt;" ev="2" />
+          <rv img="Custom/125x40_나쁨.png" srt="&lt;=" sv="2" ert="&lt;" ev="3" />
+          <rv img="Custom/125x40_매우나쁨.png" srt="&lt;=" sv="3" ert="&lt;" ev="4" />
+        </rvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15910" nm="Label28" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1118" y="760" h="40" w="251" dcw="p" opa="1" mnlvl="0">
+      <cont tx="V O C" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15909" nm="Label27" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1116" y="667" h="45" w="250" dcw="p" opa="1" mnlvl="0">
+      <cont tx="실내 공기질 현황" txClr="#FFE0E0E0" aln="MiddleLeft" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15907" nm="Label26" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1645" y="367" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="ON/OFF" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15906" nm="ComboBox9" desc="" ty="COMBOBOX" stId="0" vsb="true" lk="false" x="1775" y="367" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401458" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="displayenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="Off" dpt="Off" bv="false" />
+          <tv v="On" dpt="On" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15905" nm="Label25" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1381" y="367" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="ON/OFF" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15904" nm="ComboBox8" desc="" ty="COMBOBOX" stId="0" vsb="true" lk="false" x="1511" y="367" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401457" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="displayenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="Off" dpt="Off" bv="false" />
+          <tv v="On" dpt="On" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15903" nm="Label24" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1381" y="465" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="ON/OFF" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15902" nm="ComboBox7" desc="" ty="COMBOBOX" stId="0" vsb="true" lk="false" x="1511" y="465" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401460" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="displayenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="Off" dpt="Off" bv="false" />
+          <tv v="On" dpt="On" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15901" nm="Label23" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1381" y="413" h="45" w="261" dcw="p" opa="1" mnlvl="0">
+      <cont tx="열화상카메라" txClr="#FFE0E0E0" aln="MiddleLeft" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15900" nm="Label22" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1381" y="315" h="45" w="240" dcw="p" opa="1" mnlvl="0">
+      <cont tx="외부간접등" txClr="#FFE0E0E0" aln="MiddleLeft" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15899" nm="Label21" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1645" y="315" h="45" w="240" dcw="p" opa="1" mnlvl="0">
+      <cont tx="공기정화기" txClr="#FFE0E0E0" aln="MiddleLeft" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15898" nm="Label20" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1116" y="416" h="45" w="230" dcw="p" opa="1" mnlvl="0">
+      <cont tx="사이니지" txClr="#FFE0E0E0" aln="MiddleLeft" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15897" nm="ComboBox6" desc="" ty="COMBOBOX" stId="0" vsb="true" lk="false" x="1245" y="465" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401459" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="displayenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="Off" dpt="Off" bv="false" />
+          <tv v="On" dpt="On" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15896" nm="Label19" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1116" y="465" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="ON/OFF" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15895" nm="Label18" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1116" y="315" h="45" w="240" dcw="p" opa="1" mnlvl="0">
+      <cont tx="조명" txClr="#FFE0E0E0" aln="MiddleLeft" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15894" nm="Label17" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1381" y="514" h="45" w="261" dcw="p" opa="1" mnlvl="0">
+      <cont tx="출입문 외부버튼" txClr="#FFE0E0E0" aln="MiddleLeft" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15893" nm="Label16" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1636" y="134" h="40" w="266" dcw="p" opa="1" mnlvl="0">
+      <cont tx="0:냉방 2:송풍 3:자동 4:난방" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="14" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15892" nm="Label15" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1636" y="179" h="40" w="266" dcw="p" opa="1" mnlvl="0">
+      <cont tx="1:약풍 2:중풍 3:강풍 4:자동풍" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="14" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15891" nm="NumericBox4" desc="" ty="NUMERICBOX" stId="0" vsb="true" lk="false" x="1512" y="179" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="0000" txClr="White" aln="MiddleCenter" nf="F0" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401470" aiv="false" ddcaiv="true" ldiv="false" vt="Numeric" dtyid="0" dmbidx="0" ut="" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15890" nm="NumericBox3" desc="" ty="NUMERICBOX" stId="0" vsb="true" lk="false" x="1512" y="134" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="0000" txClr="White" aln="MiddleCenter" nf="F0" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401468" aiv="false" ddcaiv="true" ldiv="false" vt="Numeric" dtyid="0" dmbidx="0" ut="" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15889" nm="Label14" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1382" y="179" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="바람세기" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15887" nm="Label12" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1116" y="514" h="45" w="261" dcw="p" opa="1" mnlvl="0">
+      <cont tx="출입문 강제개방" txClr="#FFE0E0E0" aln="MiddleLeft" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15886" nm="ComboBox5" desc="" ty="COMBOBOX" stId="0" vsb="true" lk="false" x="1245" y="566" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401461" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="displayenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="Off" dpt="Off" bv="false" />
+          <tv v="On" dpt="On" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15885" nm="Label11" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1116" y="566" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="ON/OFF" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15884" nm="ComboBox4" desc="" ty="COMBOBOX" stId="0" vsb="true" lk="false" x="1511" y="566" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401462" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="displayenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="Off" dpt="Off" bv="false" />
+          <tv v="On" dpt="On" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15883" nm="Label10" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1381" y="566" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="ON/OFF" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15882" nm="Label9" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1119" y="316" h="45" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="조 명" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15881" nm="ComboBox3" desc="" ty="COMBOBOX" stId="0" vsb="true" lk="false" x="1246" y="368" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401456" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="displayenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="Off" dpt="Off" bv="false" />
+          <tv v="On" dpt="On" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15880" nm="Label8" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1116" y="367" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="ON/OFF" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15879" nm="Label7" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1116" y="81" h="45" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="냉난방기" txClr="#FFE0E0E0" aln="MiddleLeft" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15878" nm="NumericBox2" desc="" ty="NUMERICBOX" stId="0" vsb="true" lk="false" x="1248" y="224" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="0000" txClr="White" aln="MiddleCenter" nf="F0" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401464" aiv="false" ddcaiv="true" ldiv="false" vt="Numeric" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15877" nm="NumericBox1" desc="" ty="NUMERICBOX" stId="0" vsb="true" lk="false" x="1248" y="179" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="0000.0" txClr="White" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401469" aiv="false" ddcaiv="true" ldiv="false" vt="Numeric" dtyid="0" dmbidx="0" ut="℃" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15876" nm="ComboBox2" desc="" ty="COMBOBOX" stId="0" vsb="true" lk="false" x="1512" y="224" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401474" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="displayenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="Off" dpt="Off" bv="false" />
+          <tv v="On" dpt="On" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15875" nm="Label6" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1118" y="224" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="에러코드" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15874" nm="Label5" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1382" y="224" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="잠금" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15873" nm="Label4" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1118" y="179" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="설정온도" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15872" nm="Label3" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1382" y="134" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="운전모드" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15871" nm="ComboBox1" desc="" ty="COMBOBOX" stId="0" vsb="true" lk="false" x="1248" y="133" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="18" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="/ST1/OFa7/LPa24119350401473" aiv="false" ddcaiv="true" ldiv="false" vt="Enum" vbt="target" ovbt="displayenum" dtyid="0" dmbidx="0" row="0" col="0">
+        <tvs>
+          <tv v="Off" dpt="Off" bv="false" />
+          <tv v="On" dpt="On" bv="false" />
+        </tvs>
+      </pb>
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15870" nm="Label2" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1118" y="133" h="40" w="125" dcw="p" opa="1" mnlvl="0">
+      <cont tx="기동정지" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="1" clr="#FF5E5E5E" />
+      <ft fnm="맑은 고딕" sz="20" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15403" nm="Label49" desc="" ty="LABEL" stId="0" vsb="true" lk="false" x="1104" y="3" h="50" w="810" dcw="p" opa="1" mnlvl="0">
+      <cont tx="응암역 신사오거리 (12-130)" txClr="#FFE0E0E0" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="맑은 고딕" sz="24" bdc="true" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="10455" nm="Picture12" desc="" ty="PICTURE" stId="0" vsb="true" lk="false" x="1104" y="65" h="1005" w="810" dcw="p" opa="1" mnlvl="0">
+      <cont txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="Black" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="2" clr="#FF370000" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+    <go id="15383" nm="GraphicPageViewer1" desc="" ty="GRAPHIC_PAGE_VIEWER" stId="0" vsb="true" lk="false" x="0" y="0" h="1070" w="1094" dcw="p" opa="1" mnlvl="0" gpPth="/ST1/GPa0036">
+      <cont tx="GraphicPageViewer1" txClr="Black" aln="MiddleCenter" nf="F1" />
+      <bg clr="#FFA0A0A0" imgStc="Enable" />
+      <rtt ra="0" fhor="false" fver="false" />
+      <brd w="0" clr="Black" />
+      <ft fnm="Microsoft Sans Serif" sz="8" bdc="false" itc="false" ul="false" so="false" />
+      <nr min="0" max="100" scn="1" lcn="0" />
+      <pb src="null" aiv="false" ddcaiv="true" ldiv="false" vt="" dtyid="0" dmbidx="0" row="0" col="0" />
+      <oap bgclr="Red" tclr="Black" bnk="false" />
+    </go>
+  </gos>
+  <grps />
+</gp>

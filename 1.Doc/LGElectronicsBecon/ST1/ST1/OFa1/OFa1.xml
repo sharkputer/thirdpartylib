@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<logicalfolder fdid="OFa1" fdpth="/ST1/OFa1">
+  <logicalpoints>
+    <lpt id="LPa174579492958" nm="Test_onoff" ty="33" pth="/ST1/OFa1/LPa174579492958" initvl="On" pms="RW" armen="N" histen="N" schen="N" lgen="Y" acten="N" histty="poll" histintv="0005" desc=""/>
+    <lpt id="LPa232830732046" nm="Test_al" ty="2" pth="/ST1/OFa1/LPa232830732046" initvl="0" pms="RW" armen="N" histen="N" schen="N" lgen="Y" acten="N" histty="poll" histintv="0005" desc=""/>
+  </logicalpoints>
+  <groups/>
+  <zones/>
+  <devices/>
+</logicalfolder>
