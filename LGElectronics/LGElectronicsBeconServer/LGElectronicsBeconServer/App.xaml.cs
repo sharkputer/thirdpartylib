@@ -1,4 +1,5 @@
-﻿using IctSkCommon.Display;
+﻿using IctSkCommon;
+using IctSkCommon.Display;
 using IctSkCommon.Utils;
 using System;
 using System.Collections.Generic;
@@ -27,6 +28,10 @@ namespace LGElectronicsBeconServer
 
             LocalizationManager.Manager = new TelerikLocalization.KR();
 
+            int minThreads = 0;
+            try { minThreads = int.Parse(AppConfiguration.GetAppConfig("MinTaskCount") ?? "1000"); ThreadPool.SetMinThreads(minThreads, minThreads); }
+            catch { ThreadPool.SetMinThreads(1000, 1000); }
+
             // 프로그램 암호화 필요
             try
             {
@@ -37,7 +42,7 @@ namespace LGElectronicsBeconServer
 
 
                     LogFile.WriteLog("=========================== 프로그램 시작 ===========================");
-                    //GlobalVariable.Instance().Init();
+                    GlobalVariable.Instance().Init();
                     new MainWindow().Show();
                     base.OnStartup(e);
                 }

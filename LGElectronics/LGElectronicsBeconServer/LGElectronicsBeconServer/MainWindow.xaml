@@ -7,8 +7,94 @@
                     xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
                     xmlns:navigation="clr-namespace:Telerik.Windows.Controls.Navigation;assembly=Telerik.Windows.Controls.Navigation"
                     mc:Ignorable="d"
-                    Header="MainWindow" Height="450" Width="800">        
+                    Header="LG 비콘 연계 시스템" Height="450" Width="800">        
     <Grid>
+
+        <telerik:RadGridView Margin="10, 5"
+                             RowIndicatorVisibility="Collapsed"
+                             ShowGroupPanel="False"
+                             IsSynchronizedWithCurrentItem="True"
+                             IsFilteringAllowed="False"
+                             AutoGenerateColumns="False"
+                             IsReadOnly="True"
+                             ItemsSource="{Binding Sites}">
+
+            <telerik:RadGridView.Columns>
+
+                <telerik:GridViewDataColumn Header="쉼터명"
+                                            DataMemberBinding="{Binding Name}"
+                                            HeaderTextAlignment="Center"
+                                            TextAlignment="Center"/>
+
+                <telerik:GridViewDataColumn Header="에어컨 가동상태"
+                                            DataMemberBinding="{Binding AC_RunState}"
+                                            HeaderTextAlignment="Center"
+                                            TextAlignment="Center"/>
+
+                <telerik:GridViewDataColumn Header="에어컨 에러코드"
+                                            DataMemberBinding="{Binding AC_ErrorCode}"
+                                            HeaderTextAlignment="Center"
+                                            TextAlignment="Center"/>
+
+                <telerik:GridViewDataColumn Header="에어컨 설정온도"
+                                            DataMemberBinding="{Binding AC_SetTemp}"
+                                            HeaderTextAlignment="Center"
+                                            TextAlignment="Center"/>
+
+                <telerik:GridViewDataColumn Header="쉼터 현재 온도"
+                                            DataMemberBinding="{Binding Site_CurrentTemp}"
+                                            HeaderTextAlignment="Center"
+                                            TextAlignment="Center"/>
+
+                <telerik:GridViewDataColumn Header="에어컨 잠금 여부"
+                                            DataMemberBinding="{Binding AC_LockState}"
+                                            HeaderTextAlignment="Center"
+                                            TextAlignment="Center"/>
+
+                <telerik:GridViewDataColumn Header="에어컨 운전모드 코드"
+                                            DataMemberBinding="{Binding AC_RunCode}"
+                                            HeaderTextAlignment="Center"
+                                            TextAlignment="Center"/>
+
+                <telerik:GridViewDataColumn Header="에어컨 바람세기"
+                                            DataMemberBinding="{Binding AC_RunPower}"
+                                            HeaderTextAlignment="Center"
+                                            TextAlignment="Center"/>
+
+                <telerik:GridViewDataColumn Header="자동문"
+                                            DataMemberBinding="{Binding AutoDoor}"
+                                            HeaderTextAlignment="Center"
+                                            TextAlignment="Center"/>
+
+
+                <telerik:GridViewDataColumn Header="열화상 제어"
+                                            DataMemberBinding="{Binding TIC}"
+                                            HeaderTextAlignment="Center"
+                                            TextAlignment="Center"/>
+
+                <telerik:GridViewDataColumn Header="출입문 외부버튼"
+                                            DataMemberBinding="{Binding OutDoorButton}"
+                                            HeaderTextAlignment="Center"
+                                            TextAlignment="Center"/>
+
+                <telerik:GridViewDataColumn Header="전력"
+                                            DataMemberBinding="{Binding Watt}"
+                                            HeaderTextAlignment="Center"
+                                            TextAlignment="Center"/>
+
+                <telerik:GridViewDataColumn Header="전력량"
+                                            DataMemberBinding="{Binding WattHour}"
+                                            HeaderTextAlignment="Center"
+                                            TextAlignment="Center"/>
+
+                <telerik:GridViewDataColumn Header="공기정화기"
+                                            DataMemberBinding="{Binding AirCleaner}"
+                                            HeaderTextAlignment="Center"
+                                            TextAlignment="Center"/>
+
+            </telerik:RadGridView.Columns>
+            
+        </telerik:RadGridView>
         
     </Grid>
 </telerik:RadWindow>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<logicalfolder fdid="OFa6" fdpth="/ST1/OFa6">
+  <logicalpoints>
+    <lpt id="LPa24119350269392" nm="내부조명" ty="33" pth="/ST1/OFa6/LPa24119350269392" ref="/DDC_서부병원/내부조명" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350269393" nm="외부간접등" ty="33" pth="/ST1/OFa6/LPa24119350269393" ref="/DDC_서부병원/외부간접등" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350269394" nm="공기정화기" ty="33" pth="/ST1/OFa6/LPa24119350269394" ref="/DDC_서부병원/공기정화기" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350269395" nm="사이니지" ty="33" pth="/ST1/OFa6/LPa24119350269395" ref="/DDC_서부병원/사이니지" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350269396" nm="열화상카메라" ty="33" pth="/ST1/OFa6/LPa24119350269396" ref="/DDC_서부병원/열화상카메라" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350269397" nm="자동문" ty="33" pth="/ST1/OFa6/LPa24119350269397" ref="/DDC_서부병원/자동문" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350269398" nm="출입문외부버튼" ty="33" pth="/ST1/OFa6/LPa24119350269398" ref="/DDC_서부병원/출입문외부버튼" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350269399" nm="IDU_실내온도" ty="2" pth="/ST1/OFa6/LPa24119350269399" ref="/DDC_서부병원/IDU_실내온도" pms="RO" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350269400" nm="IDU_에러코드" ty="2" pth="/ST1/OFa6/LPa24119350269400" ref="/DDC_서부병원/IDU_에러코드" pms="RO" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350269401" nm="IDU_배관입구온도" ty="2" pth="/ST1/OFa6/LPa24119350269401" ref="/DDC_서부병원/IDU_배관입구온도" pms="RO" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350269402" nm="IDU_배관출구온도" ty="2" pth="/ST1/OFa6/LPa24119350269402" ref="/DDC_서부병원/IDU_배관출구온도" pms="RO" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350269403" nm="IDU_제품타입" ty="2" pth="/ST1/OFa6/LPa24119350269403" ref="/DDC_서부병원/IDU_제품타입" pms="RO" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350269404" nm="IDU_운전모드_에어컨" ty="2" pth="/ST1/OFa6/LPa24119350269404" ref="/DDC_서부병원/IDU_운전모드_에어컨" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350269405" nm="IDU_설정온도" ty="2" pth="/ST1/OFa6/LPa24119350269405" ref="/DDC_서부병원/IDU_설정온도" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350269406" nm="IDU_바람세기" ty="2" pth="/ST1/OFa6/LPa24119350269406" ref="/DDC_서부병원/IDU_바람세기" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350269407" nm="IDU_외부제어기실내온도" ty="2" pth="/ST1/OFa6/LPa24119350269407" ref="/DDC_서부병원/IDU_외부제어기실내온도" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350269408" nm="IDU_실외기상태" ty="33" pth="/ST1/OFa6/LPa24119350269408" ref="/DDC_서부병원/IDU_실외기상태" pms="RO" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350269409" nm="IDU_기동정지" ty="33" pth="/ST1/OFa6/LPa24119350269409" ref="/DDC_서부병원/IDU_기동정지" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119350269410" nm="IDU_잠금" ty="33" pth="/ST1/OFa6/LPa24119350269410" ref="/DDC_서부병원/IDU_잠금" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24449089077292" nm="한전_수전 적산 유효전력량" ty="2" pth="/ST1/OFa6/LPa24449089077292" ref="/DDC_서부병원/한전_수전 적산 유효전력량" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24449089077293" nm="한전_송전 적산 유효전력량" ty="2" pth="/ST1/OFa6/LPa24449089077293" ref="/DDC_서부병원/한전_송전 적산 유효전력량" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24449089077294" nm="한전_수전 유효전력" ty="2" pth="/ST1/OFa6/LPa24449089077294" ref="/DDC_서부병원/한전_수전 유효전력" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24449089077295" nm="한전_송전 유효전력" ty="2" pth="/ST1/OFa6/LPa24449089077295" ref="/DDC_서부병원/한전_송전 유효전력" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24449089077296" nm="미세먼지_현재 CO2" ty="2" pth="/ST1/OFa6/LPa24449089077296" ref="/DDC_서부병원/미세먼지_현재 CO2" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24449089077297" nm="미세먼지_현재 VOC" ty="2" pth="/ST1/OFa6/LPa24449089077297" ref="/DDC_서부병원/미세먼지_현재 VOC" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24449089077298" nm="미세먼지_현재 VOC2" ty="2" pth="/ST1/OFa6/LPa24449089077298" ref="/DDC_서부병원/미세먼지_현재 VOC2" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24449089077299" nm="미세먼지_현재 습도" ty="2" pth="/ST1/OFa6/LPa24449089077299" ref="/DDC_서부병원/미세먼지_현재 습도" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24449089077300" nm="미세먼지_현재 온도" ty="2" pth="/ST1/OFa6/LPa24449089077300" ref="/DDC_서부병원/미세먼지_현재 온도" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24449089077301" nm="미세먼지_현재 PM1.0" ty="2" pth="/ST1/OFa6/LPa24449089077301" ref="/DDC_서부병원/미세먼지_현재 PM1.0" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24449089077302" nm="미세먼지_현재 PM2.5" ty="2" pth="/ST1/OFa6/LPa24449089077302" ref="/DDC_서부병원/미세먼지_현재 PM2.5" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24449089077303" nm="미세먼지_현재 PM10" ty="2" pth="/ST1/OFa6/LPa24449089077303" ref="/DDC_서부병원/미세먼지_현재 PM10" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24449089077304" nm="미세먼지_전체상태" ty="2" pth="/ST1/OFa6/LPa24449089077304" ref="/DDC_서부병원/미세먼지_전체상태" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24449089077305" nm="미세먼지_VOC상태" ty="2" pth="/ST1/OFa6/LPa24449089077305" ref="/DDC_서부병원/미세먼지_VOC상태" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24449089077306" nm="미세먼지_PM1.0상태" ty="2" pth="/ST1/OFa6/LPa24449089077306" ref="/DDC_서부병원/미세먼지_PM1.0상태" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24449089077307" nm="미세먼지_PM2.5상태" ty="2" pth="/ST1/OFa6/LPa24449089077307" ref="/DDC_서부병원/미세먼지_PM2.5상태" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+    <lpt id="LPa24449089077308" nm="미세먼지_PM10상태" ty="2" pth="/ST1/OFa6/LPa24449089077308" ref="/DDC_서부병원/미세먼지_PM10상태" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001" yaxismin="" yaxismax="" yaxisintv=""/>
+  </logicalpoints>
+  <groups/>
+  <zones/>
+  <devices/>
+</logicalfolder>
