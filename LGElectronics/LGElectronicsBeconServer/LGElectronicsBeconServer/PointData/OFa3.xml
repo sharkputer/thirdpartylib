@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<logicalfolder fdid="OFa3" fdpth="/ST1/OFa3">
+  <logicalpoints>
+    <lpt id="LPa24119349893180" nm="내부조명" ty="33" pth="/ST1/OFa3/LPa24119349893180" ref="/DDC_구산역_역촌중앙시장/내부조명" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119349893181" nm="외부간접등" ty="33" pth="/ST1/OFa3/LPa24119349893181" ref="/DDC_구산역_역촌중앙시장/외부간접등" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119349893182" nm="공기정화기" ty="33" pth="/ST1/OFa3/LPa24119349893182" ref="/DDC_구산역_역촌중앙시장/공기정화기" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119349893183" nm="사이니지" ty="33" pth="/ST1/OFa3/LPa24119349893183" ref="/DDC_구산역_역촌중앙시장/사이니지" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119349893184" nm="열화상카메라" ty="33" pth="/ST1/OFa3/LPa24119349893184" ref="/DDC_구산역_역촌중앙시장/열화상카메라" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119349893185" nm="자동문" ty="33" pth="/ST1/OFa3/LPa24119349893185" ref="/DDC_구산역_역촌중앙시장/자동문" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119349893186" nm="출입문외부버튼" ty="33" pth="/ST1/OFa3/LPa24119349893186" ref="/DDC_구산역_역촌중앙시장/출입문외부버튼" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119349893187" nm="IDU_실내온도" ty="2" pth="/ST1/OFa3/LPa24119349893187" ref="/DDC_구산역_역촌중앙시장/IDU_실내온도" pms="RO" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119349893188" nm="IDU_에러코드" ty="2" pth="/ST1/OFa3/LPa24119349893188" ref="/DDC_구산역_역촌중앙시장/IDU_에러코드" pms="RO" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119349893189" nm="IDU_배관입구온도" ty="2" pth="/ST1/OFa3/LPa24119349893189" ref="/DDC_구산역_역촌중앙시장/IDU_배관입구온도" pms="RO" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119349893190" nm="IDU_배관출구온도" ty="2" pth="/ST1/OFa3/LPa24119349893190" ref="/DDC_구산역_역촌중앙시장/IDU_배관출구온도" pms="RO" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119349893191" nm="IDU_제품타입" ty="2" pth="/ST1/OFa3/LPa24119349893191" ref="/DDC_구산역_역촌중앙시장/IDU_제품타입" pms="RO" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119349893192" nm="IDU_운전모드_에어컨" ty="2" pth="/ST1/OFa3/LPa24119349893192" ref="/DDC_구산역_역촌중앙시장/IDU_운전모드_에어컨" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119349893193" nm="IDU_설정온도" ty="2" pth="/ST1/OFa3/LPa24119349893193" ref="/DDC_구산역_역촌중앙시장/IDU_설정온도" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119349893194" nm="IDU_바람세기" ty="2" pth="/ST1/OFa3/LPa24119349893194" ref="/DDC_구산역_역촌중앙시장/IDU_바람세기" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119349893195" nm="IDU_외부제어기실내온도" ty="2" pth="/ST1/OFa3/LPa24119349893195" ref="/DDC_구산역_역촌중앙시장/IDU_외부제어기실내온도" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119349893196" nm="IDU_실외기상태" ty="33" pth="/ST1/OFa3/LPa24119349893196" ref="/DDC_구산역_역촌중앙시장/IDU_실외기상태" pms="RO" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119349893197" nm="IDU_기동정지" ty="33" pth="/ST1/OFa3/LPa24119349893197" ref="/DDC_구산역_역촌중앙시장/IDU_기동정지" pms="RW" armen="N" histen="Y" schen="Y" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24119349893198" nm="IDU_잠금" ty="33" pth="/ST1/OFa3/LPa24119349893198" ref="/DDC_구산역_역촌중앙시장/IDU_잠금" pms="RW" armen="N" histen="Y" schen="N" lgen="Y" acten="N" histty="poll" histintv="0001"/>
+    <lpt id="LPa24447966877919" nm="한전_수전 적산 유효전력량" ty="2" pth="/ST1/OFa3/LPa24447966877919" ref="/DDC_구산역_역촌중앙시장/한전_수전 적산 유효전력량" pms="RW" armen="N" histen="N" schen="N" lgen="Y" acten="N" histty="poll" histintv="0005"/>
+    <lpt id="LPa24447966877920" nm="한전_송전 적산 유효전력량" ty="2" pth="/ST1/OFa3/LPa24447966877920" ref="/DDC_구산역_역촌중앙시장/한전_송전 적산 유효전력량" pms="RW" armen="N" histen="N" schen="N" lgen="Y" acten="N" histty="poll" histintv="0005"/>
+    <lpt id="LPa24447966877921" nm="한전_수전 유효전력" ty="2" pth="/ST1/OFa3/LPa24447966877921" ref="/DDC_구산역_역촌중앙시장/한전_수전 유효전력" pms="RW" armen="N" histen="N" schen="N" lgen="Y" acten="N" histty="poll" histintv="0005"/>
+    <lpt id="LPa24447966877922" nm="한전_송전 유효전력" ty="2" pth="/ST1/OFa3/LPa24447966877922" ref="/DDC_구산역_역촌중앙시장/한전_송전 유효전력" pms="RW" armen="N" histen="N" schen="N" lgen="Y" acten="N" histty="poll" histintv="0005"/>
+    <lpt id="LPa24447966877923" nm="미세먼지_현재 CO2" ty="2" pth="/ST1/OFa3/LPa24447966877923" ref="/DDC_구산역_역촌중앙시장/미세먼지_현재 CO2" pms="RW" armen="N" histen="N" schen="N" lgen="Y" acten="N" histty="poll" histintv="0005"/>
+    <lpt id="LPa24447966877924" nm="미세먼지_현재 VOC" ty="2" pth="/ST1/OFa3/LPa24447966877924" ref="/DDC_구산역_역촌중앙시장/미세먼지_현재 VOC" pms="RW" armen="N" histen="N" schen="N" lgen="Y" acten="N" histty="poll" histintv="0005"/>
+    <lpt id="LPa24447966877925" nm="미세먼지_현재 VOC2" ty="2" pth="/ST1/OFa3/LPa24447966877925" ref="/DDC_구산역_역촌중앙시장/미세먼지_현재 VOC2" pms="RW" armen="N" histen="N" schen="N" lgen="Y" acten="N" histty="poll" histintv="0005"/>
+    <lpt id="LPa24447966877926" nm="미세먼지_현재 습도" ty="2" pth="/ST1/OFa3/LPa24447966877926" ref="/DDC_구산역_역촌중앙시장/미세먼지_현재 습도" pms="RW" armen="N" histen="N" schen="N" lgen="Y" acten="N" histty="poll" histintv="0005"/>
+    <lpt id="LPa24447966877927" nm="미세먼지_현재 온도" ty="2" pth="/ST1/OFa3/LPa24447966877927" ref="/DDC_구산역_역촌중앙시장/미세먼지_현재 온도" pms="RW" armen="N" histen="N" schen="N" lgen="Y" acten="N" histty="poll" histintv="0005"/>
+    <lpt id="LPa24447966877928" nm="미세먼지_현재 PM1.0" ty="2" pth="/ST1/OFa3/LPa24447966877928" ref="/DDC_구산역_역촌중앙시장/미세먼지_현재 PM1.0" pms="RW" armen="N" histen="N" schen="N" lgen="Y" acten="N" histty="poll" histintv="0005"/>
+    <lpt id="LPa24447966877929" nm="미세먼지_현재 PM2.5" ty="2" pth="/ST1/OFa3/LPa24447966877929" ref="/DDC_구산역_역촌중앙시장/미세먼지_현재 PM2.5" pms="RW" armen="N" histen="N" schen="N" lgen="Y" acten="N" histty="poll" histintv="0005"/>
+    <lpt id="LPa24447966877930" nm="미세먼지_현재 PM10" ty="2" pth="/ST1/OFa3/LPa24447966877930" ref="/DDC_구산역_역촌중앙시장/미세먼지_현재 PM10" pms="RW" armen="N" histen="N" schen="N" lgen="Y" acten="N" histty="poll" histintv="0005"/>
+    <lpt id="LPa24447966877931" nm="미세먼지_전체상태" ty="2" pth="/ST1/OFa3/LPa24447966877931" ref="/DDC_구산역_역촌중앙시장/미세먼지_전체상태" pms="RW" armen="N" histen="N" schen="N" lgen="Y" acten="N" histty="poll" histintv="0005"/>
+    <lpt id="LPa24447966877932" nm="미세먼지_VOC상태" ty="2" pth="/ST1/OFa3/LPa24447966877932" ref="/DDC_구산역_역촌중앙시장/미세먼지_VOC상태" pms="RW" armen="N" histen="N" schen="N" lgen="Y" acten="N" histty="poll" histintv="0005"/>
+    <lpt id="LPa24447966877933" nm="미세먼지_PM1.0상태" ty="2" pth="/ST1/OFa3/LPa24447966877933" ref="/DDC_구산역_역촌중앙시장/미세먼지_PM1.0상태" pms="RW" armen="N" histen="N" schen="N" lgen="Y" acten="N" histty="poll" histintv="0005"/>
+    <lpt id="LPa24447966877934" nm="미세먼지_PM2.5상태" ty="2" pth="/ST1/OFa3/LPa24447966877934" ref="/DDC_구산역_역촌중앙시장/미세먼지_PM2.5상태" pms="RW" armen="N" histen="N" schen="N" lgen="Y" acten="N" histty="poll" histintv="0005"/>
+    <lpt id="LPa24447966877935" nm="미세먼지_PM10상태" ty="2" pth="/ST1/OFa3/LPa24447966877935" ref="/DDC_구산역_역촌중앙시장/미세먼지_PM10상태" pms="RW" armen="N" histen="N" schen="N" lgen="Y" acten="N" histty="poll" histintv="0005"/>
+  </logicalpoints>
+  <groups/>
+  <zones/>
+  <devices/>
+</logicalfolder>
