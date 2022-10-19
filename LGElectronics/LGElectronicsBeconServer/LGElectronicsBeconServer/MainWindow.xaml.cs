@@ -79,7 +79,7 @@ namespace LGElectronicsBeconServer
                         AllPoints.AddRange(site.Points);
                     }
 
-                    string[] _PointsPath = new string[AllPoints.Count];
+                    _PointsPath = new string[AllPoints.Count];
 
                     for (int i = 0; i < AllPoints.Count; i++)
                     {
@@ -193,6 +193,8 @@ namespace LGElectronicsBeconServer
         private async Task DoDBUpload()
         {
             DateTime CurrentThreadStartTime = DateTime.Now;
+
+            await Task.Delay(TimeSpan.FromSeconds(5));
 
             while (DateTime.Compare(TaskDBUpload, CurrentThreadStartTime) <= 0)
             {

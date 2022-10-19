@@ -139,16 +139,20 @@ namespace LGElectronicsBeconServer
                     {
                         trouble_query += $"\n('{DtNow.ToString("yyyyMMddHHmmssf")}_{Site.SiteCD}_3', '{Site.SiteCD}', '3', '전체 NULL 값', '{DtNow.ToString("yyyy-MM-dd HH:mm:ss")}'), ";
                     }
-
-                    if (Site.IsACError)
+                    else
                     {
-                        trouble_query += $"\n('{DtNow.ToString("yyyyMMddHHmmssf")}_{Site.SiteCD}_1', '{Site.SiteCD}', '1', '에러코드 : {Site.AC_ErrorCode}', '{DtNow.ToString("yyyy-MM-dd HH:mm:ss")}'), ";
+                        if (Site.IsACError)
+                        {
+                            trouble_query += $"\n('{DtNow.ToString("yyyyMMddHHmmssf")}_{Site.SiteCD}_1', '{Site.SiteCD}', '1', '에러코드 : {Site.AC_ErrorCode}', '{DtNow.ToString("yyyy-MM-dd HH:mm:ss")}'), ";
+                        }
+
+                        if (Site.IsWattError)
+                        {
+                            trouble_query += $"\n('{DtNow.ToString("yyyyMMddHHmmssf")}_{Site.SiteCD}_2', '{Site.SiteCD}', '2', '한전_수전 유효전력 값 : 0', '{DtNow.ToString("yyyy-MM-dd HH:mm:ss")}'), ";
+                        }
                     }
 
-                    if (Site.IsWattError)
-                    {
-                        trouble_query += $"\n('{DtNow.ToString("yyyyMMddHHmmssf")}_{Site.SiteCD}_2', '{Site.SiteCD}', '2', '한전_수전 유효전력 값 : 0', '{DtNow.ToString("yyyy-MM-dd HH:mm:ss")}'), ";
-                    }
+                    
 
                     if (!Site.IsConnectError)
                     {
@@ -204,7 +208,7 @@ namespace LGElectronicsBeconServer
 
         public static string ConvertYN(string val)
         {
-            return val == "1" ? "Y" : "N";
+            return ((val == "1") || (val == "On")) ? "Y" : "N";
         }
 
         #endregion
