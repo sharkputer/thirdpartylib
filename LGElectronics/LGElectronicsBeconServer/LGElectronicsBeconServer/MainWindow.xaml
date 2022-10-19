@@ -6,8 +6,10 @@
                     xmlns:local="clr-namespace:LGElectronicsBeconServer"
                     xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
                     xmlns:navigation="clr-namespace:Telerik.Windows.Controls.Navigation;assembly=Telerik.Windows.Controls.Navigation"
+                    navigation:RadWindowInteropHelper.ShowInTaskbar="True"
                     mc:Ignorable="d"
-                    Header="LG 비콘 연계 시스템" Height="450" Width="800">        
+                    Header="LG 비콘 연계 시스템" Height="450" Width="800"
+                    >        
     <Grid>
 
         <telerik:RadGridView Margin="10, 5"
