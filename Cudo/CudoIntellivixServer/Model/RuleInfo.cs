@@ -27,7 +27,11 @@ namespace CudoIntellivixServer.Model
         public CudoEventType CudoEvent { set; get; }
         public EventAction RuleAction { set; get; }
         public string ExtInfo { set; get; }
+
         public TimeSpan Schedule { get; set; } = new TimeSpan(0, 10, 0);
+        private bool IsRunOnTime = false;
+
+        public TimeSpan RuleRunLoopTick = new TimeSpan(0, 0, 1);
 
         [JsonIgnore]
         public SiteInfo Site = null;
@@ -59,13 +63,27 @@ namespace CudoIntellivixServer.Model
 
             while (DateTime.Compare(TaskRuleRunLoopLastStart, CurrentThreadStartTime) <= 0)
             {
-                await Task.Delay(Schedule);
+                await Task.Delay(RuleRunLoopTick);
 
                 try
                 {
                     if (RuleAction == EventAction.SendEmergencyBellSchedule)
                     {
-                        Site.SendEmergencyBell(ExtInfo);
+                        DateTime NowT = DateTime.Now;
+
+                        if ((Schedule.Hours == NowT.Hour) &&
+                            (Schedule.Minutes == NowT.Minute) &&
+                            (!IsRunOnTime))
+                        {
+                            IsRunOnTime = true;
+                            Site.SendEmergencyBell(ExtInfo);                       
+                        }
+                        else
+                        {
+                            IsRunOnTime = false;
+                        }
+
+                        
                     }
                 }
                 catch(Exception ex)

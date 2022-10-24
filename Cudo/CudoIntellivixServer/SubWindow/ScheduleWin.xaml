@@ -35,15 +35,15 @@
                         <ColumnDefinition Width="*"/>
                     </Grid.ColumnDefinitions>
 
-                    <TextBlock Text="스케쥴 주기 : "
+                    <TextBlock Text="스케쥴 시간 : "
                                VerticalAlignment="Center"
                                Margin="10, 5"
                                Grid.Column="0"/>
 
                     <telerik:RadTimeSpanPicker Grid.Column="1"
                                                Margin="10, 5"
-                                               TimeSpanWatermarkContent="주기를 선택해주세요."
-                                               StringFormat="h'시 'mm'분 마다'"
+                                               TimeSpanWatermarkContent="시간을 선택해주세요."
+                                               StringFormat="h'시 'mm'분'"
                                                Value="{Binding ScheduleIntervalTime, Mode=TwoWay}">
                         <telerik:RadTimeSpanPicker.TimeSpanComponents>
                             <telerik:HourTimeSpanComponent Header="시"
