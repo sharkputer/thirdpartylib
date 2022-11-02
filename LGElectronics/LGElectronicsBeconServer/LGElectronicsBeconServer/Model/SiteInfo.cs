@@ -26,6 +26,13 @@ namespace LGElectronicsBeconServer.Model
 
         public List<PointInfo> Points { get; set; } = new List<PointInfo>();
 
+        public DateTime LastPointsDataRecv = DateTime.Now;
+
+        public bool LastConnectErrorValue { get; set; } = false;
+        public bool LastWattError { get; set; } = false;
+        public bool LastACError { get; set; } = false;
+        public bool LastAirCleanerError { get; set; } = false;
+
         private string _AC_RunState;
         /// <summary>
         /// 에어컨 기동상태
@@ -166,7 +173,12 @@ namespace LGElectronicsBeconServer.Model
             get { return Watt == "0" ? true : false; }
         }
 
-        public bool IsConnectError
+        public bool IsAirCleanerError
+        {
+            get { return GlobalVariable.ConvertYN(AirCleaner) == "N" ? true : false; }
+        }
+
+        public bool IsAllNullError
         {
             get
             {
@@ -187,6 +199,27 @@ namespace LGElectronicsBeconServer.Model
                     return true;
                 }
                 else { return false; }
+            }
+        }
+
+        public bool IsRecvTimeOverError
+        {
+            get
+            {
+                DateTime CheckT = DateTime.Now.AddSeconds(-1 * GlobalVariable.Instance().DataRecvInterval.TotalSeconds);
+
+                if (DateTime.Compare(CheckT, LastPointsDataRecv) > 0)
+                    return true;
+                else
+                    return false;
+            }
+        }
+
+        public bool IsConnectError
+        {
+            get
+            {
+                return IsAllNullError || IsRecvTimeOverError;
             }
         }
 
