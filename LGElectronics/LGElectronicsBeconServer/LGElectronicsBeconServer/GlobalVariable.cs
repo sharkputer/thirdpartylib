@@ -34,6 +34,7 @@ namespace LGElectronicsBeconServer
         public DatabaseInfo DBInfo { get; set; }
 
         public TimeSpan DataRecvInterval { get; set; }
+        public TimeSpan DBUploadInterval { get; set; }
 
         public ObservableCollection<SiteInfo> Sites { get; set; } = new ObservableCollection<SiteInfo>();
 
@@ -62,8 +63,10 @@ namespace LGElectronicsBeconServer
 
         public void LoadSystemInfo()
         {
-            int timesec = int.Parse((AppConfiguration.GetAppConfig("DataRecvIntervalSec") == null ? "" : AppConfiguration.GetAppConfig("DataRecvIntervalSec")));
-            DataRecvInterval = new TimeSpan(0, 0, timesec);
+            int timesec_recv = int.Parse((AppConfiguration.GetAppConfig("DataRecvIntervalSec") == null ? "10" : AppConfiguration.GetAppConfig("DataRecvIntervalSec")));
+            DataRecvInterval = new TimeSpan(0, 0, timesec_recv);
+            int timesec_upload = int.Parse((AppConfiguration.GetAppConfig("DataUploadIntervalSec") == null ? "30" : AppConfiguration.GetAppConfig("DataUploadIntervalSec")));
+            DBUploadInterval = new TimeSpan(0, 0, timesec_upload);
 
             LG_User_ID = (AppConfiguration.GetAppConfig("LG_Becon_ID") == null ? "" : AppConfiguration.GetAppConfig("LG_Becon_ID"));
             LG_User_PWD = (AppConfiguration.GetAppConfig("LG_Becon_PW") == null ? "" : AppConfiguration.GetAppConfig("LG_Becon_PW"));
@@ -117,6 +120,7 @@ namespace LGElectronicsBeconServer
                 {
                     if (point.Path == pointPath)
                     {
+                        site.LastPointsDataRecv = DateTime.Now;
                         return point;
                     }
                 }
@@ -135,24 +139,36 @@ namespace LGElectronicsBeconServer
             {
                 foreach (SiteInfo Site in Sites)
                 {
-                    if (Site.IsConnectError)
+                    if (Site.IsConnectError &&
+                        (Site.IsConnectError != Site.LastConnectErrorValue))
                     {
-                        trouble_query += $"\n('{DtNow.ToString("yyyyMMddHHmmssf")}_{Site.SiteCD}_3', '{Site.SiteCD}', '3', '전체 NULL 값', '{DtNow.ToString("yyyy-MM-dd HH:mm:ss")}'), ";
+                        trouble_query += $"\n('{DtNow.ToString("yyyyMMddHHmmssf")}_{Site.SiteCD}_1', '{Site.SiteCD}', '1', '네트워크 장애', '{DtNow.ToString("yyyy-MM-dd HH:mm:ss")}'), ";
                     }
                     else
                     {
-                        if (Site.IsACError)
-                        {
-                            trouble_query += $"\n('{DtNow.ToString("yyyyMMddHHmmssf")}_{Site.SiteCD}_1', '{Site.SiteCD}', '1', '에러코드 : {Site.AC_ErrorCode}, 에러내용 : {ConvertErrorCodeToMessage(Site.AC_ErrorCode)}', '{DtNow.ToString("yyyy-MM-dd HH:mm:ss")}'), ";
-                        }
-
-                        if (Site.IsWattError)
+                        if (Site.IsWattError &&
+                            (Site.IsWattError != Site.LastWattError))
                         {
                             trouble_query += $"\n('{DtNow.ToString("yyyyMMddHHmmssf")}_{Site.SiteCD}_2', '{Site.SiteCD}', '2', '한전_수전 유효전력 값 : 0', '{DtNow.ToString("yyyy-MM-dd HH:mm:ss")}'), ";
                         }
+
+                        if (Site.IsACError &&
+                            (Site.IsACError != Site.LastACError)) 
+                        {
+                            trouble_query += $"\n('{DtNow.ToString("yyyyMMddHHmmssf")}_{Site.SiteCD}_3', '{Site.SiteCD}', '3', '에러코드 : {Site.AC_ErrorCode}, 에러내용 : {ConvertErrorCodeToMessage(Site.AC_ErrorCode)}', '{DtNow.ToString("yyyy-MM-dd HH:mm:ss")}'), ";
+                        }
+
+                        if (Site.IsAirCleanerError &&
+                            (Site.IsAirCleanerError != Site.LastAirCleanerError))
+                        {
+                            trouble_query += $"\n('{DtNow.ToString("yyyyMMddHHmmssf")}_{Site.SiteCD}_4', '{Site.SiteCD}', '4', '공기청정기 장애', '{DtNow.ToString("yyyy-MM-dd HH:mm:ss")}'), ";
+                        }
                     }
 
-                    
+                    Site.LastConnectErrorValue = Site.IsConnectError;
+                    Site.LastWattError = Site.IsWattError;
+                    Site.LastACError = Site.IsACError;
+                    Site.LastAirCleanerError = Site.IsAirCleanerError;
 
                     if (!Site.IsConnectError)
                     {
