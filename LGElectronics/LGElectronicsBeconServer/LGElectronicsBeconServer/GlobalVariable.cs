@@ -143,7 +143,7 @@ namespace LGElectronicsBeconServer
                     {
                         if (Site.IsACError)
                         {
-                            trouble_query += $"\n('{DtNow.ToString("yyyyMMddHHmmssf")}_{Site.SiteCD}_1', '{Site.SiteCD}', '1', '에러코드 : {Site.AC_ErrorCode}', '{DtNow.ToString("yyyy-MM-dd HH:mm:ss")}'), ";
+                            trouble_query += $"\n('{DtNow.ToString("yyyyMMddHHmmssf")}_{Site.SiteCD}_1', '{Site.SiteCD}', '1', '에러코드 : {Site.AC_ErrorCode}, 에러내용 : {ConvertErrorCodeToMessage(Site.AC_ErrorCode)}', '{DtNow.ToString("yyyy-MM-dd HH:mm:ss")}'), ";
                         }
 
                         if (Site.IsWattError)
@@ -209,6 +209,156 @@ namespace LGElectronicsBeconServer
         public static string ConvertYN(string val)
         {
             return ((val == "1") || (val == "On")) ? "Y" : "N";
+        }
+
+        public static string ConvertErrorCodeToMessage(string errorcode)
+        {
+            int ecode = -1;
+            try
+            {
+                ecode = int.Parse(errorcode);
+            }
+            catch
+            {
+                ecode = -1;
+            }
+            string msg = "등록되지 않은 에러코드";
+
+            switch(ecode)
+            {
+                case 21:
+                    {
+                        msg = "DC Peak 에러 (IPM Fault)";
+                        break;
+                    }
+                case 22:
+                    {
+                        msg = "CT 전류 이상 에러 (입력 과전류)";
+                        break;
+                    }
+                case 23:
+                    {
+                        msg = "DC Link High/Low (DC 고/저전압)";
+                        break;
+                    }
+                case 24:
+                    {
+                        msg = "저압스위치 에러";
+                        break;
+                    }
+                case 26:
+                    {
+                        msg = "DC Comp 위치감지 에러";
+                        break;
+                    }
+                case 27:
+                    {
+                        msg = "PSC/PFC 과전류 에러";
+                        break;
+                    }
+                case 29:
+                    {
+                        msg = "Comp 상 과전류 에러";
+                        break;
+                    }
+                case 32:
+                    {
+                        msg = "D-Pipe 과열 에러 (INV Comp)";
+                        break;
+                    }
+                case 35:
+                    {
+                        msg = "저압 과다 하강 에러";
+                        break;
+                    }
+                case 38:
+                    {
+                        msg = "냉매 누설 감지 에러";
+                        break;
+                    }
+                case 41:
+                    {
+                        msg = "D-Pipe 센서 에러 (INV Comp)";
+                        break;
+                    }
+                case 43:
+                    {
+                        msg = "압력센서 에러";
+                        break;
+                    }
+                case 44:
+                    {
+                        msg = "실외 온도 센서 에러";
+                        break;
+                    }
+                case 45:
+                    {
+                        msg = "실외 중간배관 온도 센서 에러";
+                        break;
+                    }
+                case 46:
+                    {
+                        msg = "Comp 흡입 온도 센서 에러";
+                        break;
+                    }
+                case 48:
+                    {
+                        msg = "실외 출구 배관 온도 센서 에러";
+                        break;
+                    }
+                case 51:
+                    {
+                        msg = "과접속 에러";
+                        break;
+                    }
+                case 52:
+                    {
+                        msg = "인버터 <=> 메인 통신에러";
+                        break;
+                    }
+                case 53:
+                    {
+                        msg = "실외기 <=> 실내기 통신 에러";
+                        break;
+                    }
+                case 54:
+                    {
+                        msg = "입력전원 오결선 감지 에러";
+                        break;
+                    }
+                case 60:
+                    {
+                        msg = "EEPROM Check sum 에러";
+                        break;
+                    }
+                case 61:
+                    {
+                        msg = "고압(응축기) 상승 이상 에러";
+                        break;
+                    }
+                case 62:
+                    {
+                        msg = "방열판(Heatsink) 과열 에러";
+                        break;
+                    }
+                case 65:
+                    {
+                        msg = "방열판(Heatsink) 센서 에러";
+                        break;
+                    }
+                case 67:
+                    {
+                        msg = "실외 BLDC Fan Lock 에러";
+                        break;
+                    }
+                case 92:
+                    {
+                        msg = "시운전 미실시 에러";
+                        break;
+                    }
+            }
+
+            return msg;
         }
 
         #endregion
