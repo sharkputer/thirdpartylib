@@ -141,6 +141,7 @@ namespace LGElectronicsBeconServer
             catch(Exception ex)
             {
                 LogFile.WriteLog($"GetPointValues Error\n(Msg)\n{ex.Message}\n(StackTrace)\n{ex.StackTrace}");
+                throw new Exception("GetPointValues Error");
             }
             
         }
@@ -170,7 +171,7 @@ namespace LGElectronicsBeconServer
                     ForcedLogin();
                 }
 
-                await Task.Delay(TimeSpan.FromMilliseconds(300));
+                await Task.Delay(GlobalVariable.Instance().DataRecvInterval);
             }
         }
 
@@ -207,7 +208,7 @@ namespace LGElectronicsBeconServer
                     LogFile.WriteLog($"DoDBUpload Error\n(Msg)\n{ex.Message}\n(StackTrace)\n{ex.StackTrace}");
                 }
 
-                await Task.Delay(TimeSpan.FromMilliseconds(700));
+                await Task.Delay(GlobalVariable.Instance().DBUploadInterval);
             }
         }
 
