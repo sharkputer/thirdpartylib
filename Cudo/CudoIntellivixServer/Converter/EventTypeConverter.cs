@@ -25,6 +25,8 @@ namespace CudoIntellivixServer.Converter
                     return "비상벨 서버로 전송 (이벤트형)";
                 case EventAction.SendEmergencyBellSchedule:
                     return "비상벨 서버로 전송 (스케쥴형)";
+                case EventAction.SendLed_RealTime:
+                    return "전광판 전송(실시간)";
                 default:
                     return "정의되지않은동작";
             }

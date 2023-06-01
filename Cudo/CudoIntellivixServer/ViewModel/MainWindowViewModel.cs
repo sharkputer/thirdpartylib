@@ -127,7 +127,7 @@ namespace CudoIntellivixServer.ViewModel
             {
                 TimeSpan ts = DateTime.Now - sInfo.LastUpdateTime;
 
-                if(ts.Minutes > GlobalVariable.Instance().CheckInterval)                 
+                if(ts.Minutes > GlobalVariable.Instance().CheckInterval)
                 {
                     if (sInfo.ForwardCount > 0)
                     {

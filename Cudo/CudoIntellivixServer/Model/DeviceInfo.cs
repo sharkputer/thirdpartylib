@@ -117,6 +117,10 @@ namespace CudoIntellivixServer.Model
                 {
                     Site.SendEmergencyBell(r.ExtInfo);
                 }
+                else if (r.RuleAction == EventAction.SendLed_RealTime)
+                {
+                    Site.SendRealTimeLed();
+                }
             }
         }
 
