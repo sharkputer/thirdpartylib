@@ -15,6 +15,7 @@ namespace CudoIntellivixServer.Model
         SendLed_Server = 2,     // 전광판 전송(서버타입)
         SendEmergencyBell = 3,  // 비상벨 서버로 전송
         SendEmergencyBellSchedule = 4, // 비상벨 서버로 전송 (스케쥴형)
+        SendLed_RealTime = 5, // 전광판 전송(실시간)
     };
 
     public class RuleInfo

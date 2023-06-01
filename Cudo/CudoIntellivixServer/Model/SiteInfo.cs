@@ -13,6 +13,8 @@ using static IctSkCommon.Client.WebClientRequest;
 using CudoIntellivixLib;
 using IctSkCommon.Utils;
 using System.IO;
+using IctSkCommon.LED;
+using static IctSkCommon.LED.Dabit;
 
 namespace CudoIntellivixServer.Model
 {
@@ -259,6 +261,25 @@ namespace CudoIntellivixServer.Model
         public void AddPeopleCount()
         {
             ForwardCount++;
+        }
+
+        public void SendRealTimeLed()
+        {
+            string serverIP = GlobalVariable.Instance().LEDServerIP;
+            string serverPort = GlobalVariable.Instance().LEDServerPort;
+
+            List<PropertyColor> textcolor = new List<PropertyColor> { PropertyColor.Red };
+            List<PropertyColor> backgroundcolor = new List<PropertyColor> { PropertyColor.Black };
+
+            LEDTcpDabit result = Dabit.SendMessage(serverIP, Convert.ToInt32(serverPort), 0, "우측회전 차로 보행자 통행중", textcolor, backgroundcolor, StayTime.Sec_8, Effect.MoveLeft, EffectSpeed.Speed_3);
+
+            if (result.IsSuccess)
+            {
+                LogFile.WriteLog($"[{SiteID}] LED 전광판 실시간 전송 완료");
+            } else
+            {
+                LogFile.WriteLog($"[{SiteID}] LED 전광판 실시간 전송 실패");
+            }
         }
 
 
