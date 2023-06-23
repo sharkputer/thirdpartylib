@@ -15,12 +15,15 @@ using IctSkCommon.Utils;
 using System.IO;
 using IctSkCommon.LED;
 using static IctSkCommon.LED.Dabit;
+using static IctSkCommon.LED.NonPCLED;
+using System.Threading;
 
 namespace CudoIntellivixServer.Model
 {
     public class SiteInfo : Notifier
     {
         private readonly ILog log = LogManager.GetLogger(typeof(SiteInfo));
+        private static bool IsRun { get; set; } = true;
 
         public String SiteID { set; get; }
         public String SiteName { set; get; }
@@ -265,20 +268,45 @@ namespace CudoIntellivixServer.Model
 
         public void SendRealTimeLed()
         {
-            string serverIP = GlobalVariable.Instance().LEDServerIP;
-            string serverPort = GlobalVariable.Instance().LEDServerPort;
-
-            List<PropertyColor> textcolor = new List<PropertyColor> { PropertyColor.Red };
-            List<PropertyColor> backgroundcolor = new List<PropertyColor> { PropertyColor.Black };
-
-            LEDTcpDabit result = Dabit.SendMessage(serverIP, Convert.ToInt32(serverPort), 0, "우측회전 차로 보행자 통행중", textcolor, backgroundcolor, StayTime.Sec_8, Effect.MoveLeft, EffectSpeed.Speed_3);
-
-            if (result.IsSuccess)
+            try
             {
-                LogFile.WriteLog($"[{SiteID}] LED 전광판 실시간 전송 완료");
-            } else
+                if (!IsRun) return;
+
+                IsRun = false;
+
+                string serverIP = GlobalVariable.Instance().LEDServerIP;
+                string serverPort = GlobalVariable.Instance().LEDServerPort;
+
+                string Text = "우측회전 차로   보행자 통행중";
+
+                List<PropertyColor> TextColor = new List<PropertyColor>();
+                List<PropertyColor> BackGroundColor = new List<PropertyColor>();
+
+                for(int i = 0; i < Text.Length; i++)
+                {
+                    TextColor.Add(PropertyColor.Red);
+                    BackGroundColor.Add(PropertyColor.Black);
+                }
+
+                LEDTcpDabit result = Dabit.SendMessageJC(serverIP, Convert.ToInt32(serverPort), 0, Text, TextColor, BackGroundColor, StayTime.Sec_7, Effect.Stop, EffectSpeed.Speed_5);
+
+                if (result.IsSuccess)
+                {
+                    LogFile.WriteLog($"[{SiteID}] LED 전광판 실시간 전송 완료");
+                }
+                else
+                {
+                    LogFile.WriteLog($"[{SiteID}] LED 전광판 실시간 전송 실패");
+                }
+
+                Thread.Sleep(7000);
+                IsRun = true;
+
+                return;
+            } catch (Exception e)
             {
-                LogFile.WriteLog($"[{SiteID}] LED 전광판 실시간 전송 실패");
+                LogFile.WriteLog($"Exception - {e.Message}");
+                return;
             }
         }
 

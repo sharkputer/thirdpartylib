@@ -118,13 +118,13 @@ namespace CudoIntellivixServer.Model
 
         private void DoProc()
         {
-            while(ProcContinue)
+            while (ProcContinue)
             {
                 if (!ProcContinue) return;
 
                 int nCount = RecvDataList.Count;
 
-                if(nCount > 0)
+                if (nCount > 0)
                 {
                     while (RecvDataList.Count > 0 &&
                         RecvBytesList.Count > 0)
@@ -165,7 +165,7 @@ namespace CudoIntellivixServer.Model
 
                         JObject obj = JObject.Parse(recvData);
 
-                        if(obj["evt"] != null)
+                        if (obj["evt"] != null)
                         {
                             VAEvt eventInfo = JsonConvert.DeserializeObject<VAEvt>(obj["evt"].ToString());
 
