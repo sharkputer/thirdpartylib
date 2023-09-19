@@ -229,19 +229,19 @@ namespace LGElectronicsBeconServer.Model
 
         public void UpdateData()
         {
-            AC_RunState = Points.LastOrDefault(x => x.Name == "IDU_기동정지").CurruntValue?.presentValue;
-            AC_ErrorCode = Points.LastOrDefault(x => x.Name == "IDU_에러코드").CurruntValue?.presentValue;
-            AC_SetTemp = Points.LastOrDefault(x => x.Name == "IDU_설정온도").CurruntValue?.presentValue;
-            Site_CurrentTemp = Points.LastOrDefault(x => x.Name == "IDU_실내온도").CurruntValue?.presentValue;
-            AC_LockState = Points.LastOrDefault(x => x.Name == "IDU_잠금").CurruntValue?.presentValue;
-            AC_RunCode = Points.LastOrDefault(x => x.Name == "IDU_운전모드_에어컨").CurruntValue?.presentValue;
-            AC_RunPower = Points.LastOrDefault(x => x.Name == "IDU_바람세기").CurruntValue?.presentValue;
-            AutoDoor = Points.LastOrDefault(x => x.Name == "자동문").CurruntValue?.presentValue;
-            TIC = Points.LastOrDefault(x => x.Name == "열화상카메라").CurruntValue?.presentValue;
-            OutDoorButton = Points.LastOrDefault(x => x.Name == "출입문외부버튼").CurruntValue?.presentValue;
-            Watt = Points.LastOrDefault(x => x.Name == "한전_수전 유효전력").CurruntValue?.presentValue;
-            WattHour = Points.LastOrDefault(x => x.Name == "한전_수전 적산 유효전력량").CurruntValue?.presentValue;
-            AirCleaner = Points.LastOrDefault(x => x.Name == "공기정화기").CurruntValue?.presentValue;
+            AC_RunState = Points.LastOrDefault(x => x.Name == "IDU_기동정지")?.CurruntValue?.presentValue;
+            AC_ErrorCode = Points.LastOrDefault(x => x.Name == "IDU_에러코드")?.CurruntValue?.presentValue;
+            AC_SetTemp = Points.LastOrDefault(x => x.Name == "IDU_설정온도")?.CurruntValue?.presentValue;
+            Site_CurrentTemp = Points.LastOrDefault(x => x.Name == "IDU_실내온도")?.CurruntValue?.presentValue;
+            AC_LockState = Points.LastOrDefault(x => x.Name == "IDU_잠금")?.CurruntValue?.presentValue;
+            AC_RunCode = Points.LastOrDefault(x => x.Name == "IDU_운전모드_에어컨")?.CurruntValue?.presentValue;
+            AC_RunPower = Points.LastOrDefault(x => x.Name == "IDU_바람세기")?.CurruntValue?.presentValue;
+            AutoDoor = Points.LastOrDefault(x => x.Name == "자동문" || x.Name == "자동문강제")?.CurruntValue?.presentValue;
+            TIC = Points.LastOrDefault(x => x.Name == "열화상카메라")?.CurruntValue?.presentValue;
+            OutDoorButton = Points.LastOrDefault(x => x.Name == "출입문외부버튼")?.CurruntValue?.presentValue;
+            Watt = Points.LastOrDefault(x => x.Name == "한전_수전 유효전력")?.CurruntValue?.presentValue;
+            WattHour = Points.LastOrDefault(x => x.Name == "한전_수전 적산 유효전력량")?.CurruntValue?.presentValue;
+            AirCleaner = Points.LastOrDefault(x => x.Name == "공기정화기")?.CurruntValue?.presentValue;
         }
 
         #endregion
