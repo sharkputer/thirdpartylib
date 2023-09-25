@@ -1,4 +1,5 @@
 ﻿using IctSkCommon.Client;
+using IctSkCommon.Utils;
 using Newtonsoft.Json.Linq;
 using System;
 using System.Collections.Generic;
@@ -24,8 +25,13 @@ namespace EmergencyBellLib
 
         public WebClientRequest.ResponseData PlaySoundNum(string phonenum, string soundnum)
         {
-            string url = $"http://{ServerIP}:{ServerPort}/aurora/v1/call/soundNumToExtension?extensionNum={phonenum}&soundNum = {soundnum}";
-            return WebClientRequest.RequestPost(url, new JObject());
+            string url = $"http://{ServerIP}:{ServerPort}/aurora/v1/call/soundNumToExtension?extensionNum={phonenum}&soundNum={soundnum}";
+
+            var result = WebClientRequest.RequestPost(url, new JObject()); 
+
+            LogFile.WriteLog($"Aurora Send PlaySoundNum url : {url}, result : {result.IsSuccess}");
+
+            return result;
         }
 
         #endregion
