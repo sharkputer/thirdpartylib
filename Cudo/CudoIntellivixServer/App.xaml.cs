@@ -1,4 +1,5 @@
-﻿using log4net;
+﻿using IctSkCommon.Utils;
+using log4net;
 using log4net.Config;
 using System;
 using System.Collections.Generic;
@@ -29,6 +30,7 @@ namespace CudoIntellivixServer
             bool isCreatedNew = false;
 
             log.Info("프로그램을 시작 합니다.");
+            LogFile.WriteLog("프로그램을 시작 합니다.");
 
             try
             {

@@ -17,6 +17,7 @@ using IctSkCommon.LED;
 using static IctSkCommon.LED.Dabit;
 using static IctSkCommon.LED.NonPCLED;
 using System.Threading;
+using IctSkUtils.Utils;
 
 namespace CudoIntellivixServer.Model
 {
@@ -266,7 +267,7 @@ namespace CudoIntellivixServer.Model
             ForwardCount++;
         }
 
-        public void SendRealTimeLed()
+        public async Task SendRealTimeLed()
         {
             try
             {
@@ -277,29 +278,47 @@ namespace CudoIntellivixServer.Model
                 string serverIP = GlobalVariable.Instance().LEDServerIP;
                 string serverPort = GlobalVariable.Instance().LEDServerPort;
 
-                string Text = "우측회전 차로   보행자 통행중";
+                string Text = "보행자 통행중";
 
                 List<PropertyColor> TextColor = new List<PropertyColor>();
                 List<PropertyColor> BackGroundColor = new List<PropertyColor>();
 
-                for(int i = 0; i < Text.Length; i++)
+                for (int i = 0; i < Text.Length; i++)
                 {
                     TextColor.Add(PropertyColor.Red);
                     BackGroundColor.Add(PropertyColor.Black);
                 }
 
-                LEDTcpDabit result = Dabit.SendMessageJC(serverIP, Convert.ToInt32(serverPort), 0, Text, TextColor, BackGroundColor, StayTime.Sec_7, Effect.Stop, EffectSpeed.Speed_5);
+                int cnt = 0;
 
-                if (result.IsSuccess)
+                DateTime dt = DateTime.Now;
+
+                while ((DateTime.Now - dt).Minutes < 8)
                 {
-                    LogFile.WriteLog($"[{SiteID}] LED 전광판 실시간 전송 완료");
-                }
-                else
-                {
-                    LogFile.WriteLog($"[{SiteID}] LED 전광판 실시간 전송 실패");
+                    LEDTcpDabit result = null;
+
+                    if (cnt % 2 == 0)
+                    {
+                        result = Dabit.SendMessageJC(serverIP, Convert.ToInt32(serverPort), 0, Text, TextColor, BackGroundColor, StayTime.Sec_2, Effect.Stop, EffectSpeed.Speed_5);
+                        Thread.Sleep(1200);
+                    } else
+                    {
+                        result = Dabit.SendMessageJC(serverIP, Convert.ToInt32(serverPort), 0, " ", new List<PropertyColor> { PropertyColor.Red }, new List<PropertyColor> { PropertyColor.Black }, StayTime.Sec_1, Effect.Stop, EffectSpeed.Speed_5);
+                        Thread.Sleep(500);
+                    }
+
+                    if (result.IsSuccess)
+                    {
+                        LogFile.WriteLog($"[{SiteID}] LED 전광판 실시간 전송 완료... {cnt}번째");
+                    }
+                    else
+                    {
+                        LogFile.WriteLog($"[{SiteID}] LED 전광판 실시간 전송 실패... {cnt}번째");
+                    }
+
+                    cnt++;
                 }
 
-                Thread.Sleep(7000);
                 IsRun = true;
 
                 return;
