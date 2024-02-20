@@ -1,5 +1,5 @@
 ﻿using IctSkCommon;
-using IctSkUtils.Utils;
+using IctSkCommon.Utils;
 using log4net;
 using MySql.Data.MySqlClient;
 using Newtonsoft.Json;
@@ -99,6 +99,7 @@ namespace CudoIntellivixServer.Model
 
             if (ret == null) return;
 
+
             foreach (RuleInfo r in ret)
             {
                 if (r.RuleAction == EventAction.InsertDB)
@@ -119,7 +120,7 @@ namespace CudoIntellivixServer.Model
                 }
                 else if (r.RuleAction == EventAction.SendLed_RealTime)
                 {
-                    Site.SendRealTimeLed();
+                    Task.Run(() => Site.SendRealTimeLed());
                 }
             }
         }
